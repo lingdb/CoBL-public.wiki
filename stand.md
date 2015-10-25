@@ -1,7 +1,4 @@
-#IxElicitation:
-811
-#name:
-stand
-#description:
-#example:
-#justification:
+#stand:
+##description:
+##example:
+##justification:

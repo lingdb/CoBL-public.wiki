@@ -1,11 +1,8 @@
-#IxElicitation:
-702
-#name:
-white
-#description:
+#white:
+##description:
 Avoid terms specifically meaning "pure".
 Avoid terms for "bright", where different.
-#example:
+##example:
 There is a white cloud in the sky.
-#justification:
+##justification:
 Snow not so universal, milk not necessarily white. Babies' teeth?

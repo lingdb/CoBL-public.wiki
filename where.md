@@ -1,9 +1,6 @@
-#IxElicitation:
-123
-#name:
-where?
-#description:
+#where?:
+##description:
 Interrogative pronoun. Locative meaning. Static, i.e. not "whither" or "whence".
-#example:
+##example:
 Where is the knife?
-#justification:
+##justification:

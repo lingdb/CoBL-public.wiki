@@ -1,11 +1,8 @@
-#IxElicitation:
-124
-#name:
-when?
-#description:
+#when?:
+##description:
 Temporal, punctual not durative, interrogative.
 Most generic form, avoiding eliciting terms specifically for e.g. "at what hour?"
-#example:
+##example:
 When will we meet again?
-#justification:
+##justification:
 Specific terms for "at what hour " in some languages, e.g. Italian.

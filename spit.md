@@ -1,11 +1,8 @@
-#IxElicitation:
-837
-#name:
-spit
-#description:
+#spit:
+##description:
 Most generic verb for expelling saliva from the mouth.
 Avoid terms specifically for spitting out an object, e.g. food.
 Avoid terms specifically for spitting at a person?
-#example:
+##example:
 He spat on the ground.
-#justification:
+##justification:

@@ -1,7 +1,4 @@
-#IxElicitation:
-628
-#name:
-stick
-#description:
-#example:
-#justification:
+#stick:
+##description:
+##example:
+##justification:
