@@ -1,4 +1,4 @@
-IxElicitation | Wiki page
+IxElicitation | Meaning
 ------------- | ---------
 1   | [one](one)
 2   | [two](two)
