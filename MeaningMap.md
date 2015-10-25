@@ -1,5 +1,5 @@
 Meaning | Has description? | Has example? | Has justification?
--------   ----------------   ------------   ------------------
+------- | ---------------- | ------------ | ------------------
 [one](one) | ? | ? | ?
 [two](two) | ? | ? | ?
 [three](three) | ? | ? | ?
