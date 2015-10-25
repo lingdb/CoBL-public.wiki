@@ -1,0 +1,1625 @@
+*************************** 1. row ***************************
+IxElicitation: 1
+         name: one
+  description: Cardinal numeral. It is recommendable to keep this apart from the respective element of the numeric row one, two, three, four… used in counting. Same contexts as in No.91 'two'. (Kassian et al. 2010)
+
+Basic (common or masculine gender, non-emphatic) form qualifying an inanimate object.
+Not specifically the form used in counting.
+Not specifically the form used with humans or other animates.
+Avoid forms that specifically imply isolation or collective meaning - most generic term.
+      example: One stone is here but many stones are over there.
+justification: Armenian emphatic mek
+Irish separate forms for counting, separate forms for people.
+*************************** 2. row ***************************
+IxElicitation: 2
+         name: two
+  description: Cardinal numeral. It is recommendable to keep this apart from the respective element of the numeric row one, two, three, four… used in counting. Same contexts as in No.91 'two'. (Kassian et al. 2010)
+
+Basic (common or masculine gender, non-emphatic) form qualifying an inanimate object.
+Not specifically the form used in counting.
+Not specifically the form used with humans or other animates.
+Not a word for things that come specifically in pairs, e.g. eyes, legs etc.
+      example: There are two trees here, but many trees over there.
+Two stones are more than one stone.
+justification: see 1
+Some languages may have specific forms for things that come in pairs.
+*************************** 3. row ***************************
+IxElicitation: 3
+         name: three
+  description: Cardinal numeral. It is recommendable to keep this apart from the respective element of the numeric row one, two, three, four… used in counting. Same contexts as in No.91 'two'. (Kassian et al. 2010)
+
+Basic (common or masculine gender, non-emphatic) form qualifying an inanimate object.
+Not specifically the form used in counting.
+Not specifically the form used with humans or other animates.
+      example: There are three trees here, and many trees over there.
+Three stones are more than two stones.
+justification: See 1.
+*************************** 4. row ***************************
+IxElicitation: 4
+         name: four
+  description: Cardinal numeral. It is recommendable to keep this apart from the respective element of the numeric row one, two, three, four… used in counting. Same contexts as in No.91 'two'. (Kassian et al. 2010)
+
+Basic (common or masculine gender, non-emphatic) form qualifying an inanimate object.
+Not specifically the form used in counting.
+Not specifically the form used with humans or other animates.
+      example: There are four trees here and many trees over there.
+Four stones are more than two stones.
+justification: See1.
+*************************** 5. row ***************************
+IxElicitation: 5
+         name: five
+  description: Cardinal numeral. It is recommendable to keep this apart from the respective element of the numeric row one, two, three, four… used in counting. Same contexts as in No.91 'two'. (Kassian et al. 2010)
+
+Basic (common or masculine gender, non-emphatic) form qualifying an inanimate object.
+Not specifically the form used in counting.
+Not specifically the form used with humans or other animates.
+
+Avoid words that refer specifically to a hand (five fingers) unless that is the most basic term.
+      example: Five trees are here and many trees are over there.
+Five stones are more than two stones.
+justification: See 1.
+*************************** 6. row ***************************
+IxElicitation: 51
+         name: year
+  description: Should be distinguished from adverbial forms (‘annually’, ‘all the year round’, etc.); from specific nominal or adverbial designations of particular time periods (‘this year’, ‘past year’, etc.); from special terms for half-years or seasons; from ‘year’ as an age marker (‘he is five years old’, etc.). If the language has no common term for ‘year’ whatsoever, the slot should remain empty. (Kassian et al. 2010)
+Singular rather than plural form, preferably nominative.
+Avoid terms which refer specifically to the duration of the year taken as a whole.
+      example: The year is almost over.
+
+justification: Frequently different terms for "this year", "last year" etc.
+Some languages have different forms for referring to one year rather than multiple years, e.g. Armenian, tari vs ām.
+French has two words, one emphasising duration.
+*************************** 7. row ***************************
+IxElicitation: 81
+         name: right (hand side)
+  description: Adjectival rather than adverbial form.
+Not to be confused with "right" as in "correct", unless the terms are the same.
+Antonym of "left".
+Avoid forms specifically for the right hand, unless the most basic form.
+      example: He is blind in his right eye.
+justification: Some languages have specific terms for the right hand.
+*************************** 8. row ***************************
+IxElicitation: 82
+         name: left (hand side)
+  description: Adjectival rather than adverbial form.
+Antonym of "right".
+Avoid forms specifically for the left hand, unless the most basic form.
+      example: He is blind in his left eye.
+justification: See "right"
+*************************** 9. row ***************************
+IxElicitation: 101
+         name: I
+  description: Stylistically neutral 1st sg. person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
+Avoid various honorific forms.
+Ideally, first person singular nominative pronoun.
+Subject pronoun where possible, avoiding clitic, emphatic or contrastive forms if possible.
+      example: 
+justification: 
+*************************** 10. row ***************************
+IxElicitation: 102
+         name: we (inclusive)
+  description: Stylistically neutral 1st pl. person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
+Avoid various honorific forms.
+Ideally, first person plural nominative pronoun.
+Subject pronoun where possible, avoiding clitic, emphatic or contrastive forms if possible.
+Avoid dual forms if different.
+      example: We are friends with you but he is not our friend.
+justification: 
+*************************** 11. row ***************************
+IxElicitation: 104
+         name: thou (you sg.)
+  description: Stylistically neutral 2nd sg. masculine person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
+Avoid various honorific forms.
+Ideally, second person singular nominative pronoun.
+Subject pronoun where possible, avoiding clitic, emphatic or contrastive forms if possible.
+      example: 
+justification: 
+*************************** 12. row ***************************
+IxElicitation: 105
+         name: you  SW ye  (you pl.)
+  description: Stylistically neutral 2nd pl. person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
+Avoid various honorific forms.
+Ideally, second person plural nominative pronoun.
+Subject pronoun where possible, avoiding clitic, emphatic or contrastive forms if possible.
+      example: 
+justification: 
+*************************** 13. row ***************************
+IxElicitation: 106
+         name: he/she
+  description: Stylistically neutral 3rd sg. masculine person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
+Avoid various honorific forms.
+Ideally, third person singular nominative pronoun.
+Subject pronoun where possible, avoiding clitic, emphatic or contrastive forms if possible.
+      example: 
+justification: 
+*************************** 14. row ***************************
+IxElicitation: 107
+         name: they:  Mme:  plural
+  description: Stylistically neutral 3rd pl. masculine person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
+Avoid various honorific forms.
+Ideally, third person plural nominative pronoun.
+Subject pronoun where possible, avoiding clitic, emphatic or contrastive forms if possible.
+      example: 
+justification: 
+*************************** 15. row ***************************
+IxElicitation: 112
+         name: not
+  description: Basic, present indicative negation, not specifically prohibitive, relative etc.
+Avoid forms used specifically with a restricted class of verbs.
+If negation is disjunctive, then both forms should be included.
+Keep separate from the negative answer form, "No".
+      example: I do not understand.
+
+justification: 
+*************************** 16. row ***************************
+IxElicitation: 121
+         name: what?
+  description: Interrogative (not relative) pronoun, referring to an inanimate object; syntactically should be able to occupy the position of direct object. (Kassian et al. 2010)
+
+Possible differences between regular and copular verbs.
+Languages with nominative-accusative marking may make a distinction between subject and direct object for this meaning (Armenian z- prefix)
+      example: What are you eating?
+justification: Kassian et al. (2010)
+*************************** 17. row ***************************
+IxElicitation: 122
+         name: who?
+  description: Interrogative (not relative) pronoun, referring to an animate subject. (Kassian et al. 2010)
+      example: Who killed this dog? (Kassian)
+justification: 
+*************************** 18. row ***************************
+IxElicitation: 123
+         name: where?
+  description: Interrogative pronoun. Locative meaning. Static, i.e. not "whither" or "whence".
+      example: Where is the knife?
+
+justification: 
+*************************** 19. row ***************************
+IxElicitation: 124
+         name: when?
+  description: Temporal, punctual not durative, interrogative.
+Most generic form, avoiding eliciting terms specifically for e.g. "at what hour?"
+
+      example: When will we meet again?
+
+justification: Specific terms for "at what hour " in some languages, e.g. Italian.
+*************************** 20. row ***************************
+IxElicitation: 125
+         name: how?
+  description: Interrogative of manner.
+Meaning "in what way/manner" rather than "in what state".
+Avoid elicitation with, e.g. "How are you?", How is the weather?"
+
+      example: How do you make fire?
+justification: 
+*************************** 21. row ***************************
+IxElicitation: 131
+         name: this
+  description: 
+      example: 
+justification: 
+*************************** 22. row ***************************
+IxElicitation: 132
+         name: that
+  description: 
+      example: 
+justification: 
+*************************** 23. row ***************************
+IxElicitation: 133
+         name: there
+  description: 
+      example: 
+justification: 
+*************************** 24. row ***************************
+IxElicitation: 134
+         name: and
+  description: Additional (e.g. Polish i) not contrastive (e.g. Polish a).
+Bare inanimate nouns in no particular hierarchical or oppositional relationship to each other.
+Hierarchical relations might not work, such as bread and/with butter or animates which may take a comitative  rather than a conjunction, such as father and/with brother.
+
+      example: I can see a tree and a rock.
+justification:  
+*************************** 25. row ***************************
+IxElicitation: 135
+         name: with
+  description: 
+      example: 
+justification: 
+*************************** 26. row ***************************
+IxElicitation: 136
+         name: here
+  description: 
+      example: 
+justification: 
+*************************** 27. row ***************************
+IxElicitation: 141
+         name: in
+  description: Location relative to a containing location, (any point) within.
+Not specifically inside, not necessarily something closed at the top
+Most generic meaning.
+Not movement in(to), stative location in.
+It is plausible that a given language will have more than one word to express the location 'in' and that the use of these words will be conditioned by a variety of factors, thus this is a difficult lexeme to elicit comprehensively.
+      example: The dog is in a basket.
+justification:  
+*************************** 28. row ***************************
+IxElicitation: 148
+         name: at
+  description: Specific location relative to some sort of scale, frame or other position:  at (end, top).
+At a point, not a line or boundary.
+Not specifically by or alongside.  
+Not specifically on (top) of, superposition.
+Not specifically in(side) a container – see entry for IN. 
+As generic as possible.
+      example: He stopped at the rock half way to the village.
+justification:   
+*************************** 29. row ***************************
+IxElicitation: 156
+         name: because
+  description: 
+      example: 
+justification: 
+*************************** 30. row ***************************
+IxElicitation: 161
+         name: some
+  description: Most generic term for the imprecise characterisation of a (usually smallish) number of inanimate objects.
+Usage with countable not mass nouns.
+Avoid examples such as "Some people like to have long hair, others prefer short hair", partitive "some of".
+      example: There are some (insert name of local fruit) in the basket
+justification: 
+*************************** 31. row ***************************
+IxElicitation: 162
+         name: few
+  description: 
+      example: 
+justification: 
+*************************** 32. row ***************************
+IxElicitation: 171
+         name: if
+  description: PROPOSAL (MJCS):
+
+Most generic particle used to introduce or indicate the protasis clause of a conditional sentence.
+Avoid terms that are properly modal verbs (e.g. constructions like 'Should she do this, then it will happen').
+Avoid particles used specifically for disjunctive potential situations (e.g. 'I don't know whether (or not) it will happen').
+      example: If she does this, then it will happen.
+justification: Often languages encode modality by using special verb forms or verbal morphology.
+*************************** 33. row ***************************
+IxElicitation: 201
+         name: head
+  description: Not to be confused with: (a) narrower terms like ‘occiput’, ‘crown (of the head)’, etc.; (b) ‘brain’, ‘mind’, etc.; (c) metaphorical ‘head’ > ‘top’, ‘chief’, etc. (Kassian et al. 2010)
+Avoid also "skull" etc.
+Basic term for the body part of humans, but not specifically the anatomical form if different.
+      example: This stone is the same size as a human head. (Kassian)
+justification: 
+*************************** 34. row ***************************
+IxElicitation: 205
+         name: hair
+  description: Collective or plural noun, applicable to head hair of human. Should be strictly separated from words that specifically designate ‘a single hair’, ‘body hair (fur)’ or ‘facial hair’. Also to be distinguished from numerous specific kinds of hair (‘long hair’, ‘blonde hair’, ‘curly hair’, various types of coiffures etc.). (Kassian et al. 2010)
+
+Basic term for human hair, but not specifically the anatomical form if different.
+      example: She pulled him by his hair. (almost Kassian)
+justification: 
+*************************** 35. row ***************************
+IxElicitation: 211
+         name: eye
+  description: Basic term for human eye, but not specifically the anatomical form if different.
+Singular form, avoiding special dual/plural formations. Avoid specific terms for "vision, sight" etc.
+
+
+      example: She closed one eye.
+justification: 
+*************************** 36. row ***************************
+IxElicitation: 212
+         name: nose
+  description: Basic term for human nose, but not specifically the anatomical form if different.
+Avoid a specific term for "nostrils" if possible.
+Also, avoid eliciting terms specifically for "smell" etc.
+
+
+
+
+      example: While fighting, he hit him in the nose. (Kassian)
+
+justification: 
+*************************** 37. row ***************************
+IxElicitation: 213
+         name: ear
+  description: Basic term for human ear, but not specifically the anatomical form if different.
+Avoid terms specifically for "hearing".
+Avoid dual/plural forms where possible.
+Avoid terms specifically for "inner ear".
+
+      example: One ear of his was bigger than the other ear. 
+
+justification: 
+*************************** 38. row ***************************
+IxElicitation: 221
+         name: mouth
+  description: Basic term for the complex of lips and oral cavity in humans, avoiding more technical anatomical terminology if different.
+Avoid terms specifically for "lips" or inner or outer parts.
+
+
+      example: He put his fingers in his mouth.
+justification: 
+*************************** 39. row ***************************
+IxElicitation: 223
+         name: tongue
+  description: Basic term for the human tongue, avoiding more technical anatomical terminology, if different.
+Avoid terms specific to "sense of taste" or "language" where possible.
+
+      example: He stuck his tongue out.
+justification: 
+*************************** 40. row ***************************
+IxElicitation: 224
+         name: tooth
+  description: 
+
+
+Basic and most frequent term for human tooth, avoiding more specifically technical anatomical terminology, if different.
+Avoid terms for specific types of tooth, where possible.
+      example: You can break a tooth while eating hard food. (Kassian)
+justification: Basque has two words for teeth (front and back)! (Kassian)
+*************************** 41. row ***************************
+IxElicitation: 231
+         name: hand
+  description: 
+      example: 
+justification: 
+*************************** 42. row ***************************
+IxElicitation: 241
+         name: neck
+  description: 
+      example: 
+justification: 
+*************************** 43. row ***************************
+IxElicitation: 242
+         name: back
+  description: Not specifically upper back, shoulders, weight-bearing part of the body for carrying.  Also not specifically lower back.
+Of a human rather than of an inanimate object, e.g. house, where a lexical difference exists.
+Possible languages where no generic term - upper or lower?
+      example: I fell over and now my back hurts.
+justification:  
+*************************** 44. row ***************************
+IxElicitation: 251
+         name: foot
+  description: 
+      example: 
+justification: 
+*************************** 45. row ***************************
+IxElicitation: 252
+         name: leg
+  description: 
+      example: 
+justification: 
+*************************** 46. row ***************************
+IxElicitation: 253
+         name: knee
+  description: 
+      example: 
+justification: 
+*************************** 47. row ***************************
+IxElicitation: 255
+         name: thigh
+  description: 
+      example: 
+justification: 
+*************************** 48. row ***************************
+IxElicitation: 261
+         name: blood
+  description: 
+      example: 
+justification: 
+*************************** 49. row ***************************
+IxElicitation: 262
+         name: bone
+  description: 
+      example: 
+justification: 
+*************************** 50. row ***************************
+IxElicitation: 263
+         name: skin
+  description: 
+      example: 
+justification: 
+*************************** 51. row ***************************
+IxElicitation: 264
+         name: fingernail
+  description: 
+      example: 
+justification: 
+*************************** 52. row ***************************
+IxElicitation: 265
+         name: claw
+  description: 
+      example: 
+justification: 
+*************************** 53. row ***************************
+IxElicitation: 271
+         name: belly (stomach)
+  description: 
+      example: 
+justification: 
+*************************** 54. row ***************************
+IxElicitation: 272
+         name: guts
+  description: Generic term for the inner organs of the lower torso.
+Avoid specifically anatomical terminology, where different.
+Avoid terms specifically for intestinal pipes or bowels.
+Avoid culinary terminology.
+      example: He cut open the animal and pulled out its guts.
+justification: 
+*************************** 55. row ***************************
+IxElicitation: 273
+         name: navel
+  description: 
+      example: 
+justification: 
+*************************** 56. row ***************************
+IxElicitation: 274
+         name: breast
+  description: 
+      example: 
+justification: 
+*************************** 57. row ***************************
+IxElicitation: 281
+         name: heart
+  description: 
+      example: 
+justification: 
+*************************** 58. row ***************************
+IxElicitation: 284
+         name: liver
+  description: 
+      example: 
+justification: 
+*************************** 59. row ***************************
+IxElicitation: 301
+         name: animal
+  description: Generic term for (land, mammal, mid-sized) 'animal' and not, e.g. 'wild animal', 'domestic animal'.
+Avoid 'beast' type words, with additional connotations of aggressive, dangerous, ferocious.
+Many languages don't have a generic term to bring together wild and domesticated animal.  In that case, the word for a non-domesticate.
+No words that specifically denote a domesticated animal.
+A word that can refer to a non-domesticated animal (optionally, can also refer to a domesticated one, but must be able to cover non-domesticates).
+      example:  
+justification:  
+*************************** 60. row ***************************
+IxElicitation: 312
+         name: dog
+  description: 
+      example: 
+justification: 
+*************************** 61. row ***************************
+IxElicitation: 321
+         name: bird
+  description: 
+      example: 
+justification: 
+*************************** 62. row ***************************
+IxElicitation: 324
+         name: fish
+  description: 
+      example: 
+justification: 
+*************************** 63. row ***************************
+IxElicitation: 341
+         name: snake
+  description: 
+      example: 
+justification: 
+*************************** 64. row ***************************
+IxElicitation: 342
+         name: worm
+  description: 
+      example: 
+justification: 
+*************************** 65. row ***************************
+IxElicitation: 343
+         name: louse
+  description: 
+      example: 
+justification: 
+*************************** 66. row ***************************
+IxElicitation: 350
+         name: ant
+  description: 
+      example: 
+justification: 
+*************************** 67. row ***************************
+IxElicitation: 351
+         name: fly (noun)
+  description: 
+      example: 
+justification: 
+*************************** 68. row ***************************
+IxElicitation: 381
+         name: egg
+  description: 
+      example: 
+justification: 
+*************************** 69. row ***************************
+IxElicitation: 382
+         name: horn
+  description: 
+      example: 
+justification: 
+*************************** 70. row ***************************
+IxElicitation: 383
+         name: tail
+  description: 
+      example: 
+justification: 
+*************************** 71. row ***************************
+IxElicitation: 384
+         name: wing
+  description: 
+      example: 
+justification: 
+*************************** 72. row ***************************
+IxElicitation: 385
+         name: feather
+  description: 
+      example: 
+justification: 
+*************************** 73. row ***************************
+IxElicitation: 401
+         name: person
+  description: 
+      example: 
+justification: 
+*************************** 74. row ***************************
+IxElicitation: 402
+         name: man
+  description: 
+      example: 
+justification: 
+*************************** 75. row ***************************
+IxElicitation: 403
+         name: woman
+  description: 
+      example: 
+justification: 
+*************************** 76. row ***************************
+IxElicitation: 405
+         name: child
+  description: Ongoing difficulty as many languages distinguish between the kinship term, i.e. "offspring" and the term for a young human being, e.g. "youth". Defined on the Leipzig-Jakarta list as the kinship term and this is what we should probably go for. e.g. she has three children (CA)
+Possible distinction between younger and older children too. Irish has this, as well as a collective term for children in general, i.e. clann. (CA)
+      example: She has three children (CA)
+justification:  
+*************************** 77. row ***************************
+IxElicitation: 410
+         name: name
+  description: 
+      example: 
+justification: 
+*************************** 78. row ***************************
+IxElicitation: 431
+         name: mother
+  description: 
+      example: 
+justification: 
+*************************** 79. row ***************************
+IxElicitation: 432
+         name: father
+  description: 
+      example: 
+justification: 
+*************************** 80. row ***************************
+IxElicitation: 435
+         name: husband
+  description: 
+      example: 
+justification: 
+*************************** 81. row ***************************
+IxElicitation: 436
+         name: wife
+  description: 
+      example: 
+justification: 
+*************************** 82. row ***************************
+IxElicitation: 501
+         name: day
+  description: 
+      example: 
+justification: 
+*************************** 83. row ***************************
+IxElicitation: 502
+         name: night
+  description: 
+      example: 
+justification: 
+*************************** 84. row ***************************
+IxElicitation: 505
+         name: yesterday
+  description: 
+      example: 
+justification: 
+*************************** 85. row ***************************
+IxElicitation: 511
+         name: sun
+  description: 
+      example: 
+justification: 
+*************************** 86. row ***************************
+IxElicitation: 512
+         name: moon
+  description: 
+      example: 
+justification: 
+*************************** 87. row ***************************
+IxElicitation: 513
+         name: star
+  description: 
+      example: 
+justification: 
+*************************** 88. row ***************************
+IxElicitation: 515
+         name: sky
+  description: 
+      example: 
+justification: 
+*************************** 89. row ***************************
+IxElicitation: 517
+         name: shadow
+  description: 
+      example: 
+justification: 
+*************************** 90. row ***************************
+IxElicitation: 521
+         name: water
+  description: 
+      example: 
+justification: 
+*************************** 91. row ***************************
+IxElicitation: 522
+         name: river
+  description: 
+      example: 
+justification: 
+*************************** 92. row ***************************
+IxElicitation: 523
+         name: lake
+  description: 
+      example: 
+justification: 
+*************************** 93. row ***************************
+IxElicitation: 524
+         name: sea
+  description: 
+      example: 
+justification: 
+*************************** 94. row ***************************
+IxElicitation: 531
+         name: mountain
+  description: 
+      example: 
+justification: 
+*************************** 95. row ***************************
+IxElicitation: 541
+         name: fire
+  description: 
+      example: 
+justification: 
+*************************** 96. row ***************************
+IxElicitation: 542
+         name: smoke
+  description: 
+      example: 
+justification: 
+*************************** 97. row ***************************
+IxElicitation: 543
+         name: ash
+  description: Cold, reduced to powder, not hot embers and charred material, white/grey rather than charred black. 
+No specific sense of the remains of anything specific (e.g. cremation), so not really English plural ashes.
+The material as a mass noun, so more English singular ash than ashes (but obviously, not the tree species!)
+Ashes as the basic result of combustion of wood, grass, dry dung (not after cremation, as in Russian прах). 
+
+Not to be confused with special words for “fly ash”, “tobacco ashes”, “volcanic ash”, or “embers” (hot ashes/coals, cf. context 3). (Kassian et al. 2010)
+
+
+      example: There was nothing left but ash.
+justification:  
+*************************** 98. row ***************************
+IxElicitation: 551
+         name: stone
+  description: 
+      example: 
+justification: 
+*************************** 99. row ***************************
+IxElicitation: 552
+         name: earth (ground / soil)
+  description: 
+      example: 
+justification: 
+*************************** 100. row ***************************
+IxElicitation: 553
+         name: dust
+  description: 
+      example: 
+justification: 
+*************************** 101. row ***************************
+IxElicitation: 554
+         name: sand
+  description: 
+      example: 
+justification: 
+*************************** 102. row ***************************
+IxElicitation: 581
+         name: rain
+  description: 
+      example: 
+justification: 
+*************************** 103. row ***************************
+IxElicitation: 582
+         name: snow
+  description: 
+      example: 
+justification: 
+*************************** 104. row ***************************
+IxElicitation: 583
+         name: ice
+  description: 
+      example: 
+justification: 
+*************************** 105. row ***************************
+IxElicitation: 584
+         name: cloud
+  description: 
+      example: 
+justification: 
+*************************** 106. row ***************************
+IxElicitation: 585
+         name: wind
+  description: 
+      example: 
+justification: 
+*************************** 107. row ***************************
+IxElicitation: 586
+         name: fog
+  description: 
+      example: 
+justification: 
+*************************** 108. row ***************************
+IxElicitation: 603
+         name: meat SW flesh
+  description: 
+      example: 
+justification: 
+*************************** 109. row ***************************
+IxElicitation: 604
+         name: salt
+  description: 
+      example: 
+justification: 
+*************************** 110. row ***************************
+IxElicitation: 606
+         name: fat (grease)
+  description: 
+      example: 
+justification: 
+*************************** 111. row ***************************
+IxElicitation: 608
+         name: seed
+  description: 
+      example: 
+justification: 
+*************************** 112. row ***************************
+IxElicitation: 609
+         name: fruit
+  description: 
+      example: 
+justification: 
+*************************** 113. row ***************************
+IxElicitation: 621
+         name: tree
+  description: 
+      example: 
+justification: 
+*************************** 114. row ***************************
+IxElicitation: 622
+         name: forest SW, woods
+  description: 
+      example: 
+justification: 
+*************************** 115. row ***************************
+IxElicitation: 623
+         name: bark
+  description: 
+      example: 
+justification: 
+*************************** 116. row ***************************
+IxElicitation: 624
+         name: root
+  description: 
+      example: 
+justification: 
+*************************** 117. row ***************************
+IxElicitation: 626
+         name: leaf
+  description: 
+      example: 
+justification: 
+*************************** 118. row ***************************
+IxElicitation: 628
+         name: stick
+  description: 
+      example: 
+justification: 
+*************************** 119. row ***************************
+IxElicitation: 631
+         name: grass
+  description: 
+      example: 
+justification: 
+*************************** 120. row ***************************
+IxElicitation: 632
+         name: flower
+  description: 
+      example: 
+justification: 
+*************************** 121. row ***************************
+IxElicitation: 651
+         name: house
+  description: 
+      example: 
+justification: 
+*************************** 122. row ***************************
+IxElicitation: 662
+         name: rope
+  description: CANDIDATE FOR EXCLUSION?
+
+1. He tied the logs together with rope.
+2. She tied the boat to the jetty with a rope.
+
+Try to avoid eliciting terms for related materials such as string, twine, etc. Contexts here indicate the strength of rope, as opposed to strong or twine, which couldn't be used for the saem purposes.
+
+      example: 
+justification: Tendency to proliferation of terms for different types of rope, different materials etc., sometimes difficult to untangle.
+*************************** 123. row ***************************
+IxElicitation: 681
+         name: road / path
+  description: 
+      example: 
+justification: 
+*************************** 124. row ***************************
+IxElicitation: 701
+         name: black
+  description: The natural colour of charcoal.
+Avoid terms meaning "dark" or "dirty".
+      example: The sky was moonless and black (?)
+
+justification:  
+*************************** 125. row ***************************
+IxElicitation: 702
+         name: white
+  description: Avoid terms specifically meaning "pure".
+Avoid terms for "bright", where different.
+
+      example: There is a white cloud in the sky.
+justification: Snow not so universal, milk not necessarily white. Babies' teeth?
+*************************** 126. row ***************************
+IxElicitation: 703
+         name: red
+  description: The natural color of arterial blood from a fresh wound. (Kassian)
+Avoid terms specifically for hair colour.
+Avoid terms specifically for the colour of fire.
+      example: Blood is red.
+justification:  
+*************************** 127. row ***************************
+IxElicitation: 704
+         name: green
+  description: Most generic term for the colour of fresh, verdant foliage.
+Avoid terms specifically meaning "grass", unless that is the most basic term.
+Avoid terms specifically for "unripe" or "fresh"
+      example: The grass was fresh and green.
+justification:  
+*************************** 128. row ***************************
+IxElicitation: 705
+         name: yellow
+  description: Avoid terms specifically describing gold.
+Avoid terms specificially for hair colour.
+
+      example: The natural color of egg yolk. (midday sun?)
+justification:  
+*************************** 129. row ***************************
+IxElicitation: 711
+         name: big
+  description: 
+      example: 
+justification: 
+*************************** 130. row ***************************
+IxElicitation: 717
+         name: small
+  description: 
+      example: 
+justification: 
+*************************** 131. row ***************************
+IxElicitation: 721
+         name: long
+  description: 
+      example: 
+justification: 
+*************************** 132. row ***************************
+IxElicitation: 722
+         name: short
+  description: 
+      example: 
+justification: 
+*************************** 133. row ***************************
+IxElicitation: 731
+         name: round
+  description: 
+      example: 
+justification: 
+*************************** 134. row ***************************
+IxElicitation: 732
+         name: straight
+  description: PROPOSAL (MJCS):
+
+Most generic term describing the path of an un-curved line.
+Avoid terms specifically meaning 'moral correctness' or 'proper conduct'.
+Avoid terms specifically meaning 'straight ahead' in spatial directions (implying goal of motion).
+      example: This stick is straight, but that one is bent.
+justification: Semantic extensions of 'straight' often spill over to metaphorical meanings implying 'correct' behaviour.
+*************************** 135. row ***************************
+IxElicitation: 735
+         name: thick
+  description: PROPOSAL (MJCS):
+
+Most generic word describing a relatively great extension between the opposite surfaces or sides. (cf. OED definition).
+Avoid terms specifically meaning 'fat(ness)', 'plump' (of people or animals).
+Avoid terms confusing English 'fat' (material).
+Avoid terms referring to comparative dilution of liquid solution (e.g. 'blood is thicker than water')
+
+      example: That tree trunk is thick; it would take a long time cut through.
+justification: English term 'fat' for 'thick', 'plump' (describing the body) may cause confusion in the elicitation of the term.
+*************************** 136. row ***************************
+IxElicitation: 736
+         name: thin
+  description: PROPOSAL (MJCS): 
+
+Most generic word describing a relatively small extension between the opposite surfaces or sides.
+Avoid terms referring to dilute liquids or solutions.
+Avoid terms referring to thinly distributed material (e.g. thin hair).
+      example: This leaf is very thin.
+justification: Justification?
+*************************** 137. row ***************************
+IxElicitation: 737
+         name: narrow
+  description: 
+      example: 
+justification: 
+*************************** 138. row ***************************
+IxElicitation: 738
+         name: wide
+  description: 
+      example: 
+justification: 
+*************************** 139. row ***************************
+IxElicitation: 741
+         name: sharp
+  description: 
+      example: 
+justification: 
+*************************** 140. row ***************************
+IxElicitation: 742
+         name: blunt
+  description: 
+      example: 
+justification: 
+*************************** 141. row ***************************
+IxElicitation: 743
+         name: bitter
+  description: 
+      example: 
+justification: 
+*************************** 142. row ***************************
+IxElicitation: 745
+         name: smooth
+  description: 
+      example: 
+justification: 
+*************************** 143. row ***************************
+IxElicitation: 747
+         name: hard
+  description: 
+      example: 
+justification: 
+*************************** 144. row ***************************
+IxElicitation: 752
+         name: old
+  description: 
+      example: 
+justification: 
+*************************** 145. row ***************************
+IxElicitation: 771
+         name: good
+  description: 
+      example: 
+justification: 
+*************************** 146. row ***************************
+IxElicitation: 772
+         name: bad
+  description: Most generic term for the opposition good and bad.
+Antonym of No. 64 'good'. In the sense of 'deleterious, unsuitable', not 'rotten'. Try to elicit lots of oppositions to get the generic antonym.
+No necessary implication of moral badness, not human or animate,
+      example: Is it a good day or a bad day for a picnic?
+Is it a good idea or a bad idea?
+justification:  
+*************************** 147. row ***************************
+IxElicitation: 773
+         name: correct
+  description: CANDIDATE FOR SPLIT? - FACTUAL VS MORAL/LEGAL/RELIGIOUS
+
+Most generic adjective for factual correctness.
+Try to avoid terms which refer specifically to moral or social ideas of what is proper or fitting.
+Not to be confused with "rightside".
+Not to be confused with the noun "a right"
+
+      example: She got the answer to my question right, but he got it wrong.
+
+justification: Some languages differentiate moral from factual correctness. Possibility of idiomatic terms for answering questions merits consideration (example may need changed).
+In older languages moral/religious/legal correctness might be better attested.
+Distinguish from "wise" if we want to split here.
+*************************** 148. row ***************************
+IxElicitation: 777
+         name: dirty
+  description: 
+      example: 
+justification: 
+*************************** 149. row ***************************
+IxElicitation: 780
+         name: rotten
+  description: Most generic adjective for decomposing or decomposed solid food, typically fruit.
+Try to avoid terms for "mouldy".
+Try to avoid terms specifically for meat or decomposing flesh.
+Try to avoid terms specifically for wood.
+      example: That (insert name of local fruit) is rotten.
+justification: Some language, e.g. Slavic, differ between wood and food.
+The original guidelines in IELex1 specified wood. We chose instead food as it is more universal, and, we felt, more basic.
+"1. A healthy tree is hard, a rotten tree is soft.
+2. Don't sit on that, the wood is rotten!
+Especially of logs. Not of fruit or food."
+*************************** 150. row ***************************
+IxElicitation: 782
+         name: all
+  description: The “plural” ‘all’ (= Latin omnis). Not to be confused with ‘each, every’ (cf. context 3). If possible, should be separated from the “singular” ‘all’ (Latin totus, in contexts like: All of the water in the lake/pool became frozen/evaporated; He has eaten all the meat), which we recommend to exclude from the list. (Kassian et al. 2010)
+
+
+
+
+      example: He has cut down all the trees.
+justification: All in the singular with a mass noun can be a different root, e.g. in some Slavic languages.
+Inanimate rather than animate in the example, because animates are more likely to have a special form for 'all'.
+*************************** 151. row ***************************
+IxElicitation: 783
+         name: many
+  description: 
+      example: 
+justification: 
+*************************** 152. row ***************************
+IxElicitation: 784
+         name: full
+  description: 
+      example: 
+justification: 
+*************************** 153. row ***************************
+IxElicitation: 786
+         name: heavy
+  description: 
+      example: 
+justification: 
+*************************** 154. row ***************************
+IxElicitation: 788
+         name: far (away)
+  description: PROPOSAL (MJCS)
+
+Most generic word indicating distal deixis from a centre of reference to the speaker.  "For languages which distinguish between adjectives and adverbs, adverbial use of the word is preferred." (Kassian et al. 2010).
+
+
+      example: You can see the mountain far (away) on the horizon.
+justification: Some languages with large adjectival classes may derive words for "far" from an adjective.
+*************************** 155. row ***************************
+IxElicitation: 789
+         name: near
+  description: PROPOSAL (MJCS)
+
+Most generic word indicating proximal deixis from a centre of reference to the speaker.  "For languages which distinguish between adjectives and adverbs, adverbial use of the word is preferred." (Kassian et al. 2010).
+      example: That stone is near(by).
+justification: See "far"
+*************************** 156. row ***************************
+IxElicitation: 791
+         name: warm / hot
+  description: 
+      example: 
+justification: 
+*************************** 157. row ***************************
+IxElicitation: 792
+         name: cold
+  description: 
+      example: 
+justification: 
+*************************** 158. row ***************************
+IxElicitation: 793
+         name: dry
+  description: 
+      example: 
+justification: 
+*************************** 159. row ***************************
+IxElicitation: 794
+         name: wet
+  description: 
+      example: 
+justification: 
+*************************** 160. row ***************************
+IxElicitation: 796
+         name: sweet
+  description: 
+      example: 
+justification: 
+*************************** 161. row ***************************
+IxElicitation: 798
+         name: new
+  description: 
+      example: 
+justification: 
+*************************** 162. row ***************************
+IxElicitation: 799
+         name: other
+  description: 1. This one is good but the other one is the best.
+2. He told the other boys that they could not go.
+3. If your shoes are wet, wear your other ones (?).
+
+Problem in 1 is that the context may resemble the deixis contexts too closely and thus prevent elicitation of all the terms required. Also 'others' vs 'other ones' - this may impact on responses.
+
+Most generic term describing alternative member of a closed set of two inanimate objects.
+
+Avoid terms for "one more", "next", "the second" and counting terms.
+Avoid terms specifically for "different" or "additional".
+
+      example: He opened one eye and kept the other eye closed.
+justification: Some languages differentiate between the alternative of a closed set of two and the alternative of multiple objects.
+*************************** 163. row ***************************
+IxElicitation: 801
+         name: go
+  description: Most generic intransitive verb for human self-motion to/towards a goal.
+Avoid terms specifically for transport, riding etc.
+Avoid terms specifically for going by foot.
+Avoid terms specifically for "travel" or "move".
+Avoid terms specifically with inchoative meaning.
+Be careful of the future connotations of the English progressive.
+      example: I saw him on the road. I don't know where he was going.
+justification: Some languages distinguish going by vehicle or not, e.g. German.
+Walking or going by foot should be specifically avoided, e.g. It. andare a piedi.
+Progressive in the example to avoid habitual or inchoative readings.
+*************************** 164. row ***************************
+IxElicitation: 802
+         name: come
+  description: Most generic intransitive verb for human self-motion from a sourcel.
+Avoid terms specifically for transport, riding etc.
+Avoid terms specifically for going by foot.
+Avoid terms specifically for "travel" or "move".
+Avoid terms specifically with inchoative meaning.
+Avoid terms for "come from" as geographical origin.
+      example: I saw him on the road. I don't know where he was coming from.
+justification: See "go".
+
+*************************** 165. row ***************************
+IxElicitation: 803
+         name: walk
+  description: Most generic verb for motion of human beings with the feet.
+Try to avoid specific terms denoting speed of movement, e.g. "run", etc.
+
+      example: People can walk but fish cannot.
+justification: 
+*************************** 166. row ***************************
+IxElicitation: 804
+         name: run
+  description: Most generic intransitive verb for swift motion of human beings with the feet.
+Avoid terms meaning "function", "manage" etc..
+Avoid terms for movement of e.g. liquids, where different.
+Avoid terms specifically for animals, where different.
+      example:  Can you run fast?
+justification:  
+*************************** 167. row ***************************
+IxElicitation: 805
+         name: carry
+  description: 
+      example: 
+justification: 
+*************************** 168. row ***************************
+IxElicitation: 806
+         name: take away
+  description: 
+      example: 
+justification: 
+*************************** 169. row ***************************
+IxElicitation: 811
+         name: stand
+  description: 
+      example: 
+justification: 
+*************************** 170. row ***************************
+IxElicitation: 812
+         name: sit
+  description: 
+      example: 
+justification: 
+*************************** 171. row ***************************
+IxElicitation: 813
+         name: fall
+  description: 
+      example: 
+justification: 
+*************************** 172. row ***************************
+IxElicitation: 814
+         name: lie
+  description: 
+      example: 
+justification: 
+*************************** 173. row ***************************
+IxElicitation: 815
+         name: turn
+  description: Most generic transitive verb used for incomplete rotation of an inanimate object on a horizontal plane.
+Try to avoid eliciting phrasal verbs (or equivalents) with meanings such as 'turn over', 'turn around' even if these may have similar stems.
+Avoid torsional movement, e.g. "twist".
+
+      example: Wheel turning?
+justification: Possibility of languages differentiating horizontal and vertical rotation?
+Incomplete rotation to avoid "rotate" etc.
+*************************** 174. row ***************************
+IxElicitation: 821
+         name: swim
+  description: 
+      example: 
+justification: 
+*************************** 175. row ***************************
+IxElicitation: 822
+         name: fly
+  description: Of birds, denoting neutral movement through the sky (but not ‘to fly off’, ‘to fly away’ etc., frequently denoted by different verbs). Should be kept apart from specific types of flying (‘to soar’, ‘to flit’, etc.). On rare occasions a neutral iterative verb ‘to fly’ (Where is the bird flying?) and a more marked habitual verb ‘to fly’ (Little chicks do not yet know how to fly) can contain different roots that is a symmetric correspondence to the frequent root opposition ‘to go’ ~ ‘to walk’ (see No.33). In such a case both roots can be taken as synonyms. NB: this entry does not refer to the noun ‘fly’ (insect)! (Kassian et al. 2010)
+      example: Birds can fly but people cannot. (close to Kassian)
+justification: Slavic directionality issue.
+*************************** 176. row ***************************
+IxElicitation: 825
+         name: pull (on)
+  description: 
+      example: 
+justification: 
+*************************** 177. row ***************************
+IxElicitation: 826
+         name: throw
+  description: 
+      example: 
+justification: 
+*************************** 178. row ***************************
+IxElicitation: 827
+         name: hide
+  description: 
+      example: 
+justification: 
+*************************** 179. row ***************************
+IxElicitation: 831
+         name: eat
+  description: 
+      example: 
+justification: 
+*************************** 180. row ***************************
+IxElicitation: 832
+         name: drink
+  description: 
+      example: 
+justification: 
+*************************** 181. row ***************************
+IxElicitation: 833
+         name: bite
+  description: 
+      example: 
+justification: 
+*************************** 182. row ***************************
+IxElicitation: 834
+         name: suck
+  description: 
+      example: 
+justification: 
+*************************** 183. row ***************************
+IxElicitation: 837
+         name: spit
+  description: Most generic verb for expelling saliva from the mouth.
+Avoid terms specifically for spitting out an object, e.g. food.
+Avoid terms specifically for spitting at a person?
+
+      example: He spat on the ground.
+justification:  
+*************************** 184. row ***************************
+IxElicitation: 841
+         name: sleep
+  description: 
+      example: 
+justification: 
+*************************** 185. row ***************************
+IxElicitation: 842
+         name: live
+  description: 
+      example: 
+justification: 
+*************************** 186. row ***************************
+IxElicitation: 843
+         name: die
+  description: 
+      example: 
+justification: 
+*************************** 187. row ***************************
+IxElicitation: 844
+         name: kill
+  description: 
+      example: 
+justification: 
+*************************** 188. row ***************************
+IxElicitation: 851
+         name: see
+  description: 
+      example: 
+justification: 
+*************************** 189. row ***************************
+IxElicitation: 852
+         name: hear
+  description: 
+      example: 
+justification: 
+*************************** 190. row ***************************
+IxElicitation: 854
+         name: smell
+  description: Transitive with experiencer subject ('perceive odour') rather than intransitive source subject or active subject.
+
+Not a verb specifically for emitting or producing an odour, e.g. "the food smells good".
+Not a verb specifically for actively smelling something, e.g. "she knelt down and smelled the flowers"
+      example: I can smell smoke
+justification: Different verbs for smelling actively and passively (cf. look-see, listen-hear) in Slavic. Passive forms chosen here as the Swadesh term on that model.
+*************************** 191. row ***************************
+IxElicitation: 855
+         name: know
+  description: 
+      example: 
+justification: 
+*************************** 192. row ***************************
+IxElicitation: 856
+         name: think (over, about)
+  description: Most generic verb for active mental process, specifically cogitate.
+Avoid verbs specifically for having an opinion.
+Avoid verbs which specifically imply pondering or consideration.
+Avoid verbs which specifically involve decision making.
+Avoid, obviously, think that, i.e. "believe that" etc.
+
+      example: What are you doing? I'm just thinking.
+justification: Various
+*************************** 193. row ***************************
+IxElicitation: 858
+         name: laugh
+  description: 
+      example: 
+justification: 
+*************************** 194. row ***************************
+IxElicitation: 859
+         name: cry
+  description: 
+      example: 
+justification: 
+*************************** 195. row ***************************
+IxElicitation: 860
+         name: play
+  description: Verb, typically transitive, for engaging in activity for the purpose of amusement, not necessarily competitive.
+Avoid the meaning of playing a musical instrument.
+
+      example: They are playing a game outside.
+justification: Irish and Slavic languages clearly distinguish terms for children playing (having fun) and playing games.
+*************************** 196. row ***************************
+IxElicitation: 861
+         name: do, make (to)
+  description: 
+      example: 
+justification: 
+*************************** 197. row ***************************
+IxElicitation: 862
+         name: give
+  description: 
+      example: 
+justification: 
+*************************** 198. row ***************************
+IxElicitation: 867
+         name: blow
+  description: 
+      example: 
+justification: 
+*************************** 199. row ***************************
+IxElicitation: 868
+         name: burn
+  description: Most generic intransitive verb for process of combustion of material 
+Avoid inchoatives, e.g. "set on fire".
+Avoid perfectives "burn up/down".
+Avoid verbs that specifically focus on danger, e.g. "on fire".
+
+
+
+      example: The wood is burning in the fire.
+justification: 
+*************************** 200. row ***************************
+IxElicitation: 869
+         name: flow
+  description: Most generic, usually intransitive, verb for fluidic motion, typically referring to a liquid.
+
+      example: The river flows, e.g. past the village, to the sea etc.
+justification: 
+*************************** 201. row ***************************
+IxElicitation: 870
+         name: float
+  description: 
+      example: 
+justification: 
+*************************** 202. row ***************************
+IxElicitation: 872
+         name: wash
+  description: 
+      example: 
+justification: 
+*************************** 203. row ***************************
+IxElicitation: 874
+         name: sew
+  description: 
+      example: 
+justification: 
+*************************** 204. row ***************************
+IxElicitation: 881
+         name: hit
+  description: 
+      example: 
+justification: 
+*************************** 205. row ***************************
+IxElicitation: 883
+         name: push
+  description: Most generic transitive verb for causing movement away of an inanimate object with the hands, typically on a horizontal plane.
+Avoid terms specifically indicating force, e.g. "shove".
+Avoid terms specifically for causing something to fall, e.g. "push over".
+Avoid terms specifically for applying pressure, but not causing movement, e.g. "press".
+Avoid more general terms for change of position, e.g. "move", "carry".
+Avoid terms specifically involving rotation, e.g. "roll".
+
+      example: He is pushing the boat across the sand.
+justification: 
+*************************** 206. row ***************************
+IxElicitation: 884
+         name: grind
+  description: 
+      example: 
+justification: 
+*************************** 207. row ***************************
+IxElicitation: 885
+         name: rub
+  description: 
+      example: 
+justification: 
+*************************** 208. row ***************************
+IxElicitation: 887
+         name: cut
+  description: 
+      example: 
+justification: 
+*************************** 209. row ***************************
+IxElicitation: 888
+         name: split
+  description: PROBLEMATIC MEANING
+
+Transitive verb for dividing something into a, typically small, number of parts.
+Try to avoid terms meaning "separate".
+Try to avoid terms especially for only two parts, e.g. "halve".
+Similarly, try to avoid terms for a larger number of parts, e.g. "fragment", "shatter" etc.
+
+
+      example: 
+justification: Slavic has a specific term for splitting wood.
+*************************** 210. row ***************************
+IxElicitation: 889
+         name: dig
+  description: 
+      example: 
+justification: 
+*************************** 211. row ***************************
+IxElicitation: 892
+         name: hunt
+  description: 
+      example: 
+justification: 
+*************************** 212. row ***************************
+IxElicitation: 893
+         name: hold/?take
+  description: 
+      example: 
+justification: 
+*************************** 213. row ***************************
+IxElicitation: 894
+         name: fight
+  description: 
+      example: 
+justification: 
+*************************** 214. row ***************************
+IxElicitation: 895
+         name: fear
+  description: 
+      example: 
+justification: 
+*************************** 215. row ***************************
+IxElicitation: 896
+         name: count
+  description: 
+      example: 
+justification: 
+*************************** 216. row ***************************
+IxElicitation: 897
+         name: breathe
+  description: 
+      example: 
+justification: 
+*************************** 217. row ***************************
+IxElicitation: 898
+         name: freeze
+  description: 
+      example: 
+justification: 
+*************************** 218. row ***************************
+IxElicitation: 900
+         name: vomit
+  description: 
+      example: 
+justification: 
+*************************** 219. row ***************************
+IxElicitation: 901
+         name: tie
+  description: 
+      example: 
+justification: 
+*************************** 220. row ***************************
+IxElicitation: 902
+         name: squeeze
+  description: CANDIDATE FOR EXCLUSION?
+
+Most generic transitive verb for applying pressure with the hand in order to compress it.
+      example: Don't squeeze the ball - you'll burst it!
+justification: Many languages just seem to use the word for "press".
+*************************** 221. row ***************************
+IxElicitation: 903
+         name: swell
+  description: Verb used for the, especially abnormal, expansion of part of the human body.
+Avoid specialised medical terminology.
+      example: His arm swelled after he was injured.
+justification: 
+*************************** 222. row ***************************
+IxElicitation: 904
+         name: say
+  description: 
+      example: 
+justification: 
+*************************** 223. row ***************************
+IxElicitation: 905
+         name: scratch (itch?)
+  description: 
+      example: 
+justification: 
+*************************** 224. row ***************************
+IxElicitation: 906
+         name: stab
+  description: CANDIDATE FOR EXCLUSION?
+
+Transitive verb for sticking a sharp instrument, typically a knife, in an animate being, typically a human being, causing serious harm but without necessary intent to kill.
+Specification of the instrument may or may not be obligatory.
+Intent to cause (serious) harm, not e.g. "prick".
+Avoid terms for going straight through the human body, e.g. "run through"
+      example: I stabbed him in the belly (with a knife).
+justification: 
+*************************** 225. row ***************************
+IxElicitation: 907
+         name: sing
+  description: 
+      example: 
+justification: 
+*************************** 226. row ***************************
+IxElicitation: 995
+         name: wipe
+  description: 
+      example: 
+justification: 
