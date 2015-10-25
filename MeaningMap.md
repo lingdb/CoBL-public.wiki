@@ -1,6 +1,6 @@
 Meaning | Has description? | Has example? | Has justification?
 ------- | ---------------- | ------------ | ------------------
-[all](all) | ? | ? | ?
+[all](all) | Yes | Yes | Yes
 [and](and) | ? | ? | ?
 [animal](animal) | ? | ? | ?
 [ant](ant) | ? | ? | ?
