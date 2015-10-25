@@ -1,3 +1,4 @@
 Welcome to the ielex2 wiki!
 
-This page is currently a placeholder that will later on be filled with more useful information.
+There is a [Table](IxElicitationMap) that maps IxElicitation to Meaning articles.
+There is also a [Table](MeaningMap) that lists all meanings alphabetically and documents their progress.
