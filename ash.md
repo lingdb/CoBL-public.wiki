@@ -7,4 +7,4 @@ Ashes as the basic result of combustion of wood, grass, dry dung (not after crem
 Not to be confused with special words for “fly ash”, “tobacco ashes”, “volcanic ash”, or “embers” (hot ashes/coals, cf. context 3). (Kassian et al. 2010)
 ##example:
 There was nothing left but ash.
-##justification:
+##justification: Russian has different terms for ash after cremation etc.
