@@ -5,4 +5,4 @@ Of a human rather than of an inanimate object, e.g. house, where a lexical diffe
 Possible languages where no generic term - upper or lower?
 ##example:
 I fell over and now my back hurts.
-##justification:
+##justification: Possible issues here if a language has two terms - upper back vs lower back. In these cases, is there a need to specify?
