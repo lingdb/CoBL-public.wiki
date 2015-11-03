@@ -4,7 +4,8 @@ The regular antonym of 'warm/hot'. The most common term, typically adjectival, f
 Aim for the term covering the broadest range of tactile, ambient and personal uses.
 Avoid terms specifically for food or water?
 Avoid terms for "very/ice old"
-Avoid specific terms such as "ice cold". Avoid terms specifically for things which have been cooled.
+Avoid specific terms such as "ice cold". Avoid terms specifically for things which have been cooled.  
+
 The regular antonym of ‘hot’. Should be separated from more specific temperature characteristics (‘ice-cold’, ‘cool’, etc.). 'Cold water' seems more easily elicited than 'cold weather' although the two may require different basic stems; if so, both should be noted. (Kassian et al. 2010)
 ##example:
 1. The water in this bowl is cold, the water in that bowl is hot.
