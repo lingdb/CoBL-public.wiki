@@ -8,4 +8,5 @@ Not specifically in(side) a container – see entry for IN.
 As generic as possible.
 ##example:
 He stopped at the rock half way to the village.
-##justification: Various issues, such as in Polish, where there is a different word for "at/beside a tall object", e.g. a tree. Refer to framenet.
+##justification:
+Various issues, such as in Polish, where there is a different word for "at/beside a tall object", e.g. a tree. Refer to framenet.
