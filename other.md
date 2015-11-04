@@ -7,7 +7,9 @@ Problem in 1 is that the context may resemble the deixis contexts too closely an
 Most generic term describing alternative member of a closed set of two inanimate objects.
 Avoid terms for "one more", "next", "the second" and counting terms.
 Avoid terms specifically for "different" or "additional".
+
 ##example:
 He opened one eye and kept the other eye closed.
+
 ##justification:
 Some languages differentiate between the alternative of a closed set of two and the alternative of multiple objects.
