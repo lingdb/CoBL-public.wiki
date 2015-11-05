@@ -9,3 +9,6 @@ Not to be confused with special words for “fly ash”, “tobacco ashes”, �
 There was nothing left but ash.
 ##justification:
 Russian has different terms for ash after cremation etc.
+
+##discussion:
+what about this funny word for ash? do you mean the tree?
