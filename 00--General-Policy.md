@@ -1,5 +1,5 @@
-GENERAL GUIDELINES ON WHICH LEXEME TO CHOOSE FOR A (‘SWADESH’) COMPARISON MEANING 
-ONE, NOT SEVERAL
+# GENERAL GUIDELINES ON WHICH LEXEME TO CHOOSE FOR A (‘SWADESH’) COMPARISON MEANING 
+# ONE, NOT SEVERAL
 No ‘butterfly collecting’!  No multiple (near) ‘synonyms’.  This is the very antithesis of what is required!  What we should absolutely not be doing is:  
 NOT:  “All and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”
 NOT:  “All and any words within the whole polysemic scope of English ‘fight’, ‘burn’, etc..”
@@ -8,22 +8,27 @@ Self-evidently, any basic vocabulary list can only ever aspire to represent a sa
 At the very most, there may be a very few comparison meanings for which it is very difficult indeed to select just one lexeme, since there are two very close synonyms which both fit all the criteria detailed here, and whose usage is roughly 50-50.  In English, perhaps the closest cases would be small/little, big/large, but even there, there are good grounds (see the criteria below) for selecting only the first of each of those pairs as a single lexeme for English.
 For most languages, across our 225 comparison meanings, there will be only a very few for which it is impossible to select between two very close synonyms.  If this happens in any more than ten comparison meanings in any one language, then the policy here is probably not being followed strictly enough, and those cases should be revised. 
 Other cases that at first sight might seem potentially difficult in Spanish, for example, include for pájaro/ave and pez/pescado the comparison meanings BIRD and FISH, but again, applying the criteria here and the specific target senses in our definitions in fact resolve these cases fairly clearly in favour of pájaro and pez respectively.
-THE MOST GENERAL LEXEME IN OUR TARGET SENSE
+
+# THE MOST GENERAL LEXEME IN OUR TARGET SENSE
 The lexeme to choose will be the most general term that also naturally includes in its scope the narrow target sense specified as our comparison meaning.
 As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  This does not mean that the lexeme to choose in English is combust itself, because that is not a general word, but a technical one.  The lexeme burn, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  
-UNMARKED
+
+# UNMARKED
 The lexeme chosen should be a usual default, unmarked term;  more marked terms are not what is required.  Even in cases of very near synonyms, like English small and little, or big and large, the first of each pair is more unmarked, the second more marked.  
 Another useful test is to consider which term is the default term in established expressions to contrast two terms in direct opposition, such as day and night, big and small, old and young, live or die.  
 The default term is also usually the unmarked term in a basic question, such as How big is it? rather than somewhat less normal How large is it?
-REGISTER:  ‘DEFAULT’
+
+# REGISTER:  ‘DEFAULT’
 Normal, default register.  Not children’s words, not markedly formal words, not literary, not technical or scientific, not antiquated, nor vulgar, nor polite or euphemistic.
 E.g. in English use die, not perish, starve, expire, pass away, snuff it, kick the bucket, etc..
-UNMARKED:  LITERAL, NOT FIGURATIVE OR EMOTIVE
+
+# UNMARKED:  LITERAL, NOT FIGURATIVE OR EMOTIVE
 Default and unmarked also generally entails literal, rather than figurative or emotive, i.e. kill not murder or slay;  fly in the literal sense, not equivalents for flee.
-UNMARKED:  NEITHER ‘INTENSIVE’ NOR ‘ATTENUATING’
+
+# UNMARKED:  NEITHER ‘INTENSIVE’ NOR ‘ATTENUATING’
 In English, burn is the default, unmarked term.  Avoid equivalents like blaze that emphasise the intensity of the burning, or indeed equivalents like smoulder that specifically attenuate it.  So the default Spanish lexeme for our comparison meaning BURN is quemar(se), not arder, which bears overtones of intensity.
 Likewise, wet is the default, unmarked term.  Avoid intensive words like soaked, drenched;  and attenuating words like moist, damp.
-MORPHOLOGICALLY SIMPLEX, NOT COMPLEX
+
+# MORPHOLOGICALLY SIMPLEX, NOT COMPLEX
 As a general rule, ‘default’ lexemes for basic meanings will tend to be morphologically simpler rather than more complex.  Particularly with adjectives, for example, the default term will be a bare root more than change of state or resultative formation:  i.e. English black not blackened, Spanish pez not pescado, seco not secado.
 Obviously, if an affix has become fused and effectively reanalysed as part of a root, such that the root alone either no longer exists, or is antiquated in register, or has a different meaning not most closely representing the comparison meaning, then the fused, reanalysed lexeme should indeed be chosen.  
-
