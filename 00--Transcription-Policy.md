@@ -1,2 +1,17 @@
 ##Proto-Indo-European
-For laryngeals use dedicated unicode characters ₁ ₂ ₃ for subscript numbers, e.g. *h₁, *h₂, *h₃.
+
+For the transcription of Proto-Indo-European reconstructed forms IELex2 generally follows the system used in LIV², with the major exception that superscripts used for notation of labiovelars are made with unicode superscript w (i.e. ʷ) rather than superscript u̯. Use e.g. *gʷem- '(wohin)gehen, kommen', *gʷʰen- 'schlagen'.
+
+These are the following general conventions:
+
+For palatovelars use the dedicated unicode character combining inverted breve ̑  (U+0311), i.e. *k̑, *g̑, *g̑ʰ.
+
+For labiovelars use the dedicated unicode character superscript ʷ (U+02B7), i.e. *kʷ, *gʷ, *gʷʰ
+
+For (voiced-)aspirated consonants use the dedicated unicode character superscript ʰ (U+02B0), i.e. *bʰ, *dʰ, *g̑ʰ, *gʰ, *gʷʰ
+
+For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2081) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.
+
+For syllabic liquids and nasals used the dedicated unicode combining ring below ̥  (U+0325), i.e *r̥, *l̥, *m̥, *n̥.
+
+For notation of non-syllabic glides use the dedicated unicode combining breve below ̯  (U+032F), i.e. *i̯, *u̯.
