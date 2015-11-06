@@ -5,5 +5,5 @@ Avoid terms for "cutting off", "cutting through", "cutting in half", "cut into p
 Avoid terms specific to cutting wood.
 
 ##example:
-I cut my finger.
+I've cut my finger; look, it's bleeding.
 ##justification:
