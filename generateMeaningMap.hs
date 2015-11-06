@@ -5,7 +5,7 @@ module Main where
 
 import qualified Data.List as List
 
-mapFile = "MeaningMap.md"
+mapFile = "00--MeaningMap.md"
 
 mappedFiles :: IO [String]
 mappedFiles = do
