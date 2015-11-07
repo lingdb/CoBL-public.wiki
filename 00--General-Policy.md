@@ -1,5 +1,5 @@
-## GENERAL GUIDELINES ON WHICH LEXEME TO CHOOSE FOR A (‘SWADESH’) COMPARISON MEANING 
-### ONE, NOT SEVERAL
+# GENERAL GUIDELINES ON WHICH LEXEME TO CHOOSE FOR A (‘SWADESH’) COMPARISON MEANING 
+## ONE, NOT SEVERAL
 No ‘butterfly collecting’!  No multiple (near) ‘synonyms’.  This is the very antithesis of what is required!  What we should absolutely not be doing is:  
 NOT:  “All and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”
 NOT:  “All and any words within the whole polysemic scope of English _fight_, _burn_, etc..”
@@ -11,12 +11,12 @@ Other cases that at first sight might seem potentially difficult in Spanish, for
 
 ## THE MOST GENERAL LEXEME IN OUR TARGET SENSE
 The lexeme to choose will be the most general term that also naturally includes in its scope the narrow target sense specified as our comparison meaning.
-As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  This does not mean that the lexeme to choose in English is combust itself, because that is not a general word, but a technical one.  The lexeme burn, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  
+As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  This does not mean that the lexeme to choose in English is _combust_ itself, because that is not a general word, but a technical one.  The lexeme _burn_, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  
 
 ## UNMARKED
-The lexeme chosen should be a usual default, unmarked term;  more marked terms are not what is required.  Even in cases of very near synonyms, like English small and little, or big and large, the first of each pair is more unmarked, the second more marked.  
-Another useful test is to consider which term is the default term in established expressions to contrast two terms in direct opposition, such as day and night, big and small, old and young, live or die.  
-The default term is also usually the unmarked term in a basic question, such as How big is it? rather than somewhat less normal How large is it?
+The lexeme chosen should be a usual default, unmarked term;  more marked terms are not what is required.  Even in cases of very near synonyms, like English _small_ and _little_, or _big_ and _large_, the first of each pair is more unmarked, the second more marked.  
+Another useful test is to consider which term is the default term in established expressions to contrast two terms in direct opposition, such as _day_ and _night_, _big_ and _small_, _old_ and _young_, _live_ or _die_.  
+The default term is also usually the unmarked term in a basic question, such as _How big is it?_ rather than somewhat less normal _How large is it_?
 
 ## REGISTER:  ‘DEFAULT’
 Normal, default register.  Not children’s words, not markedly formal words, not literary, not technical or scientific, not antiquated, nor vulgar, nor polite or euphemistic.
