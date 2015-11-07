@@ -1,10 +1,11 @@
-#near:
+#near (ISSUES):
 ##description:
-Most generic word, typically adverbial, indicating proximity to the speaker.
+Most generic word, typically adverbial, indicating proximity.
 Avoid adjectives, if different, e.g. "nearby".
+Avoid dedicated adpositions, e.g. "near (to) the river".
 Avoid terms for "adjacent", "next to" etc.
 
 ##example:
-He lives near here.
+You can walk there in one day; it's near.
 ##justification:
 See "far"
