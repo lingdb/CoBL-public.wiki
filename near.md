@@ -1,8 +1,10 @@
 #near:
 ##description:
-PROPOSAL (MJCS)
-Most generic word indicating proximal deixis from a centre of reference to the speaker.  "For languages which distinguish between adjectives and adverbs, adverbial use of the word is preferred." (Kassian et al. 2010).
+Most generic word, typically adverbial, indicating proximity to the speaker.
+Avoid adjectives, if different, e.g. "nearby".
+Avoid terms for "adjacent", "next to" etc.
+
 ##example:
-That stone is near(by).
+He lives near here.
 ##justification:
 See "far"
