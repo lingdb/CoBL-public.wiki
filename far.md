@@ -1,7 +1,8 @@
-#far (away):
+#far (away) (ISSUES):
 ##description:
-Most generic word, typically adverbial, indicating distance from the speaker.
+Most generic word, typically adverbial, indicating distance from a point of reference.
 Avoid adjectives, if different, e.g. "distant, remote".
+Avoid dedicated adpositions.
 Avoid compound expressions, "far away", unless really the most basic term.
 ##example:
 You can't walk there in one day; it's too far.
