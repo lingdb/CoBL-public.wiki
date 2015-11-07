@@ -1,5 +1,5 @@
-# GENERAL GUIDELINES ON WHICH LEXEME TO CHOOSE FOR A (‘SWADESH’) COMPARISON MEANING 
-## ONE, NOT SEVERAL
+## GENERAL GUIDELINES ON WHICH LEXEME TO CHOOSE FOR A (‘SWADESH’) COMPARISON MEANING 
+### ONE, NOT SEVERAL
 No ‘butterfly collecting’!  No multiple (near) ‘synonyms’.  This is the very antithesis of what is required!  What we should absolutely not be doing is:  
 NOT:  “All and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”
 NOT:  “All and any words within the whole polysemic scope of English _fight_, _burn_, etc..”
