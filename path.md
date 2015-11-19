@@ -1,4 +1,4 @@
-#road / path:
+#path:
 ##description:
 ##example:
 ##justification:
