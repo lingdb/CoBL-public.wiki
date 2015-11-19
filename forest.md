@@ -1,4 +1,4 @@
-#forest SW, woods:
+#forest:
 ##description:
 ##example:
 ##justification:
