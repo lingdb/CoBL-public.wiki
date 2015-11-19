@@ -9,26 +9,26 @@ At the very most, there may be a very few comparison meanings for which it is ve
 For most languages, across the 225 comparison meanings that this project is considering, there will be only a very few for which it is impossible to select between two very close synonyms.  If this happens in any more than ten comparison meanings in any one language, then the policy here is probably not being followed strictly enough, and those cases should be revised. 
 Other cases that at first sight might seem potentially difficult in Spanish, for example, include for _pájaro_/_ave_ and _pez_/_pescado_ for the comparison meanings BIRD and FISH.  But again, applying the criteria here and the specific target senses in our definitions in fact resolves these cases fairly clearly in favour of _pájaro_ and _pez_ respectively.  Below follow the general criteria to apply.
 
-## THE MOST GENERAL LEXEME IN OUR TARGET SENSE
+### THE MOST GENERAL LEXEME IN OUR TARGET SENSE
 The lexeme to choose will be the most general term that also naturally includes in its scope the narrow target sense specified as our comparison meaning.
 As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  But this does not mean that the lexeme to choose in English is _combust_ itself, because that is not a general word, but a technical one.  The lexeme _burn_, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  It is the main, basic lexeme to select for English.
 
-## UNMARKED
+### UNMARKED
 The lexeme chosen should be a usual default, unmarked term;  more marked terms are *not* to be selected.  Even in cases of very near synonyms, like English _small_ and _little_, or _big_ and _large_, the first of each pair is more unmarked, the second more marked.  
 Another useful test is to consider which term is the default term in established expressions to contrast two terms in direct opposition, such as _day_ and _night_, _big_ and _small_, _old_ and _young_, _live_ or _die_.  
 The default term is also usually the unmarked term in a basic question, such as _How big is it?_ rather than somewhat less normal _How large is it?_
 
-## REGISTER:  ‘DEFAULT’
+### REGISTER:  ‘DEFAULT’
 Normal, default register.  Not children’s words, not markedly formal words, not literary, not technical or scientific, not antiquated, nor vulgar, nor polite or euphemistic.
 E.g. for comparison meaning DIE, in English select the lexeme _die_, not _perish_, _starve_, _expire_, _pass away_, _snuff it_, _kick the bucket_, etc..
 
-## UNMARKED:  LITERAL, NOT FIGURATIVE OR EMOTIVE
+### UNMARKED:  LITERAL, NOT FIGURATIVE OR EMOTIVE
 Default and unmarked also generally entails literal, rather than figurative or emotive, i.e. _kill_ not _murder_ or _slay_;  _fly_ in the literal sense, not equivalents for _flee_.
 
-## UNMARKED:  NEITHER ‘INTENSIVE’ NOR ‘ATTENUATING’
+### UNMARKED:  NEITHER ‘INTENSIVE’ NOR ‘ATTENUATING’
 In English, _burn_ is the default, unmarked term.  Avoid equivalents like _blaze_ that emphasise the intensity of the burning, or indeed equivalents like _smoulder_ that specifically attenuate it.  So the default Spanish lexeme for our comparison meaning BURN is _quemar(se)_, not _arder_, which bears overtones of intensity.
 Likewise, _wet_ is the default, unmarked term.  Avoid intensive words like _soaked_, _drenched_;  and attenuating words like _moist_, _damp_.
 
-## MORPHOLOGICALLY SIMPLEX, NOT COMPLEX
+### MORPHOLOGICALLY SIMPLEX, NOT COMPLEX
 As a general rule, ‘default’ lexemes for basic meanings will tend to be morphologically simpler rather than more complex.  Particularly with adjectives, for example, the default term will be a bare root more than change of state or resultative formation:  i.e. English _black_ not _blackened_, Spanish _pez_ not _pescado_, _seco_ not _secado_.
 Obviously, if an affix has become fused and effectively reanalysed as part of a root, such that the root alone either no longer exists, or is antiquated in register, or has a different meaning not most closely representing the comparison meaning, then the root alone is no longer the default lexeme, and the fused, reanalysed lexeme should indeed be chosen in such a case.  
