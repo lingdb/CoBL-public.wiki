@@ -1,4 +1,4 @@
-#he/she:
+#he:
 ##description:
 Stylistically neutral 3rd sg. masculine person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
 Avoid various honorific forms.
