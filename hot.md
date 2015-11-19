@@ -1,4 +1,4 @@
-#warm / hot:
+#hot:
 ##description:
 ##description:
 The regular antonym of 'cold'. The most common term, typically adjectival, for high temperature.
