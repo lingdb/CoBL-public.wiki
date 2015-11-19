@@ -1,4 +1,4 @@
-#hold/?take:
+#hold:
 ##description:
 ##example:
 ##justification:
