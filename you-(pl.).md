@@ -1,4 +1,4 @@
-#you  SW ye  (you pl.):
+#you (pl.):
 ##description:
 Stylistically neutral 2nd pl. person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
 Avoid various honorific forms.
