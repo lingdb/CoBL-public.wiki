@@ -2,9 +2,9 @@
 ### ONE, NOT SEVERAL
 No ‘butterfly collecting’!  No multiple (near) ‘synonyms’.  This is the antithesis of what is required!  What we should be doing is ...   
 
-*not*:  “All and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”
+*NOT*:  “All and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”
 
-*not*:  “All and any words within the whole polysemic scope of English _fight_, _burn_, etc..”
+*NOT*:  “All and any words within the whole polysemic scope of English _fight_, _burn_, etc..”
 
 Self-evidently, any basic vocabulary list can only ever aspire to represent a sample, of just a very small fraction of any language’s lexicon.  The imperative, then, is not trying to extract from one meaning as broad as possible a semantic field;  on the contrary.  The imperative is cross-linguistic consistency, and that entails that comparison meanings should be as unambiguous as possible, as universally identifiable as possible.  This in turn generally entails that comparison meanings should generally be specific and narrow, to ensure that they are less vague and open to interpretation.
 
@@ -23,6 +23,7 @@ As an example, the Swadesh comparison meaning BURN is to be taken in the narrow 
 The lexeme chosen should be a usual default, unmarked term;  more marked terms are *not* to be selected.  Even in cases of very near synonyms, like English _small_ and _little_, or _big_ and _large_, the first of each pair is more unmarked, the second more marked.  
 
 Another useful test is to consider which term is the default term in established expressions to contrast two terms in direct opposition, such as _day_ and _night_, _big_ and _small_, _old_ and _young_, _live_ or _die_.  
+
 The default term is also usually the unmarked term in a basic question, such as _How big is it?_ rather than somewhat less normal _How large is it?_
 
 ### REGISTER:  ‘DEFAULT’
