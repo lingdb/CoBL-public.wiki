@@ -25,6 +25,7 @@ Middle Armenian
 ##Anatolian
 Lydian?
 Carian?
+Luvian:  cuneiform vs hieroglyphic?
 
 ##Albanian
 earliest written Albanian??
