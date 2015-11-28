@@ -1,10 +1,11 @@
 #go:
 ##description:
-Most generic intransitive verb for human self-motion to/towards a goal.
-Avoid terms specifically for transport, riding etc.
-Avoid terms specifically for going by foot.
-Avoid terms specifically for "travel" or "move".
-Avoid terms specifically with inchoative meaning.
+Most generic intransitive verb for human self-motion, unidirectional (to/towards a goal??).
+Avoid terms specifically for
+- transport, riding etc.
+- going by foot  (walk is a separate entry).
+- "travel" or "move" by a vehicle.
+- with inchoative meaning.
 Be careful of the future connotations of the English progressive.
 ##example:
 I saw him on the road. I don't know where he was going.
