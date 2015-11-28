@@ -1,5 +1,7 @@
 #correct:
 ##description:
+Change to 'true', with the example sentence as just 'true or false'
+
 CANDIDATE FOR SPLIT? - FACTUAL VS MORAL/LEGAL/RELIGIOUS
 Most generic adjective for factual correctness.
 Try to avoid terms which refer specifically to moral or social ideas of what is proper or fitting.
