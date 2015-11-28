@@ -46,6 +46,7 @@ Venetian
 Galician
 Mirandese?
 Gallo-Italic
+Norman French
 Gascon
 Aromanian
 Istro-Romanian
