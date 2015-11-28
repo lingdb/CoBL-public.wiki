@@ -6,7 +6,9 @@ Avoid terms referring specifically to:
 - dilute liquids or solutions.
 - thinly distributed material (e.g. thin hair).
 - string or rope-like objects.
+
 ##example:
 This paper is very thin.
+
 ##justification:
 Justification?
