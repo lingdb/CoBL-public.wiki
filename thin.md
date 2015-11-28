@@ -1,6 +1,5 @@
 #thin:
 ##description:
-PROPOSAL (MJCS): 
 Not of humans (body size).  Of objects.
 Most generic word describing a relatively small width between opposite surfaces or sides of an object, usually of a planar shape.  (Contrasts with narrow, which is about the width of an opening.)
 Avoid terms referring specifically to:
