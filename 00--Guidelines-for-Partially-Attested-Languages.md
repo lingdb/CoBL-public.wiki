@@ -10,3 +10,4 @@ If some morphological form(s) from a paradigm are attested, even if the actual t
 
 The database should include a field to enter how many tokens there are in the corpus for this language.
 Enter information on the relative frequency in the corpus of different 'candidate' lexemes for a given comparison meaning.
+Also perhaps include a field for a confidence rating that this lexeme was the true Swadesh term.
