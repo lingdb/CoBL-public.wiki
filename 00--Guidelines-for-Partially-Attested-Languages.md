@@ -1,4 +1,10 @@
-Even if attested forms do not allow you to be sure that a lexeme was the true Swadesh term.
+Given the special case of poor attestation, but the particular value of ancient languages for many purposes in historical linguistics, the balance of pros and cons of including data is slightly different with these languages.  
+The basic principle is to include data not just when there is absolute certainty about the precise Swadesh term, but any data that are at least more likely to be informative than misleading.
+
+Even if attested forms do not allow you to be sure that a lexeme was the true Swadesh term, it should be taken provided that it's recognisable as a cognate and there is no good reason for presuming this was not the Swadesh term.
+e.g. the bird example in Mycenaean Greek, a straightforward derivative with productive morphology.
+
+Be sceptical of etymological interpretations of lexemes within personal names and placenames.
 
 If some morphological form(s) from a paradigm are attested, even if the actual target form (e.g. 3rd sg present) is not, then so long as there is no reason to assume any irregularities, you can take this lexeme. 
 
