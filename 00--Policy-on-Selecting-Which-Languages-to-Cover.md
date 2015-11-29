@@ -3,44 +3,44 @@
 ##Indic
 
 ##Iranic
-Dari
-Yaghnobi
-Tat
-Talyshi
-Caspian?
+* Dari
+* Yaghnobi
+* Tat
+* Talyshi
+* Caspian?
 
-Middle Persian
-Khotanese
-Bactrian
-Other steppe Iranic?
+* Middle Persian
+* Khotanese
+* Bactrian
+* Other steppe Iranic?
 
-Kurdish * 4
+* Kurdish * 4
 
 
 ##Nuristani
 
 ##Armenian
-Middle Armenian
+* Middle Armenian
 
 ##Anatolian
-Lydian?
-Carian?
-Luvian:  cuneiform vs hieroglyphic?
+* Lydian?
+* Carian?
+* Luvian:  cuneiform vs hieroglyphic?
 
 ##Albanian
-earliest written Albanian??
+* earliest written Albanian??
 
 ##Greek
-New Testament Greek
-modern Asia Minor Greek, Pontic
+* New Testament Greek
+* modern Asia Minor Greek, Pontic
 
 ##Italic
 
 ##Romance
-Old French
-Old Spanish 
-Old Italian (Tuscan)
-Old Occitan (Languedoc?)
+* Old French
+* Old Spanish 
+* Old Italian (Tuscan)
+* Old Occitan (Languedoc?)
 
 Venetian
 Galician
