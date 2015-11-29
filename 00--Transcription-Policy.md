@@ -10,7 +10,7 @@ For labiovelars use the dedicated unicode character superscript ʷ (U+02B7), i.e
 
 For (voiced-)aspirated consonants use the dedicated unicode character superscript ʰ (U+02B0), i.e. *bʰ, *dʰ, *g̑ʰ, *gʰ, *gʷʰ
 
-For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2081) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.
+For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2083) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.
 
 For syllabic liquids and nasals used the dedicated unicode combining ring below ̥  (U+0325), i.e *r̥, *l̥, *m̥, *n̥.
 
