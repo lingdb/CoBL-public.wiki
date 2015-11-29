@@ -1,4 +1,5 @@
 #all:
+https://github.com/lingdb/ielex2/issues/3
 ##description:
 Indefinite determiner referring to the full set of a number of inanimates. Avoid "singular" usage with an uncountable noun, where possible. Avoid individuating "each, every", where different.
 ##example:
