@@ -7,7 +7,7 @@ These are the following general conventions:
 - For palatovelars use the dedicated unicode character combining inverted breve ̑  (U+0311), i.e. *k̑, *g̑, *g̑ʰ.
 - For labiovelars use the dedicated unicode character superscript ʷ (U+02B7), i.e. *kʷ, *gʷ, *gʷʰ
 - For (voiced-)aspirated consonants use the dedicated unicode character superscript ʰ (U+02B0), i.e. *bʰ, *dʰ, *g̑ʰ, *gʰ, *gʷʰ
-- For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2083) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.
+- For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2083) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.  If the candidate unknown laryngeal can be narrowed down to two of the three, still use *H, and the specific information may be related in the etymological notes field in the database.
 
 In general, PIE Reconstructions are do be done phonologically as far as it is possible to do so.  Effectively this means to avoid introducing reconstructed /a/ and /o/ unless you are fairly confident that this was the actual identity of a morphophonologically ablauting vowel. E.g.
 
@@ -20,8 +20,8 @@ An exception to this rule pertains to the liquids, nasals, and glides: In many c
 - For syllabic liquids and nasals used the dedicated unicode combining ring below ̥  (U+0325), i.e *r̥, *l̥, *m̥, *n̥.
 - For notation of non-syllabic glides use the dedicated unicode combining breve below ̯  (U+032F), i.e. *i̯, *u̯.
 
-E.g. *k̑léu̯os ń̥dʰgʷʰtom 'imperishable fame' (> Ved. śrávo ’kṣitam, Gk. κλέος ἄφθιτον), not *k̑leuos ndʰgʷʰitom.
+E.g. *k̑léu̯os ń̥dʰgʷʰtom 'imperishable fame' (> Ved. śrávo ’kṣitam, Gk. κλέος ἄφθιτον), not *k̑léuos ńdʰgʷʰitom.
 
-Additionally, try to include accentual information using a combining acute accent if this information is known. If the position of the accent is unknown, it is fine if this information is omitted.
+Finally, insofar it is possible to ascertain the position of the PIE accent, include this information by using a combining acute accent over the accented syllable peak.  If the position of the accent is unknown, this information may be omitted.
 
 
