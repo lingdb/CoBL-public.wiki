@@ -9,7 +9,7 @@ These are the following general conventions:
 - For (voiced-)aspirated consonants use the dedicated unicode character superscript ʰ (U+02B0), i.e. *bʰ, *dʰ, *g̑ʰ, *gʰ, *gʷʰ
 - For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2083) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.  If the candidate unknown laryngeal can be narrowed down to two of the three, still use *H, and the specific information may be related in the etymological notes field in the database.
 
-In general, PIE Reconstructions are do be done phonologically as far as it is possible to do so.  Effectively this means to avoid introducing reconstructed /a/ and /o/ unless you are fairly confident that this was the actual identity of a morphophonologically ablauting vowel. E.g.
+In general, PIE Reconstructions are do be done phonologically as far as it is possible to do so.  Effectively this means to avoid introducing reconstructed /a/ and /o/ unless you are fairly confident that this was the actual identity of a morphophonologically ablauting vowel. Avoid introducing allophonic 'vowel-colouring' effects from laryngeals into the reconstructions, for example:
 
 - *h₂ég̑-e-ti ‘(s)he drives’ (present) not *h₂ág̑-e-ti
 - *h₁e-déh₃-t ‘(s)he gave’ (aorist) not *h₁e-dóh₃-t
