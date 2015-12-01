@@ -9,3 +9,4 @@ Avoid terms specifically involving rotation, e.g. "roll".
 ##example:
 He is pushing the boat across the sand.
 ##justification:
+Candidate for exclusion, taking into account classifier systems where the verb is differentiated depending on the character of the object being pulled.
