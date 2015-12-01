@@ -22,6 +22,6 @@ The syllabicity of the liquids, nasals, and glides were also morphophonologicall
 
 E.g. *k̑léu̯os ń̥dʰgʷʰtom 'imperishable fame' (> Ved. śrávo ’kṣitam, Gk. κλέος ἄφθιτον), not *k̑leuos ndʰgʷʰitom.
 
-Additionally, try to include accentual information using a combining acute accent if this information is known. If the position of the accent information is unknown, it is fine if it is omitted.
+Additionally, try to include accentual information using a combining acute accent if this information is known. If the position of the accent is unknown, it is fine if it is omitted.
 
 
