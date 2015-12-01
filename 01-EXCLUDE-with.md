@@ -1,4 +1,4 @@
-# 01 EXCLUDE with:
+#with:
 ##description:
 Together with a person, not with an instrument.
 ##example:
