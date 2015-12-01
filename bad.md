@@ -6,4 +6,4 @@ No necessary implication of moral badness or "evil".
 ##example:
 That is a bad idea.
 ##justification:
-Quite difficult to settle on an example. Practice of eliciting as many oppositions as possible should be followed.
+Quite difficult to settle on an example. Practice of eliciting as many oppositions as possible should be followed in order to find the correct Swadesh term.
