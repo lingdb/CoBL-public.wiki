@@ -4,14 +4,24 @@ For the transcription of Proto-Indo-European reconstructed forms IELex2 generall
 
 These are the following general conventions:
 
-For palatovelars use the dedicated unicode character combining inverted breve ̑  (U+0311), i.e. *k̑, *g̑, *g̑ʰ.
+- For palatovelars use the dedicated unicode character combining inverted breve ̑  (U+0311), i.e. *k̑, *g̑, *g̑ʰ.
+- For labiovelars use the dedicated unicode character superscript ʷ (U+02B7), i.e. *kʷ, *gʷ, *gʷʰ
+- For (voiced-)aspirated consonants use the dedicated unicode character superscript ʰ (U+02B0), i.e. *bʰ, *dʰ, *g̑ʰ, *gʰ, *gʷʰ
+- For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2083) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.
 
-For labiovelars use the dedicated unicode character superscript ʷ (U+02B7), i.e. *kʷ, *gʷ, *gʷʰ
+PIE Reconstructions are do be done phonologically, as far as it is possible to do so.  Effectively this means to avoid introducing reconstructed /a/ and /o/ unless you are fairly confident that this was the actual identity of a morphophonologically ablauting vowel. E.g.
 
-For (voiced-)aspirated consonants use the dedicated unicode character superscript ʰ (U+02B0), i.e. *bʰ, *dʰ, *g̑ʰ, *gʰ, *gʷʰ
+- *h₂ég̑-e-ti ‘(s)he drives’ (present) not *h₂ág̑-e-ti
+- *h₁e-déh₃-t ‘(s)he gave’ (aorist) not *h₁e-dóh₃-t
+- *h₁le-h₁lóu̯dʰ-h₂e ‘I am gone’ (perfect) not *h₁le-h₁lóu̯dʰ-h₂a
 
-For laryngeals use the dedicated unicode characters ₁ (U+2081) ₂ (U+2082) ₃ (U+2083) for subscript numbers, i.e. *h₁, *h₂, *h₃.  When the precise identity of the reconstructed laryngeal is unknown, use capital H.
+The syllabicity of the liquids, nasals, and glides were also morphophonologically determined.  Because syllabification is relevant phonological information, please notate them using the respective combining diacritics:
 
-For syllabic liquids and nasals used the dedicated unicode combining ring below ̥  (U+0325), i.e *r̥, *l̥, *m̥, *n̥.
+- For syllabic liquids and nasals used the dedicated unicode combining ring below ̥  (U+0325), i.e *r̥, *l̥, *m̥, *n̥.
+- For notation of non-syllabic glides use the dedicated unicode combining breve below ̯  (U+032F), i.e. *i̯, *u̯.
 
-For notation of non-syllabic glides use the dedicated unicode combining breve below ̯  (U+032F), i.e. *i̯, *u̯.
+E.g. *k̑léu̯os ń̥dʰgʷʰtom 'imperishable fame' (> Ved. śrávo ’kṣitam, Gk. κλέος ἄφθιτον), not *k̑leuos ndʰgʷʰitom.
+
+Additionally, try to include accentual information using a combining acute accent if this information is known. If the position of the accent information is unknown, it is fine if it is omitted.
+
+
