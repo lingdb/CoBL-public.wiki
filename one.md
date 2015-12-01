@@ -1,11 +1,12 @@
 #one:
 ##description:
-Basic (common or masculine gender, non-emphatic) form qualifying an inanimate object.
-Not specifically the form used in counting.
+Basic (common or masculine gender, non-emphatic) numeral, typically specifying a single inanimate object.
+Not the form specifically used in counting, where different.
 Not specifically the form used with humans or other animates.
-Avoid forms that specifically imply isolation or collective meaning - most generic term.
+Avoid forms that specifically imply isolation or collective meaning.
+ 
 ##example:
-Three stones is more than one stone.
+One plus one is two.
 ##justification:
-Armenian emphatic mek
+Armenian emphatic mek.
 Irish separate forms for counting, separate forms for people.
