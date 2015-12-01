@@ -7,3 +7,4 @@ Avoid terms specific to cutting wood.
 ##example:
 I've cut my finger; look, it's bleeding.
 ##justification:
+May frequently be onomatopoeic.
