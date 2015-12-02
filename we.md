@@ -1,9 +1,8 @@
 #we (inclusive):
 ##description:
-Stylistically neutral 1st pl. person pronoun; various honorific forms must be excluded. Direct stem. (Kassian et al. 2010)
-Avoid various honorific forms.
-Ideally, first person plural nominative pronoun.
-Subject pronoun where possible, avoiding clitic, emphatic or contrastive forms if possible.
+Ideally, first person plural inclusive nominative pronoun. Avoid various honorific forms. 
+Subject pronoun where available, avoiding exclusively emphatic or contrastive forms if possible.
+IF there are distinct, non-cognate masculine and feminine forms, if one is also generic, or unmarked, select it. Otherwise (exceptionally), enter both masculine and feminine forms as 'synonym' lexemes.
 Avoid dual forms if different.
 ##example:
 We are friends with you but he is not our friend.
