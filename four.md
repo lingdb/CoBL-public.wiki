@@ -4,6 +4,6 @@ Basic (common or masculine gender, non-emphatic) form qualifying an inanimate ob
 Not specifically the form used in counting.
 Not specifically the form used with humans or other animates.
 ##example:
-Four stones are more than two stones.
+Four plus one is five.
 ##justification:
 See 1.
