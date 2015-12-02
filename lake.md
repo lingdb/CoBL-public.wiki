@@ -1,4 +1,6 @@
 #lake:
 ##description:
+Most generic noun for a relatively small body of fresh water. Avoid terms for larger bodies of water, i.e. "sea", where different. In English, and many other languages, there are various terms for smaller and larger bodies of water, e.g. "pond", "sea", "ocean". In this case, a mid-sized meaning is required.
 ##example:
+Her house is beside the lake.
 ##justification:
