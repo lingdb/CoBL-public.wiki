@@ -4,6 +4,7 @@ Most generic word, typically adverbial, indicating distance from a point of refe
 Avoid adjectives, if different, e.g. "distant, remote".
 Avoid dedicated adpositions.
 Avoid compound expressions, "far away", unless really the most basic term.
+Antonym of "near".
 ##example:
 You can't walk there in one day; it's too far.
 ##justification:
