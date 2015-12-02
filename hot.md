@@ -7,7 +7,7 @@ Avoid terms specifically for food or water?
 If there are more than two terms, e.g. "hot" and "warm", or "hot" and "very hot", take the more frequent one.
 
 ##example:
-The stone is warm under the sun.
+The stone is hot (warm) under the sun.
 
 ##justification:
 Some languages have different terms for cold with reference to weather (ibid; Kassian et al. 2010). Some languages of Vanuatu distinguish ambient and tactile (François 2015), also Japanese. Tactile vs ambient vs personal (Koptjeskaja-Tamm 2011).
