@@ -1,6 +1,6 @@
 #come:
 ##description:
-Most generic intransitive verb for human self-motion from a sourcel.
+Most generic intransitive verb for human self-motion from a source.
 Avoid terms specifically for transport, riding etc.
 Avoid terms specifically for going by foot.
 Avoid terms specifically for "travel" or "move".
