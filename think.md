@@ -1,6 +1,6 @@
 #think (over, about):
 ##description:
-Most generic verb for active mental process, specifically cogitate.
+Most generic verb for active mental process, specifically cogitate, i.e. the act of reasoning.
 Avoid verbs specifically for having an opinion.
 Avoid verbs which specifically imply pondering or consideration.
 Avoid verbs which specifically involve decision making.
