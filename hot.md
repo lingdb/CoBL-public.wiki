@@ -1,7 +1,7 @@
 #hot:
 ##description:
 ##description:
-The regular antonym of 'cold'. The most common term, typically adjectival, for high temperature.
+The regular antonym of 'cold'. The most common term, typically adjectival, for temperature above the norm.
 Aim for the term covering the broadest range of tactile, ambient and personal uses.
 Avoid terms specifically for food or water?
 If there are more than two terms, e.g. "hot" and "warm", or "hot" and "very hot", take the more frequent one.
