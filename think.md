@@ -1,4 +1,4 @@
-#think (over, about):
+#think:
 ##description:
 Most generic verb for active mental process, specifically cogitate, i.e. the act of reasoning.
 Avoid verbs specifically for having an opinion.
