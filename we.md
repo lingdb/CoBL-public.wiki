@@ -7,3 +7,4 @@ Avoid dual forms if different.
 ##example:
 We are friends with you but he is not our friend.
 ##justification:
+Dual or plural in this instance.
