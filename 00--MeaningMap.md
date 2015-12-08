@@ -1,6 +1,5 @@
 Meaning | Has description? | Has example? | Has justification?
 ------- | ---------------- | ------------ | ------------------
-
 [all](all) | Yes | Yes | Yes
 [and](and) | Yes | Yes | No
 [animal](animal) | Yes | No | No
@@ -163,7 +162,7 @@ Meaning | Has description? | Has example? | Has justification?
 [sleep](sleep) | No | No | No
 [small](small) | Yes | Yes | No
 [smell](smell) | Yes | Yes | Yes
-[smoke](smoke) | No | No | No
+[smoke](smoke) | Yes | Yes | No
 [smooth](smooth) | Yes | Yes | Yes
 [snake](snake) | No | No | No
 [snow](snow) | No | No | No
@@ -175,7 +174,7 @@ Meaning | Has description? | Has example? | Has justification?
 [stand](stand) | Yes | Yes | No
 [star](star) | No | No | No
 [stick](stick) | Yes | Yes | Yes
-[stone](stone) | No | No | No
+[stone](stone) | Yes | Yes | No
 [straight](straight) | Yes | Yes | Yes
 [suck](suck) | Yes | No | No
 [sun](sun) | No | No | No
@@ -197,7 +196,7 @@ Meaning | Has description? | Has example? | Has justification?
 [tie](tie) | Yes | Yes | No
 [tongue](tongue) | Yes | Yes | No
 [tooth](tooth) | Yes | Yes | Yes
-[tree](tree) | No | No | No
+[tree](tree) | Yes | Yes | No
 [turn](turn) | Yes | Yes | Yes
 [two](two) | Yes | Yes | Yes
 [vomit](vomit) | Yes | Yes | Yes
@@ -205,7 +204,7 @@ Meaning | Has description? | Has example? | Has justification?
 [hot](hot) | Yes | Yes | Yes
 [wash](wash) | No | No | No
 [water](water) | No | No | No
-[wet](wet) | Yes | Yes | No
+[wet](wet) | Yes | Yes | Yes
 [we](we) | Yes | No | Yes
 [what](what) | Yes | Yes | Yes
 [when](when) | Yes | Yes | Yes
@@ -223,4 +222,3 @@ Meaning | Has description? | Has example? | Has justification?
 [yesterday](yesterday) | Yes | Yes | No
 [you-(pl.)](you-(pl.)) | Yes | No | No
 [you-(sg.)](you-(sg.)) | Yes | No | No
-
