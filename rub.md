@@ -1,6 +1,6 @@
 #rub:
 ##description:
-Most generic verb for moving ones hand move one's hand over a surface or other object, maintaining constant contact and applying moderate pressure.
+Most generic verb for moving one's hand over a surface or other object, maintaining constant contact and applying moderate pressure.
 
 ##example:
 He rubbed his belly.
