@@ -1,6 +1,6 @@
 #scratch (itch?):
-I1:  As with fingernails, to relieve an itch.
-Maybe a difficult word, because often onomatopoeic?
 ##description:
+Most generic verb for rubbing or scraping a part of the body, typically with the fingernails, to relieve an itch.
 ##example:
+She scratched her head.
 ##justification:
