@@ -1,11 +1,5 @@
 #take (away):
-Will need considerable specification. Not sure where 'away' came from!
-Simply 'take' in Tadmor 2009.
-Remove an object to another place.
-Not specifically steal.  
-Avoid focus on grab, seize, hold.
-May be difficult to distinguish from carry.
-Basic roots without additional specification where possible, e.g. German nehmen, not wegnehmen, mitnehmen, etc.
+Most generic verb with the meaning of removing an object from one place to another. Avoid terms for stealing, where different. Avoid terms emphasising grabbing, seizing or holding. Basic root, without additional specification where possible.
 ##description:
 ##example:
 Take the money when you go.
