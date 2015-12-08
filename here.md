@@ -1,6 +1,6 @@
 #here:
 ##description:
-Most generic pronoun indicating present location.
+Most generic adverbial indicating proximal location.
 ##example:
 The knife is here.
 ##justification:
