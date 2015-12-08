@@ -4,4 +4,4 @@ Most generic, unspecified term for a long piece of hard ground along which peopl
 ##example:
 There is a road/path to the next village.
 ##justification:
-Given that there The most frequent, basic term should be chosen. This is culturally specific, depending also on economic and environmental factors.
+The most frequent, basic term should be chosen. This is culturally specific, depending also on economic and environmental factors.
