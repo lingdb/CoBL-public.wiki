@@ -1,4 +1,4 @@
-#you (sg.):
+#you_sg.:
 ##description:
 Ideally, second person singular nominative pronoun. Avoid various honorific forms. 
 Subject pronoun where available, avoiding exclusively emphatic or contrastive forms if possible.
