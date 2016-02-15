@@ -1,4 +1,4 @@
-#fingernail:
+#nail:
 ##description:
 Term for the horn-like envelope on the end of the fingers and toes of human beings.
 If there is a generic term for both fingers and toes, that should be chosen, e.g. "nail".
