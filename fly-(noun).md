@@ -1,4 +1,4 @@
-#fly (noun)
+#fly_N
 ##description:
 Most generic term that covers all species of insect of the order Diptera.
 If there is no general word, then the word for the most frequently occurring species should be chosen.
