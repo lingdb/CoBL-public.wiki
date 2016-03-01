@@ -4,3 +4,7 @@ Proto-Indo-European
 Proto-Germanic
 West Germanic
 Pre-Greek
+
+---
+
+Note: For attested languages use the names as written in the all-language list, if included there.
