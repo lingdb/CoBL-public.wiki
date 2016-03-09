@@ -1,6 +1,6 @@
 Welcome to CoBL, a new breed of language databases on **Co**gnacy in **B**asic **L**exicon
 
-### What is **Co**gnacy in **B**asic **L**exicon?
+#### What is **Co**gnacy in **B**asic **L**exicon?
 
 One basic way of assessing how closely certain languages are related to each other is through ‘cognacy’, i.e. to what extent they still share words share that go back to the same origin or not.  English ‘salt’, German ‘Salz’ and French ‘sel’, for instance, are all cognates, i.e. related words that all go back to the same original source word, in those languages’ single common ancestor language (‘Proto-Indo-European’).  On the other hand, ‘black’, ‘schwarz’ and ‘noir’ all go back to different source words, because of shifts in which word is used to represent which meaning.
 
@@ -10,7 +10,7 @@ CoBL is a new database structure for exploring how languages relate to each othe
   
 CoBL is tailored for qualitative as well as quantitative research purposes, and includes data-exploration websites to search the rich linguistic data covered:  cognate sets, orthography, morphology, phonemic and IPA phonetic transcriptions, and links to further sources.  
 
-##### CoBL-IE:  for the **I**ndo-**E**uropean language family
+#### CoBL-IE:  for the **I**ndo-**E**uropean language family
 
 CoBL is a database structure model that can be extended to any language family.  It is applied first to the Indo-European language family, as CoBL-IE, to succeed the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://www.lingfil.uu.se/staff/michael-dunn/) -- as used in high-profile articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
 
@@ -18,7 +18,7 @@ Data are compiled through the CoBL data-entry website, by a consortium of branch
 
 All contributors work to a new and very explicit set of lexeme selection guidelines, and an improved reference list of 200 precisely (re)defined comparison meanings.  Every single data point in the original IELex database is being revised by our branch experts, and fully corrected, deleted, expanded and referenced as necessary;  effectively, the data are all being entered anew.  Many new languages are also being added.
 
-### Who We Are
+#### Who We Are
 
 The main co-ordinators of CoBL are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty) and [Cormac Anderson](http://www.shh.mpg.de/employees/44299/55811), at the [Dept of Linguistic and Cultural Evolution](www.shh.mpg.de/dlce) at the [Max Planck Institute for the Science of Human History](http://www.shh.mpg.de/en) in Jena, Germany.
 
