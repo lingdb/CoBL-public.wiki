@@ -4,13 +4,13 @@ Welcome to CoBL, a new breed of language databases on **Co**gnacy in **B**asic *
 
 One basic way of assessing how closely certain languages are related to each other is through ‘cognacy’, i.e. to what extent they still share words share that go back to the same origin or not.  English ‘salt’, German ‘Salz’ and French ‘sel’, for instance, are all cognates, i.e. related words that all go back to the same original source word, in those languages’ single common ancestor language (‘Proto-Indo-European’).  On the other hand, ‘black’, ‘schwarz’ and ‘noir’ all go back to different source words, because of shifts in which word is used to represent which meaning.
 
-### The CoBL Database System
+#### The CoBL Database System
 
 CoBL is a new database structure for exploring how languages relate to each other in sharing **Co**gnacy in **B**asic **L**exicon.  The ‘Basic Lexicon’ referred to is a list of 200 common word meanings, such as ‘one’, ‘water’, ‘black’, and so on.  CoBL uses a new Jena-200 list, based on a combination and adaptation of three lists already widely used in linguistics:  the Swadesh lists (100 and 200), and the Leipzig-Jakarta list (100).
   
 CoBL is tailored for qualitative as well as quantitative research purposes, and includes data-exploration websites to search the rich linguistic data covered:  cognate sets, orthography, morphology, phonemic and IPA phonetic transcriptions, and links to further sources.  
 
-### CoBL-IE:  for the **I**ndo-**E**uropean language family
+##### CoBL-IE:  for the **I**ndo-**E**uropean language family
 
 CoBL is a database structure model that can be extended to any language family.  It is applied first to the Indo-European language family, as CoBL-IE, to succeed the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://www.lingfil.uu.se/staff/michael-dunn/) -- as used in high-profile articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
 
