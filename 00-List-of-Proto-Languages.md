@@ -1,11 +1,11 @@
 The following table defines the list and respective spellings of the reconstructed languages to be used in the field "Root Language".
 
-Proto-Indo-European
-Indo-Iranian
-Indo-Aryan
-Proto-Germanic
-West Germanic
-Pre-Greek
+* Proto-Indo-European
+* Proto-Indo-Iranian
+* Indo-Aryan
+* Proto-Germanic
+* West Germanic
+* Pre-Greek
 
 ---
 
