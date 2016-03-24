@@ -5,6 +5,8 @@ The following table defines the list and respective spellings of the reconstruct
 * Indo-Aryan
 * Proto-Germanic
 * West Germanic
+* Proto-Celtic
+
 * Pre-Greek
 
 ---
