@@ -2,6 +2,7 @@ The following table defines the list and respective spellings of the reconstruct
 
 * Proto-Indo-European
 * Proto-Indo-Iranian
+* Proto-Iranian
 * Indo-Aryan
 * Proto-Germanic
 * West_Germanic
