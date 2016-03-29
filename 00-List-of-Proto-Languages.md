@@ -6,6 +6,8 @@ The following table defines the list and respective spellings of the reconstruct
 * Proto-Germanic
 * West_Germanic
 * Old_Dutch, Middle_Dutch
+* Proto-Romance
+* Old_French, Middle_French
 * Proto-Celtic
 
 * Pre-Greek
