@@ -1,10 +1,11 @@
-The following table defines the list and respective spellings of the reconstructed languages to be used in the field "Root Language".
+The following table defines the list and respective spellings of the reconstructed languages as well as older language stages to be used in the field "Root Language".
 
 * Proto-Indo-European
 * Proto-Indo-Iranian
 * Indo-Aryan
 * Proto-Germanic
-* West Germanic
+* West_Germanic
+* Old_Dutch, Middle_Dutch
 * Proto-Celtic
 
 * Pre-Greek
