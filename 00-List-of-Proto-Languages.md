@@ -1,6 +1,7 @@
 The following table defines the list and respective spellings of the reconstructed languages as well as older language stages to be used in the field "Root Language".
 
 * Proto-Indo-European
+* Proto-Tocharian
 * Proto-Indo-Iranian
 * Proto-Iranian
 * Indo-Aryan
