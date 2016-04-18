@@ -1,5 +1,5 @@
 
-#### Welcome to CoBL, a new breed of language databases on **Co**gnacy in **B**asic **L**exicon
+##### Welcome to CoBL, a new breed of language databases on **Co**gnacy in **B**asic **L**exicon
 
 
 #### What is **Co**gnacy in **B**asic **L**exicon?
