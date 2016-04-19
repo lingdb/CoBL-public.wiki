@@ -31,20 +31,20 @@ The website and underlying database structure originated in those programmed by 
 
 See also the current list of [contributing authors](www.cobl.info/authors).  
 
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Anderson.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Belyaev.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Dewey.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Freiberg.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Heggarty.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Hewitt.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Irslinger.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Jocz.JPG]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Kim.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Ku%CC%88mmel.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Liosis.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Pronk.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Runge.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Scarborough.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Schulte.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Strand.jpg]]
-[[https://github.com/lingdb/CoBL/blob/master/static/contributors/deVaan.jpg]]
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Anderson.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Belyaev.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Dewey.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Freiberg.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Heggarty.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Hewitt.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Irslinger.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Jocz.JPG)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Kim.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Ku%CC%88mmel.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Liosis.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Pronk.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Runge.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Scarborough.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Schulte.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/Strand.jpg)
+![](https://github.com/lingdb/CoBL/blob/master/static/contributors/deVaan.jpg)
