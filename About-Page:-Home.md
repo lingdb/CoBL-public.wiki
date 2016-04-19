@@ -28,3 +28,5 @@ All contributors work to a new and very explicit set of lexeme selection guideli
 The main co-ordinators of CoBL are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty) and [Cormac Anderson](http://www.shh.mpg.de/employees/44299/55811), at the [Dept of Linguistic and Cultural Evolution](www.shh.mpg.de/dlce) at the [Max Planck Institute for the Science of Human History](http://www.shh.mpg.de/en) in Jena, Germany.
 
 The website and underlying database structure originated in those programmed by [Michael Dunn](http://www.lingfil.uu.se/staff/michael-dunn/), using his LEXdb system, although they are now being re-created, re-designed and very significantly expanded by [Jakob Runge](https://github.com/runjak), with a contribution also from [Andrew Gargett](https://www.cs.bham.ac.uk/~gargetad/). 
+
+For the current list of contributing authors, see:  (www.cobl.info/authors)
