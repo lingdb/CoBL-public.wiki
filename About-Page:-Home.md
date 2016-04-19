@@ -31,6 +31,6 @@ The website and underlying database structure originated in those programmed by 
 
 See also the current list of [contributing authors](www.cobl.info/authors).  
 
-https://github.com/lingdb/CoBL/blob/master/static/Anderson1.jpg
-https://github.com/lingdb/CoBL/blob/master/static/Heggarty.jpg
-https://github.com/lingdb/CoBL/blob/master/static/Runge.jpg
+[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Anderson1.jpg]]
+[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Heggarty.jpg]]
+[[https://github.com/lingdb/CoBL/blob/master/static/contributors/Runge.jpg]]
