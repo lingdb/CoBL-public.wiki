@@ -29,7 +29,7 @@ The main co-ordinators of CoBL are [Paul Heggarty](https://shh-mpg.academia.edu/
 
 The website and underlying database structure originated in those programmed by [Michael Dunn](http://www.lingfil.uu.se/staff/michael-dunn/), using his LEXdb system, although they are now being re-created, re-designed and very significantly expanded by [Jakob Runge](https://github.com/runjak), with a contribution also from [Andrew Gargett](https://www.cs.bham.ac.uk/~gargetad/). 
 
-See also the current list of [contributing authors](www.cobl.info/authors).  
+See also the current list of [contributing authors](http://www.cobl.info/authors).
 
 
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Anderson.jpg)
