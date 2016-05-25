@@ -33,6 +33,12 @@ See also the current list of [contributing authors](http://www.cobl.info/authors
 
 ####.
 
+####--
+
+####.
+
+####--
+
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Anderson.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Belyaev.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Dewey.jpg)
