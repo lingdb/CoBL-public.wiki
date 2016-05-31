@@ -7,8 +7,11 @@ Avoid terms specifically for
 - "travel" or "move" by a vehicle.
 - with inchoative meaning.
 Be careful of the future connotations of the English progressive.
+
+
 ##example:
 I saw him on the road. I don't know where he was going.
+
 ##justification:
 Some languages distinguish going by vehicle or not, e.g. German.
 Walking or going by foot should be specifically avoided, e.g. It. andare a piedi.
