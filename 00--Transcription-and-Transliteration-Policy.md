@@ -6,6 +6,15 @@ In CoBL, each lexeme in each language should be represented on up to four levels
 - In IPA **phoneMic transcription**, following an established phonological analysis of that language.
 - In IPA **phoneTic transcription**, to the level of distinguishing major allophones.
 
+##Which Script and Symbols?  Local Conventions vs. Universal Standards
+
+In orthography, transliteration and transcription, CoBL faces some contrasting imperatives.  We need to respect already long-established conventions specific to a given language and how it is represented.  But we also need to make the database public, so that it can be interpreted and analysed by all, in consistent ways.  
+The best balance between local conventions and universal standards is different, then, on each of our four representation levels:
+* In the **orthography**, it is fine and expected that you will stick closely to language-specific (or region-specific) conventions in spelling.  
+* In the **transliteration** into Roman script, again some language-specific or local usage will often be necessary, although when in doubt, please tend to usage that is more modern and more compatible with other languages.
+* Since the **phoneMic** level is still abstract, some degree of established usage can be tolerated even at this level, although the preference is definitely for as much standardisation as possible around the precise IPA symbol for the major, default or ‘elsewhere’ allophone of that phoneme.
+* On the **phoneTic** transcriptions should use only, and strictly, the symbols of the IPA, in Unicode, not any idiosyncratic language-or region-specific conventions. 
+
 
 ##Proto-Indo-European
 
