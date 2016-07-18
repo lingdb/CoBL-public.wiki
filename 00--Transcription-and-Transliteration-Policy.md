@@ -10,7 +10,7 @@ As an example of the four levels for a single language, see:
 http://www.cobl.info/language/AncientGreek/wordlist/Jena200/ 
 
 
-#Which Script and Symbols?  Local Conventions vs. Universal Standards
+###Which Script and Symbols?  Local Conventions vs. Universal Standards
 
 In orthography, transliteration and transcription, CoBL faces some contrasting imperatives.  We need to respect already long-established conventions specific to a given language and how it is represented.  But we also need to make the database public, so that it can be interpreted and analysed by all, in consistent ways.  
 The best balance between local conventions and universal standards is different, then, on each of our four representation levels:
@@ -27,13 +27,12 @@ The main, orthographic entry for a lexeme is thus always to be given in whicheve
 Where there are competing alternatives, the general preference is for the more modern one, and the one more compatible with orthographies for other (especially closely related) languages.
 
 
-##Transliteration  (into Roman script)
+###Transliteration  (into Roman script)
 
 CoBL is a very broad comparative database, spanning languages that use a multitude of scripts, including ancient inscriptions.  Very few viewers of the website are likely to be highly familiar with all of them.  So for any language whose orthography is given in a non-Roman script, we also need a **Roman transliteration**.  
 There can be competing transliterations for a single language, e.g. for transliterating Russian into Roman script.  In such cases, the expert for that language should choose the most widely used and respected.  This will often be the most recent alternative, and an ISO system.  If in doubt, contact the CoBL administrators.
 
-
-##PhoneMic Transcription 
+###PhoneMic Transcription 
 
 The CoBL database will also be used for qualitative and quantitative searches and analyses in **phonetics and phonology**, e.g. to find all tokens in all languages of a particularly sound sequence.  That is why we also ultimately will need both phonemic and (major allophone) phonetic transcriptions of all lexeme entries.  It is also why transcriptions on both levels need to be as consistent and standardised as possible. 
 If absolutely necessary, and since the phoneMic level is still abstract, some degree of established usage can sometimes be tolerated even at this phoneMic level -- but please check first with the CoBL administrators.  Nonetheless, the preference is definitely for as much standardisation as possible around the precise IPA symbol for the major, default or ‘elsewhere’ allophone of that phoneme – not just the simplest symbol to type on a keyboard!  
@@ -41,7 +40,8 @@ This is because users cannot be expected to familiar with language-specific conv
 So for example, in Standard British English, the phoneme often represented /r/ is of course not a trill, and should ideally be ɾ represented /ɹ/ instead, since [ɹ] is its default allophone. 
 On CoBL’s precise and strict usage of IPA, see the next section below. 
 
-##PhoneTic Transcription 
+###PhoneTic Transcription
+
 Obviously, **phoneTic transcriptions** need to be in IPA, and **IPA only**, nothing else.  
 https://en.wikipedia.org/wiki/International_Phonetic_Alphabet
 Please do not use other regional approaches such as the traditional ‘Americanist’ transcriptions, even if they are common for researchers in your language.  So for example, please:
@@ -62,7 +62,7 @@ You can also search for characters on the Wikipedia page on IPA and just copy fr
 Another useful 'trick' is to paste a single symbol into a Microsoft Word document, select it, then do Insert—Symbol, and that will give you a description and the Unicode reference number for that character. 
 If you need further advice on setting up dedicated keyboard shortcuts for special characters, ask the CoBL administrators.
 
-##Proto-Indo-European
+###Proto-Indo-European
 
 For the transcription of Proto-Indo-European reconstructed forms CoBL generally follows the system used in LIV², with the major exception that superscripts used for notation of labiovelars are made with unicode superscript w (i.e. ʷ) rather than superscript u̯. Use e.g. *gʷem- '(wohin)gehen, kommen', *gʷʰen- 'schlagen'.
 
