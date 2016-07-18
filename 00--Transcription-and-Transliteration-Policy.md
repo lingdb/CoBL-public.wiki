@@ -20,6 +20,28 @@ The best balance between local conventions and universal standards is different,
 * On the **phoneTic** transcriptions should use only, and strictly, the symbols of the IPA, in Unicode, not any idiosyncratic language-or region-specific conventions. 
 
 
+##Orthography
+
+CoBL aims to represent and be in line with the leading scholarship on each of the languages covered.  Often, specialists in particular languages have their own conventions for spelling, transliterating and transcribing individual languages. These differ from script to script, and language to language.  Ancient languages, of course, often had their own dedicated but also idiosyncratic scripts.  
+The main, orthographic entry for a lexeme is thus always to be given in whichever is the most established and widely used standard for that language.
+Where there are competing alternatives, the general preference is for the more modern one, and the one more compatible with orthographies for other (especially closely related) languages.
+
+
+##Transliteration  (into Roman script)
+
+CoBL is a very broad comparative database, spanning languages that use a multitude of scripts, including ancient inscriptions.  Very few viewers of the website are likely to be highly familiar with all of them.  So for any language whose orthography is given in a non-Roman script, we also need a **Roman transliteration**.  
+There can be competing transliterations for a single language, e.g. for transliterating Russian into Roman script.  In such cases, the expert for that language should choose the most widely used and respected.  This will often be the most recent alternative, and an ISO system.  If in doubt, contact the CoBL administrators.
+
+
+##PhoneMic Transcription 
+
+The CoBL database will also be used for qualitative and quantitative searches and analyses in **phonetics and phonology**, e.g. to find all tokens in all languages of a particularly sound sequence.  That is why we also ultimately will need both phonemic and (major allophone) phonetic transcriptions of all lexeme entries.  It is also why transcriptions on both levels need to be as consistent and standardised as possible. 
+If absolutely necessary, and since the phoneMic level is still abstract, some degree of established usage can sometimes be tolerated even at this phoneMic level -- but please check first with the CoBL administrators.  Nonetheless, the preference is definitely for as much standardisation as possible around the precise IPA symbol for the major, default or ‘elsewhere’ allophone of that phoneme – not just the simplest symbol to type on a keyboard!  
+This is because users cannot be expected to familiar with language-specific conventions in every language.  
+So for example, in Standard British English, the phoneme often represented /r/ is of course not a trill, and should ideally be ɾ represented /ɹ/ instead, since [ɹ] is its default allophone. 
+On CoBL’s precise and strict usage of IPA, see the next section below. 
+
+
 ##Proto-Indo-European
 
 For the transcription of Proto-Indo-European reconstructed forms CoBL generally follows the system used in LIV², with the major exception that superscripts used for notation of labiovelars are made with unicode superscript w (i.e. ʷ) rather than superscript u̯. Use e.g. *gʷem- '(wohin)gehen, kommen', *gʷʰen- 'schlagen'.
