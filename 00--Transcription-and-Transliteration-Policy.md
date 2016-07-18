@@ -6,7 +6,7 @@ In CoBL, each lexeme in each language should be represented on up to four levels
 - In IPA **phoneMic transcription**, following an established phonological analysis of that language.
 - In IPA **phoneTic transcription**, to the level of distinguishing major allophones.
 
-As an examples of the four levels for a single language, see:
+As an example of the four levels for a single language, see:
 http://www.cobl.info/language/AncientGreek/wordlist/Jena200/ 
 
 
