@@ -1,4 +1,4 @@
-##Orthography, Transliteration, PhoneMic and PhoneTic Transcriptions
+##Orthography, Transliteration and Transcriptions
 
 In CoBL, each lexeme in each language should be represented on up to four levels :
 - In the normal, original **orthography** for that language, including Cyrillic and Devanāgarī, for example.
