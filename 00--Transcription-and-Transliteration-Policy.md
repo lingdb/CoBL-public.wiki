@@ -1,10 +1,10 @@
 ##Orthography, Transliteration and Transcriptions
 
 In CoBL, each lexeme in each language should be represented on up to four levels :
-- In the normal, original **orthography** for that language, including Cyrillic and Devanāgarī, for example.
-- If that is orthography not a Roman script, then also in an established **transliteration** into Roman script.  
-- In a **phoneMic transcription**, using an established, up-to-date phonological analysis of that language.
-- In a **phoneTic transcription**, to the level of distinguishing major allophones.
+- In the normal, original **orthography** for that language, e.g. Cyrillic or Devanāgarī.
+- If that orthography is not a Roman script, then also in an established **transliteration**.  
+- In IPA **phoneMic transcription**, following an established phonological analysis of that language.
+- In IPA **phoneTic transcription**, to the level of distinguishing major allophones.
 
 
 ##Proto-Indo-European
