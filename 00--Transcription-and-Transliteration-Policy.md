@@ -1,6 +1,15 @@
+##Orthography, Transliteration, Phone_M_ic and Phone_T_ic Transcriptions
+
+In CoBL, each lexeme in each language should be represented on up to four levels :
+- In the normal, original orthography for that language, including Cyrillic and Devanāgarī, for example.
+- If that is orthography not a Roman script, then also in an established transliteration into Roman script.  
+- In a **phone_m_ic transcription, using an established, up-to-date phonological analysis of that language.
+- In a **phone_t_ic transcription, to the level of distinguishing major allophones.
+
+
 ##Proto-Indo-European
 
-For the transcription of Proto-Indo-European reconstructed forms IELex2 generally follows the system used in LIV², with the major exception that superscripts used for notation of labiovelars are made with unicode superscript w (i.e. ʷ) rather than superscript u̯. Use e.g. *gʷem- '(wohin)gehen, kommen', *gʷʰen- 'schlagen'.
+For the transcription of Proto-Indo-European reconstructed forms CoBL generally follows the system used in LIV², with the major exception that superscripts used for notation of labiovelars are made with unicode superscript w (i.e. ʷ) rather than superscript u̯. Use e.g. *gʷem- '(wohin)gehen, kommen', *gʷʰen- 'schlagen'.
 
 These are the following general conventions:
 
