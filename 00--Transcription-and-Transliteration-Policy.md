@@ -45,22 +45,25 @@ On CoBL’s precise and strict usage of IPA, see the next section below.
 Obviously, **phoneTic transcriptions** need to be in IPA, and **IPA only**, nothing else.  
 https://en.wikipedia.org/wiki/International_Phonetic_Alphabet
 Please do not use other regional approaches such as the traditional ‘Americanist’ transcriptions, even if they are common for researchers in your language.  So for example, please:
-* Use [y] (not ü) for the rounded front high vowel.
-* Use [ʃ] (not š) for the Voiceless palato-alveolar fricative.
-* Use the dedicated raised characters such as labialised [ʷ] and palatalised [ʲ], not superscript of a normal w and j (not possible anyway in our web entry form).
+* Use \[y] \(not ü) for the rounded front high vowel.
+* Use \[ʃ] \(not š) for the voiceless palato-alveolar fricative.
+* Use the dedicated raised characters such as labialised \[ʷ] and palatalised \[ʲ], not superscript of a normal w and j (not possible anyway in our web entry form).
 For more examples, see under the conventions for Indo-European in the next section below.
 
 Please also take care to use the correct, precise IPA symbols where there are multiple similar ones, e.g. 
-* Use [β] (not 'Eszett' ß) for a voiced bilabial fricative, and its lowered equivalent for the corresponding approximant 
-* For accent marks and diacritics, use the correct combining characters (often there is more than one, for thinner target characters like [i], or wider ones like [m]).
+* Use \[β] \(not 'Eszett' ß) for a voiced bilabial fricative, and its lowered equivalent for the corresponding approximant 
+* For accent marks and diacritics, use the correct combining characters (often there is more than one, for thinner target characters like \[i], or wider ones like \[m]).
 
 There are of course some cases where many linguists do not follow IPA usage, for example in its symbols for tone.  If you are minded to use any notation different to IPA, however, please check with the CoBL administrators first.
 
-Wikipedia has many good, detailed pages on IPA phonetic symbols and their corresponding Unicode character(s).  Just type en.wikipedia.org/wiki/ followed by the symbol:  e.g. en.wikipedia.org/wiki/ʃ
-.
+Wikipedia has many good, detailed pages on IPA phonetic symbols and their corresponding Unicode character(s).  Just type en.wikipedia.org/wiki/ followed by the symbol:  e.g. en.wikipedia.org/wiki/ʃ.
+
 You can also search for characters on the Wikipedia page on IPA and just copy from there.  That should give you the Unicode symbol to paste directly into the CoBL website.  
+
 Another useful 'trick' is to paste a single symbol into a Microsoft Word document, select it, then do Insert—Symbol, and that will give you a description and the Unicode reference number for that character. 
+
 If you need further advice on setting up dedicated keyboard shortcuts for special characters, ask the CoBL administrators.
+
 
 ###Proto-Indo-European
 
