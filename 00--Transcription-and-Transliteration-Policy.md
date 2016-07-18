@@ -10,7 +10,7 @@ As an example of the four levels for a single language, see:
 http://www.cobl.info/language/AncientGreek/wordlist/Jena200/ 
 
 
-##Which Script and Symbols?  Local Conventions vs. Universal Standards
+#Which Script and Symbols?  Local Conventions vs. Universal Standards
 
 In orthography, transliteration and transcription, CoBL faces some contrasting imperatives.  We need to respect already long-established conventions specific to a given language and how it is represented.  But we also need to make the database public, so that it can be interpreted and analysed by all, in consistent ways.  
 The best balance between local conventions and universal standards is different, then, on each of our four representation levels:
@@ -41,6 +41,26 @@ This is because users cannot be expected to familiar with language-specific conv
 So for example, in Standard British English, the phoneme often represented /r/ is of course not a trill, and should ideally be ɾ represented /ɹ/ instead, since [ɹ] is its default allophone. 
 On CoBL’s precise and strict usage of IPA, see the next section below. 
 
+##PhoneTic Transcription 
+Obviously, **phoneTic transcriptions** need to be in IPA, and **IPA only**, nothing else.  
+https://en.wikipedia.org/wiki/International_Phonetic_Alphabet
+Please do not use other regional approaches such as the traditional ‘Americanist’ transcriptions, even if they are common for researchers in your language.  So for example, please:
+* Use [y] (not ü) for the rounded front high vowel.
+* Use [ʃ] (not š) for the Voiceless palato-alveolar fricative.
+* Use the dedicated raised characters such as labialised [ʷ] and palatalised [ʲ], not superscript of a normal w and j (not possible anyway in our web entry form).
+For more examples, see under the conventions for Indo-European in the next section below.
+
+Please also take care to use the correct, precise IPA symbols where there are multiple similar ones, e.g. 
+* Use [β] (not 'Eszett' ß) for a voiced bilabial fricative, and its lowered equivalent for the corresponding approximant 
+* For accent marks and diacritics, use the correct combining characters (often there is more than one, for thinner target characters like [i], or wider ones like [m]).
+
+There are of course some cases where many linguists do not follow IPA usage, for example in its symbols for tone.  If you are minded to use any notation different to IPA, however, please check with the CoBL administrators first.
+
+Wikipedia has many good, detailed pages on IPA phonetic symbols and their corresponding Unicode character(s).  Just type en.wikipedia.org/wiki/ followed by the symbol:  e.g. en.wikipedia.org/wiki/ʃ
+.
+You can also search for characters on the Wikipedia page on IPA and just copy from there.  That should give you the Unicode symbol to paste directly into the CoBL website.  
+Another useful 'trick' is to paste a single symbol into a Microsoft Word document, select it, then do Insert—Symbol, and that will give you a description and the Unicode reference number for that character. 
+If you need further advice on setting up dedicated keyboard shortcuts for special characters, ask the CoBL administrators.
 
 ##Proto-Indo-European
 
