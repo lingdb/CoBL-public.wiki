@@ -3,6 +3,8 @@
 All changes to the database need to be explicitly saved using the red 'Save' button at the top right of the page -- you may need to scroll right back up to the top of the page to see it. 
 So long as you don’t change page view, then you can of course make a whole set of changes to a single page view.  Clicking 'Save' at the end will save all changes made to that page.
 
+![CoBL Help Pages - Not Swadesh Term](https://cloud.githubusercontent.com/assets/8819910/17025545/ab7896f2-4f5c-11e6-8482-92f22e9fc550.png)
+
 
 ### Deleting a Lexeme Entry?
 
@@ -14,9 +16,9 @@ The last three are to be removed, but to do so all you need do is **click the ch
 
 Clicking will not automatically delete the row, because each change to the database needs to be explicitly saved using the red 'Save' button at the top right of the page (you may need to scroll right back up to the top of the page to see it).  
 
-So once you've done your first click to mark a lexeme as 'Not Swh', then **the second click you need is to hit the 'Save' button**.  Wait for a few seconds for the page to reload, and the lexeme row you marked will have disappeared, filtered out.
+So once you've done your first click to mark a lexeme as 'Not Swh', then **the second click you need is to hit the 'Save' button**.  Wait for a few seconds for the page to reload, and the lexeme row you marked will have disappeared, filtered out. In fact, as you wait, you may briefly see the excluded lexeme, until the filter is applied and it is hidden.
 
-If you can still see that lexeme, then check the state of the 'Not Swadesh Term' filter - the next point below.
+If you can still see that lexeme even after the page has finished reloading, then check the state of the 'Not Swadesh Term' filter - the next point below.
 
 
 ### The 'Not Swadesh Term' Column and Filter
