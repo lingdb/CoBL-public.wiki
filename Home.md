@@ -1,7 +1,19 @@
-Welcome to the CoBL wiki!
+## CoBL Wiki Reference Pages
 
-CoBL data entry policies and guidelines, along with precisely definitions and examples for each comparison meaning can be found in the box on the right.
+These pages, through the links below or in the column to the right, set out CoBL policies and guidelines for consistency in data entry, along with precise definitions and examples for each comparison meaning in our Jena 200 meaning list.
 
+### Contents
+[Policy on Selecting Lexemes](01 Policy on Selecting Lexemes) 
+[Policy on Transcription and Transliteration](03  Transcription and Transliteration Policy)
+[Guidelines on Entering Partially Attested Languages](06 Partially Attested Languages: Guidelines)
+
+
+
+### Jena 200 List: Quick Links to Meaning Definitions
+(Links are also shown alongside each meaning in the CoBL database webpages themselves.)
+
+. | . | . | . | . | . | . | . | . | .
+------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- 
 [all](all) | [and](and) | [animal](animal) | [ant](ant) | [ash](ash) | [at](at) | [back](back) | [bad](bad) | [bark](bark) | [because](because)
 [belly](belly) | [big](big) | [bird](bird) | [bite](bite) | [bitter](bitter) | [black](black) | [blood](blood) | [blow](blow) | [blunt](blunt) | [bone](bone)
 [breast](breast) | [breathe](breathe) | [burn](burn) | [carry](carry) | [child](child) | [claw](claw) | [cloud](cloud) | [cold](cold) | [come](come) | [correct](correct)
