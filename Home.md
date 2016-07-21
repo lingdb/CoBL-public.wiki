@@ -17,8 +17,8 @@ Links are also shown alongside each meaning in the CoBL database webpages themse
 ------- | ------- | ------- | ------- | -------  
 [ant](ant) | [ash](ash) | [back](back) | [bad](bad) | [bark](bark)
 [belly](belly) | [big](big) | [bird](bird) | [bite](bite) | [bitter](bitter) 
-[black](black) | [blood](blood) | [blow](blow) | [bone](bone) | [breast](breast) 
-[breathe](breathe) | [burn](burn) | [carry](carry) | [child](child) | [claw](claw) 
+[black](black) | [blood](blood) | [blow](blow) | [bone](bone)  | [breathe](breathe)
+[burn](burn) | [carry](carry) | [chest](chest) | [child](child) | [claw](claw) 
 [cloud](cloud) | [cold](cold) | [come](come) | [count](count) | [cry](cry) 
 [cut](cut) | [day](day) | [die](die) | [dig](dig) | [dirty](dirty)
 [dog](dog) | [drink](drink) | [dry](dry) | [dust](dust) | [ear](ear) 
