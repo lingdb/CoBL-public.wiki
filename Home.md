@@ -16,13 +16,13 @@ Links are also shown alongside each meaning in the CoBL database webpages themse
 . | . | . | . | . | . | . | . | . | .
 ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- 
 [ant](ant) | [ash](ash) | [back](back) | [bad](bad) | [bark](bark)
-[belly](belly) | [big](big) | [bird](bird) | [bite](bite) | [bitter](bitter) | [black](black) | [blood](blood) | [blow](blow) | [blunt](blunt) | [bone](bone)
+[belly](belly) | [big](big) | [bird](bird) | [bite](bite) | [bitter](bitter) | [black](black) | [blood](blood) | [blow](blow) | [bone](bone)
 [breast](breast) | [breathe](breathe) | [burn](burn) | [carry](carry) | [child](child) | [claw](claw) | [cloud](cloud) | [cold](cold) | [come](come) | [correct](correct)
-[count](count) | [cry](cry) | [cut](cut) | [day](day) | [die](die) | [dig](dig) | [dirty](dirty) | [dog](dog) | [do](do) | [drink](drink)
+[count](count) | [cry](cry) | [cut](cut) | [day](day) | [die](die) | [dig](dig) | [dirty](dirty) | [dog](dog) | [drink](drink)
 [dry](dry) | [dust](dust) | [ear](ear) | [earth](earth) | [eat](eat) | [egg](egg) | [eye](eye) | [fall](fall) | [far](far) | [fat](fat)
-[father](father) | [fear](fear) | [feather](feather) | [few](few) | [fight](fight) | [fingernail](fingernail) | [fire](fire) | [fish](fish) | [five](five) | [float](float)
-[flower](flower) | [flow](flow) | [fly-(noun)](fly-(noun)) | [fly-(verb)](fly-(verb)) | [fog](fog) | [foot](foot) | [forest](forest) | [four](four) | [freeze](freeze) | [fruit](fruit)
-[full](full) | [give](give) | [go](go) | [good](good) | [grass](grass) | [grind](grind) | [guts](guts) | [hair](hair) | [hand](hand) | [hard](hard)
+[father](father) | [fear](fear) | [feather](feather) | [few](few) | [fight](fight) | [fingernail](fingernail) | [fire](fire) | [fish](fish) | [five](five)
+[flower](flower) | [fly-(noun)](fly-(noun)) | [fly-(verb)](fly-(verb)) | [fog](fog) | [foot](foot) | [forest](forest) | [four](four) | [freeze](freeze) | [fruit](fruit)
+[full](full) | [give](give) | [go](go) | [good](good) | [grass](grass) | [green](green) | [grind](grind) | [guts](guts) | [hair](hair) | [hand](hand) | [hard](hard)
 [head](head) | [hear](hear) | [heart](heart) | [heavy](heavy) | [here](here) | [hide](hide) | [hit](hit) | [hold](hold) | [horn](horn) | [house](house)
 [how](how) | [hunt](hunt) | [husband](husband) | [ice](ice) | [if](if) | [I](I) | [in](in) | [kill](kill) | [knee](knee) | [know](know)
 [lake](lake) | [laugh](laugh) | [leaf](leaf) | [left](left) | [leg](leg) | [lie](lie) | [live](live) | [liver](liver) | [long](long) | [louse](louse)
