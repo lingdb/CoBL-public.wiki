@@ -1,10 +1,14 @@
 ### Entries must be Saved  
 
+All changes to the database need to be explicitly saved using the red 'Save' button at the top right of the page -- you may need to scroll right back up to the top of the page to see it. 
+So long as you don’t change page view, then you can of course make a whole set of changes to a single page view.  Clicking 'Save' at the end will save all changes made to that page.
+
+
 ### Deleting a Lexeme Entry?
 
-In fact, you should not normally have to actually delete a lexeme entry row.  If multiple lexemes have been entered for the same meaning, there is a better, much faster way of handling this.  You can -- indeed you absolutely should -- **leave all the data as they are**, and simply **exclude** and hide that lexeme row, with just two clicks.
+In fact, you should not normally have to actually _delete_ a lexeme entry row.  If multiple lexemes have been entered for the same meaning, there is a better, much faster way of handling this.  You can -- indeed you absolutely should -- **leave all the data as they are**, and simply **_exclude_** and hide that lexeme row, with just two clicks.
 
-Let's take a ficticious English example where the list had been badly prepared by someone far too enthusiastic, and entered not just the lexeme _kill_ (correct), but also excessive 'synonyms' _murder_, _slay_, _execute _(all wrong, as not the basic Swadesh term, according to our guidelines).
+Let's take a ficticious English example where the list had been badly prepared by someone far too enthusiastic, and entered not just the lexeme _kill_ (correct), but also excessive 'synonyms' _murder_, _slay_, _execute_ (all wrong, as not the basic Swadesh term, according to our guidelines).
 
 The last three are to be removed, but to do so all you need do is **click the check box in the column titled 'Not Swh'**, which stands for 'Not Swadesh term', i.e. this lexeme is not the exact meaning match for the comparison meaning that CoBL is targeting.  (For the full definition of any target meaning, click on the link icon next to the meaning.)  
 
