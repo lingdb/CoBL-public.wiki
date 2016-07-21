@@ -13,7 +13,7 @@ These pages, through the links below or in the column to the right, set out CoBL
 ### Jena 200 List: Quick Links to Meaning Definitions
 Links are also shown alongside each meaning in the CoBL database webpages themselves.
 
-. | . | . | . | . | . | . | . | . | .
+. | . | . | . | . 
 ------- | ------- | ------- | ------- | -------  
 [ant](ant) | [ash](ash) | [back](back) | [bad](bad) | [bark](bark)
 [belly](belly) | [big](big) | [bird](bird) | [bite](bite) | [bitter](bitter) 
