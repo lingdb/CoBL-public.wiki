@@ -46,7 +46,7 @@ Links are also shown alongside each meaning in the CoBL database webpages themse
 [sky](sky) | [sleep](sleep) | [small](small) | [smell](smell) | [smoke](smoke)
 [smooth](smooth) | [snake](snake) | [snow](snow) | [spit](spit) | [stand](stand)
 [star](star) | [stick](stick) | [stone](stone) | [straight](straight) | [suck](suck)
-[sun](sun) | [sweet](sweet) | [swell](swell) | swim](swim) | [tail](tail)
+[sun](sun) | [sweet](sweet) | [swell](swell) | [swim](swim) | [tail](tail)
 [take](take) | [that](that) | [there](there) | [they](they) | [thick](thick)
 [thigh](thigh) | [think](think) | [thin](thin) | [this](this) | [three](three)
 [throw](throw) | [tie](tie) | [tongue](tongue) | [tooth](tooth) | [tree](tree)
