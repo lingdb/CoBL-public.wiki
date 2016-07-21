@@ -1,7 +1,22 @@
 #chest:
 ##description:
-"Frontal part of the human body, located between the neck and the upper belly (region of the thorax). If there is a common term, applicable to both the male and female breasts, we recommend choosing this common term (e.g., English breast). If no common term is present, the word for male breast (= chest) must be chosen. Not to be confused with specific designations of the female mammary gland, nipples, internal organs (e.g., lungs) or thoracic cage. (Kassian et al. 2010)"
+The part of the human body between the shoulders and the diaphragm/upper belly (as seen from the front side, but also referring to within the rib-cage, not just in front of it -- see below).  
+
+Effectively this corresponds to the thorax in medical terminology, but following CoBL policy, certainly do not choose such technical medical terms. Follow the basic, default register instead, i.e. English 'chest', and definitely not 'thorax'.
+
+Use the general term for this part of the body, e.g. English 'chest', not terms for the female breasts specifically. It should be general _also_ in being able to refer to the part of the body _within_ the rib cage, not just in front of it.  
+This is also why 'breast' is not the right lexeme in English, since it refers primarily to the part of the body in front of the rib cage. Note how the correct choice 'chest' can indeed refer to inside the rib cage too, as in the expression 'chest infection'. Again, the need for a general term also means that lexemes that apply to only inside the ribs, such as 'rib cage' or 'lungs', are also to be avoided. 
+
+The most appropriate term is obviously one that can be applied to both males and females, both children and adults. Certainly do not select a lexeme that refers only, or even predominantly, to the female breasts. If no common term is present, enter the word for _male_ chest.
+
+Do not be confused by the potential ambiguities in English, which has both a common 'chest' word, as well as another term 'breast'. They are only part-synonmous, in that 'breast' can be applied to males or females, but is also ambiguous, because in context it can also have the specific sense of the female breast, and indeed can be used in the plural. Modern usage is tending towards 'chest' as the more general term. In this general sense, 'breast' is becoming dated for many speakers.  It remains in some fixed collocations (e.g. 'breast stroke' in swimming), but otherwise is increasingly reserved as specific to females. (It would sound odd to say 'he was punched in the breast', for example.)
+
+As other examples, the French lexeme to select here is 'poitrine' (not 'sein'), Spanish is 'pecho' (not 'seno').
+
+Also avoid figurative uses, senses such as English 'bosom', and euphemistic ones.
+
+
 ##example:
-His chest was decorated with ornaments.
+His wore a medal on his chest.
+
 ##justification:
-The Swadesh term here for most English speakers is actually "chest", even with Kassian's qualification that the term common to males and females be used.
