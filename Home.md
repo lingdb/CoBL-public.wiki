@@ -4,28 +4,11 @@ These pages, through the links below or in the column to the right, set out CoBL
 
 ### Data Entry Policies and Guidelines
 * [Policy on Selecting Lexemes](01--Policy-on-Selecting-Lexemes)
-* [Policy on Transcription and Transliteration](03  Transcription and Transliteration Policy)
-* [Guidelines for Entering Partially Attested Languages](06  Guidelines for Entering Partially Attested Languages)
+* [Policy on Transcription and Transliteration](03--Transcription-and-Transliteration-Policy)
+* [Guidelines for Entering Partially Attested Languages](06--Guidelines-for-Entering-Partially-Attested-Languages)
 
 ### Help on Using the CoBL Website
-* [Basic Tasks in Data Entry](02-Help-Page-on-Basic-Tasks-in-Data-Entry)
-
-### Reference
-
-### Jena 200 List: Quick Links to Meaning Definitions
-Links are also shown alongside each meaning in the CoBL database webpages themselves.
-
-
-## CoBL Wiki Reference Pages
-
-These pages, through the links below or in the column to the right, set out CoBL policies and guidelines for consistency in data entry, along with precise definitions and examples for each comparison meaning in our Jena 200 meaning list.
-
-### Contents
-[Policy on Selecting Lexemes](01-Policy-on-Selecting-Lexemes) 
-[Policy on Transcription and Transliteration](03  Transcription and Transliteration Policy)
-[Guidelines on Entering Partially Attested Languages](06 Partially Attested Languages: Guidelines)
-
-
+* [Basic Tasks in Data Entry](02--Help-Page-on-Basic-Tasks-in-Data-Entry)
 
 ### Jena 200 List: Quick Links to Meaning Definitions
 Links are also shown alongside each meaning in the CoBL database webpages themselves.
@@ -55,3 +38,9 @@ Links are also shown alongside each meaning in the CoBL database webpages themse
 [walk](walk) | [hot](hot) | [wash](wash) | [water](water) | [wet](wet) | [we](we) | [what](what) | [when](when) | [where](where) | [white](white)
 [who](who) | [wide](wide) | [wife](wife) | [wind](wind) | [wing](wing) | [wipe](wipe) | [woman](woman) | [worm](worm) | [year](year) | [yesterday](yesterday)
 [you-(pl.)](you-(pl.)) | [you-(sg.)](you-(sg.)) | 
+
+
+### Reference
+[Policy and Next Candidates for Which Languages to Cover](05--Which-Languages-to-Cover%3A-Policy-and-Next-Candidates)
+[Meanings Table](08--Meaning-Map)
+[Ix Eliciation Table](09--IxElicitation-Map)
