@@ -24,7 +24,7 @@ Links are also shown alongside each meaning in the CoBL database webpages themse
 [dog](dog) | [drink](drink) | [dry](dry) | [dust](dust) | [ear](ear) 
 [earth](earth) | [eat](eat) | [egg](egg) | [eye](eye) | [fall](fall) 
 [far](far) | [fat](fat) | [father](father) | [fear](fear) | [feather](feather)
-[few](few) | [fight](fight) | [fire](fire) | [fish](fish) | [five](five)
+[fight](fight) | [fire](fire) | [fish](fish) | [five](five)
 [flower](flower) | [fly-(noun)](fly-(noun)) | [fly-(verb)](fly-(verb)) | [fog](fog) | [foot](foot)
 [forest](forest) | [four](four) | [freeze](freeze) | [fruit](fruit) | [full](full)
 [give](give) | [go](go) | [good](good) | [grass](grass) | [green](green)
