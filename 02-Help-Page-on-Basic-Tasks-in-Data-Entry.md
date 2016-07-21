@@ -3,7 +3,7 @@
 All changes to the database need to be explicitly saved using the red 'Save' button at the top right of the page -- you may need to scroll right back up to the top of the page to see it. 
 So long as you don’t change page view, then you can of course make a whole set of changes to a single page view.  Clicking 'Save' at the end will save all changes made to that page.
 
-![CoBL Help Pages - Not Swadesh Term](https://cloud.githubusercontent.com/assets/8819910/17025545/ab7896f2-4f5c-11e6-8482-92f22e9fc550.png)
+![CoBL Help Pages - Not Swadesh Term](https://cloud.githubusercontent.com/assets/8819910/17025823/f10de482-4f5d-11e6-93d1-fa86063989a0.png)
 
 
 ### Deleting a Lexeme Entry?
