@@ -40,7 +40,7 @@ Nonetheless, it is of course highly desirable to provide other users with data o
 
 Our full citation system is still being completely revised and updated, to make it much faster and easier to see and enter citations.  This system should be operation as of c. 1st August 2016, when full help notes will appear here on how to enter citations.  
 
-Until that date, one system that currently already is operational, and very fast, is the system to link to established and reliable online reference works for individual languages. Click on the link icons immediately in front of most lexeme entries for [Latin](http://www.cobl.info/language/Latin/wordlist/Jena200/) or [Ancient Greek](http://www.cobl.info/language/GreekAncient/wordlist/Jena200/), for example.
+Until that date, one system that currently already is operational, and very fast, is the system to link to established and reliable online reference works for individual languages. Click on the link icons immediately in front of most lexeme entries for [Latin](http://www.cobl.info/language/Latin) or [Ancient Greek](http://www.cobl.info/language/AncientGreek), for example.
 
 If you wish to create such links for all of individual lexeme entries in your language -- and we strongly encourage this wherever possible -- please contact the CoBL administrators to set up this feature for your language.  More help data on this will appear here shortly.
 
