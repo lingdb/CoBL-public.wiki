@@ -23,11 +23,11 @@ Each language should have a **single lexeme entry record** for each of the meani
 
 These data are entered in the [1-Language, All Meanings] view for your language.  To get to that page, click on the blue 1 icon in the top left, and type your language name over the one displayed there.  You can also access it directly from the [Languages Reference Table](http://www.cobl.info/languagelist/Current/) and click on your language name in the list.
 
-For each lexeme entry, various **primary language data fields** need to be filled in.  
-1. Orthographic:  required in all cases. 
-2. Transliteration:  required in all cases where a language's orthography is not in a Roman script.
-3. IPA PhoneMic transcription:  not absolutely required at this stage, but will be in due course, and already highly desirable.
-4. IPA PhoneTic (major allophone) transcription:  not absolutely required at this stage, but will be in due course, and already highly desirable.
+For each lexeme entry, various **primary language data fields** need to be filled in.  For further details on entry policy for each one, click on the corresponding link -- all part onset our general page on [Transcription and Transliteration Policy](03--Transcription-and-Transliteration-Policy). 
+* [Orthographic](03--Transcription-and-Transliteration-Policy#orthography):  required in all cases. 
+* [Transliteration](03--Transcription-and-Transliteration-Policy#transliteration--into-roman-script):  required in all cases where a language's orthography is not in a Roman script.
+* [IPA PhoneMic transcription](03--Transcription-and-Transliteration-Policy#phonemic-transcription):  not absolutely required at this stage, but will be in due course, and already highly desirable.
+* [IPA PhoneTic transcription - major allophones](03--Transcription-and-Transliteration-Policy#phonetic-transcription):  not absolutely required at this stage, but will be in due course, and already highly desirable.
 
 The only exceptions to the rule that there should be one (and only one) lexeme per comparison meaning are:
 * In poorly attested languages, only some of the meanings are attested, and others have no record.  
