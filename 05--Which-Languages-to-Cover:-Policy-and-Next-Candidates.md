@@ -1,3 +1,9 @@
+###Policy on Which Languages to Cover
+The policy should be fully written up here.  
+
+###Policy on Equivalences with ISO and GlottoCodes
+Some languages, such as CoBL's `Vedic: Early` and `Vedic: Late`, are not distinguished in other sources such as ISO and GlottoCodes.  Do we use the same values for both CoBL languages, or none?
+
 #Candidate Languages List
 
 Mark those that are important loan source languages by adding "(L)" after the language name.
