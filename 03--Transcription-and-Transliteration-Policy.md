@@ -25,6 +25,13 @@ The best balance between local conventions and universal standards is different,
 * Please do not add extra free (unbound) morphemes that are extraneous to the root, just because they are often used in citation forms.  For example, in English verbs are _not_ to be cited with preceding 'to', i.e. 'see', not 'to see'.  CoBL is fundamentally about root cognacy, and about lexicon, not the grammar of whether the infinitive form in most contexts requires a supporting other free morpheme like 'to'. Note that no normal dictionary of English cites all verbs under 'to …'. CoBL should not do so either.
 
 
+###Lower Case -- and Beware Upper Case Entries
+
+All orthographic entries should be given in lower case. If there are already some entries for your language given in upper case, then they must be corrected to lower case. The only cases where words should be allowed with an initial upper case letter are those where the standard orthography for that language requires it, i.e. on nouns in German.  So German _Haus_ but English _house_.
+
+Entries in upper case should also ring alarm bells: these are very old, legacy and often very unreliable entries. Pease pay special attention to these entries, to consider whether they are really the appropriate lexemes. You should have no hesitation in [excluding](02--Help-Page-on-Basic-Tasks-in-Data-Entry#deleting-a-lexeme-entry) or correcting them as necessary.  Do not consider that as existing entries they need to be kept!
+
+
 ###Orthography
 
 CoBL aims to represent and be in line with the leading scholarship on each of the languages covered.  Often, specialists in particular languages have their own conventions for spelling, transliterating and transcribing individual languages. These differ from script to script, and language to language.  Ancient languages, of course, often had their own dedicated but also idiosyncratic scripts.  
