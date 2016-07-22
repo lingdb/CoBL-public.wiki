@@ -1,4 +1,4 @@
-### Entries must be Saved  
+###Entries must be Saved  
 
 All changes to the database need to be explicitly saved using the red 'Save' button at the top right of the page -- you may need to scroll right back up to the top of the page to see it. 
 So long as you don’t change page view, then you can of course make a whole set of changes to a single page view.  Clicking 'Save' at the end will save all changes made to that page.
