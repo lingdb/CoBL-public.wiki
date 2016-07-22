@@ -9,6 +9,7 @@ These pages, through the links below or in the column to the right, set out CoBL
 
 ### Help on Using the CoBL Website
 * [Basic Tasks in Data Entry](02--Help-Page-on-Basic-Tasks-in-Data-Entry)
+* [Basic Tasks in Data Entry](02--Help-Page-on-Navigating-Through-the-CoBL-Website)
 
 ### Jena 200 List: Quick Links to Meaning Definitions
 Links are also shown alongside each meaning in the CoBL database webpages themselves.
