@@ -20,6 +20,11 @@ The best balance between local conventions and universal standards is different,
 * On the **phoneTic** transcriptions should use only, and strictly, the symbols of the IPA, in Unicode, not any idiosyncratic language-or region-specific conventions. 
 
 
+###Which Citation Form?
+* Please use the citation form most consistent with that used in most other languages.  So in Latin, for example, verbs are given not in the first person singular, even though that is traditional in Latin dictionaries, but in the infinitive, for consistency with most other languages.
+* Please do not add extra free (unbound) morphemes that are extraneous to the root, just because they are often used in citation forms.  For example, in English verbs are _not_ to be cited with preceding 'to', i.e. 'see', not 'to see'.  CoBL is fundamentally about root cognacy, and about lexicon, not the grammar of whether the infinitive form in most contexts requires a supporting other free morpheme like 'to'. Note that no normal dictionary of English cites all verbs under 'to …'. CoBL should not do so either.
+
+
 ###Orthography
 
 CoBL aims to represent and be in line with the leading scholarship on each of the languages covered.  Often, specialists in particular languages have their own conventions for spelling, transliterating and transcribing individual languages. These differ from script to script, and language to language.  Ancient languages, of course, often had their own dedicated but also idiosyncratic scripts.  
