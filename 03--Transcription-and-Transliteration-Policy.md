@@ -76,7 +76,7 @@ Please also take care to use the correct, precise IPA symbols where there are mu
 * Please mark vowel length, with the correct IPA symbols \[ː] \(not colon :), \[ˑ], \[  ̆ ]
 * Please do mark primary stressed syllables, with the correct IPA symbol \[ˈ].
 * Please be accurate with exact Unicode symbols like apostrophes, rough breathings, etc..
-* Please distinguish correctly between palatal stops \(e.g. \[ɳ]) and \(secondary articulation) palatalised stops \(e.g. [nʲ]).
+* Please distinguish correctly between palatal stops \(e.g. \[ɲ]) and \(secondary articulation) palatalised stops \(e.g. [nʲ]).
 
 There are of course occasional cases where many linguists do not follow IPA usage, e.g. in marking tone.  If you are minded to use any notation different to IPA, however, please check with the CoBL administrators first.
 
