@@ -7,6 +7,7 @@ Basically, we try to stick to the conventions that have been established in Indo
 * Use the asterisk _*_ in order to indicate that the root form is a reconstructed one.
 * If there are several homonymous roots which also have entries in one of the above-mentioned reference works, then also take over the number assigned to the one that is relevant for the cognate set in question, e.g. _2.(s)ker-_ for the lexemes meaning [scratch] in http://www.cobl.info/cognate/2889/.
 * Use a question mark _?_ without space in front of a root or a stem formation if it is doubtful whether this root or stem formation really can be reconstructed for the proto language given as the root language, e.g. _?*h₂eh₃-_ (LIV² 258).
+* Use ONLY a question mark if no root form can be established with reasonable probability, cf. e.g. http://cobl.info/cognate/108/.
 * Use the hyphen _-_ at the end of a root (e.g. _*gʷem-_) or, if it is a morphologically complex reconstruct, at morpheme boundaries as in  _*h₂ou̯s-os-_ 'ear' (NIL 339-343).
 * Use round brackets _()_ in order to mark alternations between zero and a certain element within a root form, e.g. for Sievers variants, s mobile or cases like _1.*(h₁)reu̯dʰ-_ 'to make red' (LIV² 508f.).
 * Use the slash _/_ in order to indicate alternations between two non-zero elements within a root or stem form, e.g. _*péh₂u̯er/n-_ 'fire' (NIL 540-545), or 
