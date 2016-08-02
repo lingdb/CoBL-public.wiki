@@ -24,3 +24,5 @@ Soon a drop-down menu for selecting root languages will be established in order 
 For the moment, stick to the following guideline:
 As for Proto-languages, basically stick to Proto-Indo-European, if the cognate set is found in more than one clade. Otherwise, choose the relevant clade name as provided on the language references list under http://www.cobl.info/languagelist/Current/, preceded by _Proto-_, e.g. _Proto-Anatolic_, _Proto-Indo-Iranian_, _Proto-Balto-Slavic_. - The only deviation is the Hellenic clade, where _Proto-Greek_ is the established term.
 For attested languages use the names as written in the all-language list, if included there.
+
+If a cognate class contains several lexemes from one and the same language branch, but it cannot be safely reconstructed to the last common ancestor, then simply use the branch name as the root language, e.g. "Indo-Iranian" or "Germanic". DON'T use the equivalents "Common Indo-Iranian", "Common Germanic" etc.
