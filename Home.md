@@ -6,7 +6,7 @@ These pages, through the links below or in the column to the right, set out CoBL
 * [Policy on Selecting Lexemes](01--Policy-on-Selecting-Lexemes)
 * [Policy on Transcription and Transliteration](03--Transcription-and-Transliteration-Policy)
 * [Guidelines for Entering Partially Attested Languages](06--Guidelines-for-Entering-Partially-Attested-Languages)
-* [Symbols to use in entering Root Forms and Root Languages of Cognate Sets](https://github.com/lingdb/CoBL/wiki/06-Root-Forms-and-Root-Languages)
+* [Policy on entering Root Forms and Root Languages of Cognate Sets](https://github.com/lingdb/CoBL/wiki/06-Root-Forms-and-Root-Languages)
 
 ### Help on Using the CoBL Website
 * [Basic Tasks in Data Entry](02--Help-Page-on-Basic-Tasks-in-Data-Entry)
