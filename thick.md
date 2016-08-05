@@ -1,11 +1,13 @@
-#thick:
 ##description:
-PROPOSAL (MJCS):
-Most generic word describing a relatively great extension between the opposite surfaces or sides. (cf. OED definition).
-Avoid terms specifically meaning 'fat(ness)', 'plump' (of people or animals).
-Avoid terms confusing English 'fat' (material).
-Avoid terms referring to comparative dilution of liquid solution (e.g. 'blood is thicker than water')
+Most generic word describing a relatively great extension between the opposite surfaces or sides of an object (cf. OED definition).  
+
+Avoid terms referring to liquids (e.g. 'thick soup', 'blood is thicker than water'), as the opposite of a runny liquid.  
+
+Avoid terms specifically meaning 'fat(ness)', 'plump' (of people or animals).  
+
+
+
 ##example:
 That tree trunk is thick; it would take a long time cut through.
 ##justification:
-English term 'fat' for 'thick', 'plump' (describing the body) may cause confusion in the elicitation of the term.
+
