@@ -1,17 +1,14 @@
-#true:
 ##description:
-Most generic adjective for factual accuracy.
-Try to avoid terms which refer specifically to moral or social ideas of what is proper or fitting.
+Most generic adjective for referring, for example, to a fact being accurate, or an event that really did take place. Generally, the opposite of a statement being false, whether unknowningly wrong or a deliberate lie.
+
+- In many languages, the appropriate term to select will be the one used in the common expression 'True or false?' (unless your language has a specific idiomatic term in that fixed expression that is not the generic term sought here). 
+- Avoid terms whose basic meaning is more specifically of correctness, accuracy, exactness and precision (as opposed to 'roughly' correct), rather than 'true' as such. 
+- Avoid terms that refer to wisdom or intelligence.
+- Avoid terms that refer specifically to moral or social ideas of 'correctness' in behaviour, what is proper or fitting. Particular care may be needed with older languages with limited documentary corpora, where terms for moral/religious/legal correctness might be more frequently and better attested than the target sense here.
+- Avoid terms that refer to loyalty, faithfulness, keeping a promise, etc., e.g. 'true to his word'.
 
 ##example:
 It's not true, he's lying.
 
-##justification:
-Some languages differentiate moral from factual correctness.  If so, use the factual one, nor the moral one, unless there is a more basic, general, default term that covers both.
- 
-Some languages may have specific idiomatic terms, specific to answering polar 'true or false' questions, but whose basic meaning is more literally 'correct' or 'accurate', rather than 'true' as such.  In such cases, avoid these specific terms, and select the more general term for 'true'.
 
-In older languages, moral/religious/legal correctness might be better attested.
-
-Not to be confused with "wise", 'precise'.
 
