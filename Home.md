@@ -3,7 +3,8 @@
 These pages, through the links below or in the column to the right, set out CoBL policies and guidelines for consistency in data entry, along with precise definitions and examples for each comparison meaning in our Jena 200 meaning list.
 
 ### Data Entry Policies and Guidelines
-* [Policy on Selecting Lexemes](01--Policy-on-Selecting-Lexemes)
+* [Policy on Selecting Lexemes](01--Policy-on-Selecting-Lexemes)  
+* [Policy on Verbal Forms](01--Policy-on-Verbal-Forms)  
 * [Policy on Transcription and Transliteration](03--Transcription-and-Transliteration-Policy)
 * [Guidelines for Entering Partially Attested Languages](06--Guidelines-for-Entering-Partially-Attested-Languages)
 * [Policy on entering Root Forms and Root Languages of Cognate Sets](https://github.com/lingdb/CoBL/wiki/06-Root-Forms-and-Root-Languages)
