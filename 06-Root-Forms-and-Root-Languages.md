@@ -1,6 +1,6 @@
 # Root Forms
 
-For entering the root forms as such, please refer to our general transcription and transliteration policy given under https://github.com/lingdb/CoBL/wiki/03--Transcription-and-Transliteration-Policy and especially the section on Proto-Indo-European https://github.com/lingdb/CoBL/wiki/03--Transcription-and-Transliteration-Policy#proto-indo-european.
+For entering the root forms as such, please refer to our [general transcription and transliteration policy](03--Transcription-and-Transliteration-Policy) and especially the section on [Proto-Indo-European](03--Transcription-and-Transliteration-Policy#proto-indo-european).
 
 ## Additional Symbols
 Basically, we try to stick to the conventions that have been established in Indo-European linguistics and are used in the standard reference works such as LIV², NIL, LIPP:
