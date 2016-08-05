@@ -12,7 +12,7 @@ These pages, through the links below or in the column to the right, set out CoBL
 
 ### Help on Using the CoBL Website
 * [Basic Tasks in Data Entry](02--Help-Page-on-Basic-Tasks-in-Data-Entry)
-* [Adding new lexemes](https://github.com/lingdb/CoBL/wiki/02-Help-page-on-Adding-Lexemes)
+* [Adding new lexemes](02--Help-Page-on-Adding-Lexemes)
 * [Navigating Through the CoBL Website](02--Help-Page-on-Navigating-Through-the-CoBL-Website)
 
 ### Jena 200 List: Quick Links to Meaning Definitions
