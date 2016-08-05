@@ -9,8 +9,8 @@ Most generic and superordinate term for a **single** human being.
 - Avoid terms specifically for distinguishing the human species from animals, e.g. English 'human'.
 
 - Avoid terms that are not of the [default register](01--Policy-on-Selecting-Lexemes#unmarked-default-register-of-everyday-speech), e.g. the rather more technical register of English 'human', formal administrative terms like 'individual', or overly colloquial terms like 'bod'.  
-- Avoid also [technical](https://github.com/lingdb/CoBL/wiki/01--Policy-on-Selecting-Lexemes#unmarked-default-register-of-everyday-speech) words for _grammatical_ person, where different to the basic word for 'person'.  
-- Avoid [figurative](https://github.com/lingdb/CoBL/wiki/01--Policy-on-Selecting-Lexemes#unmarked--literal-not-figurative-or-emotive) words emphasising character or individuality, e.g. 'individual', 'persona', 'face' etc., where different.  
+- Avoid also [technical](01--Policy-on-Selecting-Lexemes#unmarked-default-register-of-everyday-speech) words for _grammatical_ person, where different to the basic word for 'person'.  
+- Avoid [figurative](01--Policy-on-Selecting-Lexemes#unmarked--literal-not-figurative-or-emotive) words emphasising character or individuality, e.g. 'individual', 'persona', 'face' etc., where different.  
 - Avoid collective terms for "people".  
 
 ##example:
