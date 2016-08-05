@@ -5,7 +5,7 @@ For entering the root forms as such, please refer to our [general transcription 
 ## Additional Symbols
 Basically, we try to stick to the conventions that have been established in Indo-European linguistics and are used in the standard reference works such as LIV², NIL, LIPP:
 * Use the asterisk _*_ in order to indicate that the root form is a reconstructed one.
-* If there are several homonymous roots which also have entries in one of the above-mentioned reference works, then also take over the number assigned to the one that is relevant for the cognate set in question, e.g. _2.(s)ker-_ for the lexemes meaning [scratch] in http://www.cobl.info/cognate/2889/.
+* If there are several homonymous roots which also have entries in one of the above-mentioned reference works, then also take over the number assigned to the one that is relevant for the cognate set in question, e.g. _2.(s)ker-_ for the lexemes meaning [scratch] in [cognate set 2889](http://www.cobl.info/cognate/2889/).
 * Use a question mark _?_ without space in front of a root or a stem formation if it is doubtful whether this root or stem formation really can be reconstructed for the proto language given as the root language, e.g. _?*h₂eh₃-_ (LIV² 258).
 * Use ONLY a question mark if no root form can be established with reasonable probability, cf. e.g. http://cobl.info/cognate/108/.
 * Use the hyphen _-_ at the end of a root (e.g. _*gʷem-_) or, if it is a morphologically complex reconstruct, at morpheme boundaries as in  _*h₂ou̯s-os-_ 'ear' (NIL 339-343).
