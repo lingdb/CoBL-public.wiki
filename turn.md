@@ -1,11 +1,18 @@
-#turn:
 ##description:
-Most generic transitive verb used for incomplete rotation of an inanimate object on a horizontal plane.
-Try to avoid eliciting phrasal verbs (or equivalents) with meanings such as "turn over", "turn around", "turn towards", "orient" even if these may have similar stems.
-Avoid torsional movement, e.g. "twist".
-Typically turning of a wheel.
+Most generic transitive verb used for moving an object with the result that its orientation changes (relative to some reference point).  
+
+- Select the most general term:  avoid alternatives or derivatives (e.g. English phrasal verbs) with more specific meanings such as 'turn over', 'turn around', 'turn towards', 'orient', although these may often have similar stems - select only the default, most general term. 
+
+- The transitive verb is needed, so avoid intransitives, reflexives, middles, etc. (many may of course share the same root as the transitive that is the target here, which is fine).
+
+- If your language uses different terms for turning in horizontal and vertical planes, then use the one prototypically for turning in the horizontal plane.
+
+- Avoid terms specifically for only partial, only complete, or multiple rotations.  If there is no general cover or ambiguous term, select the one for 90 or 180 degree rotation, whichever is most basic in your language. 
+
+- Avoid more [technical](01--Policy-on-Selecting-Lexemes`#unmarked-default-register-of-everyday-speech) terms, such as 'rotate', 'reorient', 'gyrate', etc..
+
+- Avoid specifically torsional movement, e.g. "twist".
+
+
 ##example:
-He turned the object (e.g. wheel).
-##justification:
-Possibility of languages differentiating horizontal and vertical rotation?
-Incomplete rotation to avoid "rotate" etc.
+It was heavy so it was hard to turn it.
