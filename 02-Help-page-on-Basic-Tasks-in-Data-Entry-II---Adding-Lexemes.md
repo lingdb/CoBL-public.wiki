@@ -1,0 +1,8 @@
+###Adding Lexemes
+When drawing up a list for a new language, and often when revising lists, it is necessary to add a lexeme for a given comparison meaning. When a lexeme for the comparison meaning already exists in the list, and the lexeme you wish to add has the same root, you can simply click the box for "Orthographic", enter the orthographic form of the new lexeme, and press save. This will happen often with capitalised entries, which are generally not to be trusted, but may sometimes be correct, but should anyway be changed to lower case. If, however, the lexeme you wish to add does **not** have the same root as an existing entry, you should mark the existing, incorrect entry as "Not Swh" (see https://github.com/lingdb/CoBL/wiki/02--Help-Page-on-Basic-Tasks-in-Data-Entry-I), and then add a new lexeme.  
+
+To add a new lexeme, click the "+" button at the top of the page:
+![adding a lexeme](https://cloud.githubusercontent.com/assets/8975419/17452623/232e2a98-5b71-11e6-8cba-09a056d74afc.png)  
+
+This will open a menu in which you can select the comparison meaning from the drop-down box, and enter the orthographic form of the lexeme you wish to add. Note that the field the "Orthographic" form should be entered into is labelled "Source Form" in this dialogue, although this should change soon, according to https://github.com/lingdb/CoBL/issues/248. Once you press submit, you will be brought to the page of that individual lexeme, from which you can add a citation and further information, or easily navigate back to the `1 Language, All Meanings` view. 
+![new lexeme menu](https://cloud.githubusercontent.com/assets/8975419/17452667/c07a3f9e-5b71-11e6-97c0-354bfcb2fc72.png)
