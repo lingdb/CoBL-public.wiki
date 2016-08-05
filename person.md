@@ -3,7 +3,7 @@ Most generic and superordinate term for a **single** human being.
 
 - This should be **neutral and non-specific as to male or female**, so for example in German the correct choice is 'Mensch'.  
 - Avoid terms specifically for either males or females, where different, so in German neither 'Mann' nor 'Frau'.  
-- The general term should also be **non-specific as to age**.  In many languages, the basic term may pragmatically be taken prototypically refer to an adult, which is fine given most common contextual uses, but you should not select a term specific and exclusive to adults.  
+- The general term should also be **non-specific as to age**.  In many languages, the basic term may for reasons of pragmatics be taken to refer prototypically to an adult, which is fine given most common contextual uses, but you should not select a term specific and exclusive to adults.  
 
 - Avoid terms specifically for 'humanity' or 'the human race' in general.  This applies even if the word used for this is an extension of a more basic word, e.g. English 'man', 'mankind' or Spanish 'el hombre' -- in many languages traditionally based on the term specifically for a male adult.
 - Avoid terms specifically for distinguishing the human species from animals, e.g. English 'human'.
