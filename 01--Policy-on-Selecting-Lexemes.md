@@ -19,16 +19,27 @@ The lexeme to choose will be the most general term that also naturally includes 
 
 As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  But this does not mean that the lexeme to choose in English is _combust_ itself, because that is not a general word, but a technical one.  The lexeme _burn_, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  It is the main, basic lexeme to select for English.
 
-### Unmarked Lexemes
+## Unmarked Lexemes
 The lexeme chosen should be a usual default, unmarked term;  more marked terms are *not* to be selected.  Even in cases of very near synonyms, like English _small_ and _little_, or _big_ and _large_, the first of each pair is more unmarked, the second more marked.  
 
 Another useful test is to consider which term is the default term in established expressions to contrast two terms in direct opposition, such as _day_ and _night_, _big_ and _small_, _old_ and _young_, _live_ or _die_.  
 
 The default term is also usually the unmarked term in a basic question, such as _How big is it?_ rather than somewhat less normal _How large is it?_
 
-### Unmarked:  Register:  ‘Default’
-Normal, default register.  Not children’s words, not markedly formal words, not literary, not technical or scientific, not antiquated, nor vulgar, nor polite or euphemistic.
-E.g. for comparison meaning DIE, in English select the lexeme _die_, not _perish_, _starve_, _expire_, _pass away_, _snuff it_, _kick the bucket_, etc..
+### Unmarked, Default Register of Everyday Speech 
+The need to select unmarked terms applies particularly to the **register** of speech.  Please only use terms from the normal, default register of your language, as used in everyday speech.  
+Do not select a lexeme that is limited in register in any way.  As some examples ... 
+- No children’s words.
+- No markedly formal or 'administrative' words.
+- No literary, poetic or antiquated words.
+- No markedly vulgar, polite or euphemistic words.
+- No technical or scientific words - e.g. for body parts, use the normal term in everyday speech, not specific medical vocabulary.  
+
+E.g. for our comparison meaning DIE, in English select the lexeme _die_.  Do not select any of _perish_, _starve_, _expire_, _pass away_, _snuff it_, _kick the bucket_, etc..
+
+### Unmarked Register:  Not Technical , Not Figurative or Emotive
+For body parts, do not use technical, medical terms, but prefer the register of normal speech.
+Do not use formal
 
 ### Unmarked:  Literal, Not Figurative or Emotive
 Default and unmarked also generally entails literal, rather than figurative or emotive, i.e. _kill_ not _murder_ or _slay_;  _fly_ in the literal sense, not equivalents for _flee_.
