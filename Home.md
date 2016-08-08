@@ -63,6 +63,6 @@ Links are also shown alongside each meaning in the CoBL database webpages themse
 
 
 ### Reference
-* [Policy and Next Candidates for Which Languages to Cover](05--Which-Languages-to-Cover%3A-Policy-and-Next-Candidates)
+* [Policy and Next Candidates for Which Languages to Cover](18--Which-Languages-to-Cover%3A-Policy-and-Next-Candidates)
 * [Meanings Table](08--Meaning-Map)
 * [Ix Eliciation Table](09--IxElicitation-Map)
