@@ -9,7 +9,7 @@ Most generic adjective for referring, for example, to a fact being accurate, or 
 - Avoid terms that refer to loyalty, faithfulness, keeping a promise, etc., e.g. 'true to his word'.
 
 ##example:
-It's not true, he's lying.
+The story he is telling is true.
 
 
 
