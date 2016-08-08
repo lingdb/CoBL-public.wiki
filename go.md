@@ -1,12 +1,11 @@
 #go:
 ##description:
-Most generic intransitive verb for human self-motion, unidirectional (to/towards a goal??).
-Avoid terms specifically for
-- transport, riding etc.
-- going by foot  (walk is a separate entry).
-- "travel" or "move" by a vehicle.
-- with inchoative meaning.
-Be careful of the future connotations of the English progressive.
+This should be the most generic intransitive verb for unidirectional human self-motion. In many cases, there will be a simple verb for this, but some languages force one to express the means of motion. In such cases, the term for going by foot will often be the most basic verb with this meaning.  
+To be avoided are terms which specifically mean:
+- going by foot (unless there is no alternative). Note also that [walk](https://github.com/lingdb/CoBL/wiki/walk) is a separate meaning
+- riding an animal
+- travelling or moving by a vehicle, e.g. German _fahren_  
+Also, take care to avoid inchoative verbs. With respect to the example, be careful of the future connotations of the English progressive.
 
 
 ##example:
