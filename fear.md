@@ -1,8 +1,8 @@
 #fear:
 ##description:
 Note that the English Swadesh term is actually "be afraid".
-Most generic verb for being afraid.
-T default form may be middle, reflexive, unmarked intransitive and marked intransitive.
+The basic meaning is stative, i.e. the condition of "being afraid", so terms meaning "get frightened", where different, should be avoided.
+The default form may be middle, reflexive, unmarked intransitive and marked intransitive.
 ##example:
 While the dog was here, I was afraid.
 ##justification:
