@@ -46,10 +46,27 @@ Comments: As we have the new "dubious set"-checkbox, I thought it would be best 
 ### Cognate set id: [2525](http://www.cobl.info/cognate/2525/)
 meaning: "neck"
 branches: "Hellenic", "Armenian"
-Last Tackled:
-Finished?:
-Comments:
+Last Tackled: 2016-08-08 by CF
+Finished?: y
+Comments: Following the doubts in a note by MJCS from 2015-10-28 in the cognate set's notes field, I decided to split off the excluded Greek lexemes into a separate cognate set.
 
+### Cognate set id: [390](http://www.cobl.info/cognate/390/)
+meaning: "fat"
+branches: "Hellenic", "Albanian"
+Last Tackled: 2016-08-08 by CF
+Finished?: n
+Comments: Hellenic lexemes must have been deleted or excluded. Orel gives no reasons for his proposition of Proto-Albanian *dzel-mā and the alternative accounts to which he refers seem to differ widely. Thus left for further treatment by an Albanian specialist.
+
+### Cognate set id: [3010](http://www.cobl.info/cognate/3010/)
+meaning: "they"
+branches: "Hellenic", "Balto-Slavic"
+Last Tackled:
+Finished?: n
+Comments: Pronominal meaning. Thus postponed.
+
+
+
+***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
 meaning:
