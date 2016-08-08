@@ -26,7 +26,7 @@ Links are also shown alongside each meaning in the CoBL database webpages themse
 [burn](burn) | [carry](carry) | [chest](chest) | [child](child) | [claw](claw) 
 [cloud](cloud) | [cold](cold) | [come](come) | [count](count) | [cry](cry) 
 [cut](cut) | [day](day) | [die](die) | [dig](dig) | [dirty](dirty)
-[dog](dog) | [drink](drink) | [dry](dry) | [dust](dust) | [ear](ear) 
+[do](do) | [dog](dog) | [drink](drink) | [dry](dry) | [dust](dust) | [ear](ear) 
 [earth](earth) | [eat](eat) | [egg](egg) | [eye](eye) | [fall](fall) 
 [far](far) | [fat](fat) | [father](father) | [fear](fear) | [feather](feather)
 [fight](fight) | [fire](fire) | [fish](fish) | [five](five) | [flower](flower)
