@@ -128,6 +128,20 @@ Finished?: (y)
 
 Comments: Root form + language still missing. Maybe revision of policy on loan words necessary (cf. comment Scarborough).
 
+
+### Cognate set id: [5763](http://www.cobl.info/cognate/5763/)
+meaning: "think"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled: 2016-08-09 by CF
+
+Finished?: (y)
+
+Comments: Lezcek should re-check the Polabian lexeme's cognacy, if not already done. Enter the root ref. form according to the new policy to be settled on soon hopefully.
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
