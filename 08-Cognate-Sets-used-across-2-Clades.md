@@ -178,6 +178,21 @@ Finished?: n
 Comments: The Baluchi lexeme didn't seem to be a good cognate, thus split off. The Albanian noun frymë 'breath' allegedly goes back to a PIE root (Orel), but no exact root form is given in any literature except for IEW (Lith. sprūgsti[sic] s.v. *spreu-g-, -k- 'spritzen, schnell hervorkommen, sprießen'.
 
 
+### Cognate set id: [343](http://www.cobl.info/cognate/343/)
+meaning: "wing"
+
+branches: "Germanic", "Italic"
+
+Last Tackled: 2016-08-09 by CF
+
+Finished?: y
+
+Comments: I split off the Catalan lexeme into cognate set 6077 because it neither should be a good cognate (root *pleu̯k- seems to be restricted to Germanic and Baltic), but did not look like a straightforward loanword either.
+
+
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
