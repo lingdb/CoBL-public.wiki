@@ -142,6 +142,18 @@ Comments: Lezcek should re-check the Polabian lexeme's cognacy, if not already d
 
 
 
+### Cognate set id: [x](http://www.cobl.info/cognate/x/)
+meaning: "good"
+
+branches: "Germanic", "Indo-Iranic"
+
+Last Tackled: 2016-08-09 by CF
+
+Finished?: (y)
+
+Comments: What's the relationship with cognate set 4195?
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
