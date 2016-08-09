@@ -195,11 +195,11 @@ meaning: "vomit"
 
 branches: "Albanian", "Balto-Slavic"
 
-Last Tackled:
+Last Tackled: 2016-08-09 by CF
 
-Finished?:
+Finished?: y
 
-Comments:
+Comments: Again, the cognate set hat to be split in two. The Albanian lexeme now is in cognate set 6078.
 
 
 
