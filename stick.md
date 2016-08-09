@@ -6,4 +6,4 @@ Avoid terms for smaller sticks, e.g. "twigs".
 ##example:
 He carried a stick under his arm.
 ##justification:
-In many languages there may not be a generic term here, but rather a range of terms specifying seize, function etc.
+In many languages there may not be a generic term here, but rather a range of terms specifying size, function etc.
