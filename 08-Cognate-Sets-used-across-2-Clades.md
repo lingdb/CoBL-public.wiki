@@ -190,6 +190,16 @@ Finished?: y
 Comments: I split off the Catalan lexeme into cognate set 6077 because it neither should be a good cognate (root *pleu̯k- seems to be restricted to Germanic and Baltic), but did not look like a straightforward loanword either.
 
 
+### Cognate set id: [537](http://www.cobl.info/cognate/537/)
+meaning: "vomit"
+
+branches: "Albanian", "Balto-Slavic"
+
+Last Tackled:
+
+Finished?:
+
+Comments:
 
 
 
