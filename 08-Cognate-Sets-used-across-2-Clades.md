@@ -154,6 +154,30 @@ Finished?: (y)
 Comments: What's the relationship with cognate set 4195?
 
 
+### Cognate set id: [299](http://www.cobl.info/cognate/299/)
+meaning: "smell"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled: 2016-08-09 by CF
+
+Finished?: y
+
+Comments: The Polabian lexeme had to be split off as it was marked by Leczek as a loanword from German. 
+
+
+### Cognate set id: [367](http://www.cobl.info/cognate/367/)
+meaning: "breathe"
+
+branches: "Albanian", "Indo-Iranic"
+
+Last Tackled:
+
+Finished?:
+
+Comments: The Baluchi lexeme didn't seem to be a good cognate, thus split off.
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
