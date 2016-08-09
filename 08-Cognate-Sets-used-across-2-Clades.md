@@ -1,76 +1,131 @@
 ## This Cognate Set List: What is it for?
 
 This wiki page is linked to CoBL issue 236.
+
 The list on this page is derived from the Task 2 statistics file called "Cognate sets with 2 branches.txt", which listed all cognate sets (64 in total) which included lexemes from exactly two clades, and which before the revision process had not yet had a root form entered. This page now shows the stage of completion of revising those 64 cases, and entering a root form.
+
 
 ## Total: 64 cognate sets with lexemes from exactly two CoBL clades
 
 ### Cognate set id: [2721](http://www.cobl.info/cognate/2721/)
 meaning: "how"
+
 branches: "Anatolian", "Tocharian"
+
 Last Tackled:
+
 Finished?: n
+
 Comments: Related to other pronominal meanings. Thus postponed.
+
 
 ### Cognate set id: [5013](http://www.cobl.info/cognate/5013/)
 meaning: "one"
+
 branches: "Anatolian", "Indo-Iranic"
+
 Last Tackled: 2016-08-08 by CF
+
 Finished?: y
+
 Comments: The Khotan Saka lexeme seems to have been wrongly assigned to 5013 as well, although it only belongs to 91.
 According to our policy on suppletion, I've decided to merge 5013 (or Hittite sia-, more specifically) with cognate set 6066 which represents masculine *sem-, while the Hittite is derived from a feminine form *sih₂-/si̯eh₂-.
 In connection with that, I checked all the four cognate classes with the meaning [one], thus marking them as "revised yet". 
 
+
 ### Cognate set id: [5711](http://www.cobl.info/cognate/5711/)
 meaning: "sea"
+
 branches: "Tocharian", "Indo-Iranic"
+
 Last Tackled: 2016-08-08 by CF
+
 Finished?: (y)
+
 Comments: Had already been marked as a loan word cognate set with relevant information. Might be a case of parallel loan, I think. This could be re-checked by a specialist, if possible. Enter root form + language after settling of respective policy.
 
 
 ### Cognate set id: [664](http://www.cobl.info/cognate/664/)
 meaning: "when"
+
 branches: "Tocharian", "Armenian"
+
 Last Tackled:
+
 Finished?: n
+
 Comments: pronominal meaning, thus postponed.
+
 
 ### Cognate set id: [2653](http://www.cobl.info/cognate/2653/)
 meaning: "fruit"
+
 branches: "Germanic", "Tocharian"
+
 Last Tackled: 2016-08-08 by CF
+
 Finished?: y
+
 Comments: As we have the new "dubious set"-checkbox, I thought it would be best to keep the information of a possible relation between all these lexemes (also those which are only mentioned in the references, but not in the database). An alternative might be to split up the cognate set into two, one for the Tocharian lexeme and one for the Gothic.
+
 
 ### Cognate set id: [2525](http://www.cobl.info/cognate/2525/)
 meaning: "neck"
+
 branches: "Hellenic", "Armenian"
+
 Last Tackled: 2016-08-08 by CF
+
 Finished?: y
+
 Comments: Following the doubts in a note by MJCS from 2015-10-28 in the cognate set's notes field, I decided to split off the excluded Greek lexemes into a separate cognate set.
+
 
 ### Cognate set id: [390](http://www.cobl.info/cognate/390/)
 meaning: "fat"
+
 branches: "Hellenic", "Albanian"
+
 Last Tackled: 2016-08-08 by CF
+
 Finished?: n
+
 Comments: Hellenic lexemes must have been deleted or excluded. Orel gives no reasons for his proposition of Proto-Albanian *dzel-mā and the alternative accounts to which he refers seem to differ widely. Thus left for further treatment by an Albanian specialist.
+
 
 ### Cognate set id: [3010](http://www.cobl.info/cognate/3010/)
 meaning: "they"
+
 branches: "Hellenic", "Balto-Slavic"
+
 Last Tackled:
+
 Finished?: n
+
 Comments: Pronominal meaning. Thus postponed.
 
+
+### Cognate set id: [x](http://www.cobl.info/cognate/x/)
+meaning:
+
+branches:
+
+Last Tackled:
+
+Finished?:
+
+Comments:
 
 
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
 meaning:
+
 branches:
+
 Last Tackled:
+
 Finished?:
+
 Comments:
