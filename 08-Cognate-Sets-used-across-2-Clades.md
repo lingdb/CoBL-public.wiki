@@ -171,11 +171,11 @@ meaning: "breathe"
 
 branches: "Albanian", "Indo-Iranic"
 
-Last Tackled:
+Last Tackled: 2016-08-09 by CF
 
-Finished?:
+Finished?: n
 
-Comments: The Baluchi lexeme didn't seem to be a good cognate, thus split off.
+Comments: The Baluchi lexeme didn't seem to be a good cognate, thus split off. The Albanian noun frymë 'breath' allegedly goes back to a PIE root (Orel), but no exact root form is given in any literature except for IEW (Lith. sprūgsti[sic] s.v. *spreu-g-, -k- 'spritzen, schnell hervorkommen, sprießen'.
 
 
 ***
