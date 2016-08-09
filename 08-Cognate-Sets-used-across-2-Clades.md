@@ -2,10 +2,10 @@
 
 This wiki page is linked to CoBL issue 236.
 
-The list on this page is derived from the Task 2 statistics file called "Cognate sets with 2 branches.txt", which listed all cognate sets (64 in total) which included lexemes from exactly two clades, and which before the revision process had not yet had a root form entered. This page now shows the stage of completion of revising those 64 cases, and entering a root form.
+The list on this page is originally derived from the Task 2 statistics file called "Cognate sets with 2 branches.txt", but now based on the new statistics "2.txt" (cf. [Jakob's entry from 2016-08-09](https://github.com/lingdb/CoBL/issues/236#issuecomment-238502264) which listed all cognate sets which included lexemes from exactly two clades, and which before the revision process had not yet had a root form entered. This page now shows the stage of completion of revising those 64 cases, and entering a root form.
 
 
-## Total: 64 cognate sets with lexemes from exactly two CoBL clades
+## Total: 64/54 cognate sets with lexemes from exactly two CoBL clades
 
 ### Cognate set id: [2721](http://www.cobl.info/cognate/2721/)
 meaning: "how"
@@ -105,6 +105,18 @@ Finished?: n
 Comments: Pronominal meaning. Thus postponed.
 
 
+### Cognate set id: [32](http://www.cobl.info/cognate/32/)
+meaning: "fat"
+
+branches: "Indo-Iranic", "Armenian"
+
+Last Tackled: 2016-08-09 by CF
+
+Finished?: ?
+
+Comments: Martin Macak apparently already had a go on these lexemes. I only added a reference to Martirosyan which does, however, not help much on deciding whether the Pashto lexeme really belongs here as well. So I marked this as a dubious set.
+
+
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
 meaning:
 
@@ -115,7 +127,6 @@ Last Tackled:
 Finished?:
 
 Comments:
-
 
 ***
 
