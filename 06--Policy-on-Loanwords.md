@@ -22,6 +22,6 @@ In principle, general CoBL policy would require this to be handled by creating m
 
 An example is the cognate set for the Persian word for 'fish' is circled in purple in the image above. This was borrowed simultaneously into multiple other Iranic languages, which form a cognate set defined by a Parallel Loan Event.  
 
-(Whenever the CoBL data are exported for any phylogenetic or statistical analyses, any cognate set put into this special category of a Parallel Loan is _exported _as if it were a set of independent loanword cognate sets, i.e. the loanwords in the different borrower languages are, corrrectly, _not_ taken as if they are actually truly cognate to each other.)
+(Whenever the CoBL data are exported for any phylogenetic or statistical analyses, any cognate set put into this special category of a Parallel Loan is _exported_ as if it were a set of independent loanword cognate sets, i.e. the loanwords in the different borrower languages are, corrrectly, _not_ taken as if they are actually truly cognate to each other.)
 
 
