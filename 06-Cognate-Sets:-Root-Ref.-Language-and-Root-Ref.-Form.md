@@ -1,7 +1,7 @@
-For determining the root form and root language for a given cognate set, the CoBL-policy is a top-down approach: This means that if you can identify the PIE root, then do so, and put the branch-specific derivation in the notes.
+For determining the `Root Ref. Language` and `Root Ref. Form` for a given cognate set, the CoBL policy is a top-down approach: This means that if you can identify the PIE root, then do so, and put the branch-specific derivation in the notes.
 The intention behind this firstly is to make the cognate sets easily identifiable to people with as many different backgrounds as possible (language specialists, branch specialists, cognacy specialists). Secondly, this "smallest common denominator"-approach will facilitate the automatic retrieval of cognate sets that hold across meanings in a later phase of the project. For further discussion and an example cf. https://github.com/lingdb/CoBL/issues/149. NOTE: If you read the issue, then read it completely and don't stop after the first entry!
 
-# Root Forms
+# Root Ref. Forms
 
 For entering the root forms as such, please refer to our [general transcription and transliteration policy](03--Transcription-and-Transliteration-Policy) and especially the section on [Proto-Indo-European](03--Transcription-and-Transliteration-Policy#proto-indo-european).
 
@@ -27,7 +27,7 @@ For those words which are prone to be entered here, we tried to come up with som
 
 Please let us know if you feel the need to add another symbol to this list.
 
-# Root Languages
+# Root Ref. Languages
 
 Soon a drop-down menu for selecting root languages will be established in order to prevent spelling mistakes from entering into the data base and increase consistency.
 For the moment, stick to the following guideline:
