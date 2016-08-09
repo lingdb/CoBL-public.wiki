@@ -117,16 +117,16 @@ Finished?: ?
 Comments: Martin Macak apparently already had a go on these lexemes. I only added a reference to Martirosyan which does, however, not help much on deciding whether the Pashto lexeme really belongs here as well. So I marked this as a dubious set.
 
 
-### Cognate set id: [x](http://www.cobl.info/cognate/x/)
-meaning:
+### Cognate set id: [5660](http://www.cobl.info/cognate/5660/)
+meaning: "play"
 
-branches:
+branches: "Germanic", "Balto-Slavic"
 
-Last Tackled:
+Last Tackled: 2016-08-09 by CF
 
-Finished?:
+Finished?: (y)
 
-Comments:
+Comments: Root form + language still missing. Maybe revision of policy on loan words necessary (cf. comment Scarborough).
 
 ***
 
