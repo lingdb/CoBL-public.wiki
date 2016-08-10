@@ -202,6 +202,30 @@ Finished?: y
 Comments: Again, the cognate set hat to be split in two. The Albanian lexeme now is in cognate set 6078.
 
 
+### Cognate set id: [403](http://www.cobl.info/cognate/403/)
+meaning: "freeze"
+
+branches: "Albanian", "Balto-Slavic"
+
+Last Tackled: 2016-08-10 by CF
+
+Finished?: y
+
+Comments: Interesting case for investigating semantic change at a later stage of the project.
+
+
+### Cognate set id: [678](http://www.cobl.info/cognate/678/)
+meaning: "good"
+
+branches: "Armenian", "Balto-Slavic"
+
+Last Tackled: 2016-08-10 by CF
+
+Finished?: n
+
+Comments: Confirmation for the cognacy of the Armenian lexemes needed. As soon as this has been checked, then the "dubious set"-tick may be removed.
+
+
 
 ***
 
