@@ -250,7 +250,16 @@ Finished?: y
 Comments: -
 
 
+### Cognate set id: [1709](http://www.cobl.info/cognate/1709/)
+meaning: "give"
 
+branches: "Celtic", "Indo-Iranic"
+
+Last Tackled: 2016-08-12 by CF
+
+Finished?: (n)
+
+Comments: Check cognacy of Ossetic lexeme. Should a separate cognate set for Manx cur, coyrt be created as coyrt is according to the lexeme notes a hybrid of cur and tabhairt?
 
 
 
