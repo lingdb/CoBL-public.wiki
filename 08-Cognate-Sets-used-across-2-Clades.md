@@ -238,6 +238,19 @@ Finished?: y
 Comments: -
 
 
+### Cognate set id: [944](http://www.cobl.info/cognate/944/)
+meaning: "thick"
+
+branches: "Celtic", "Italic"
+
+Last Tackled: 2016-08-11 by CF
+
+Finished?: y
+
+Comments: -
+
+
+
 
 
 
