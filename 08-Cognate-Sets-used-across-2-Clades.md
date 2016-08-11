@@ -226,6 +226,20 @@ Finished?: n
 Comments: Confirmation for the cognacy of the Armenian lexemes needed. As soon as this has been checked, then the "dubious set"-tick may be removed.
 
 
+### Cognate set id: [617](http://www.cobl.info/cognate/617/)
+meaning: "mouth"
+
+branches: "Armenian", "Balto-Slavic"
+
+Last Tackled: 2016-08-11 by CF
+
+Finished?: y
+
+Comments: -
+
+
+
+
 
 ***
 
