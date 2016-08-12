@@ -266,12 +266,12 @@ Comments: Check cognacy of Ossetic lexeme. Should a separate cognate set for Man
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
-meaning:
+meaning: "shadow"
 
-branches:
+branches: "Indo-Iranic", "Balto-Slavic"
 
-Last Tackled:
+Last Tackled: 2016-08-12 by CF
 
-Finished?:
+Finished?: n
 
-Comments:
+Comments: Should be merged with 5058, but merger was for some technical reason not possible at the time.
