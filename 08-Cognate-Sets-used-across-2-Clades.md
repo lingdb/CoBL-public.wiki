@@ -262,9 +262,6 @@ Finished?: (n)
 Comments: Check cognacy of Ossetic lexeme. Should a separate cognate set for Manx cur, coyrt be created as coyrt is according to the lexeme notes a hybrid of cur and tabhairt?
 
 
-
-***
-
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
 meaning: "shadow"
 
@@ -275,3 +272,30 @@ Last Tackled: 2016-08-12 by CF
 Finished?: n
 
 Comments: Should be merged with 5058, but merger was for some technical reason not possible at the time.
+
+
+### Cognate set id: [642](http://www.cobl.info/cognate/642/)
+meaning: "sing"
+
+branches: "Indo-Iranic", "Armenian"
+
+Last Tackled: 2016-08-12 by CF
+
+Finished?: y
+
+Comments: Had already been done meanwhile. I only checked and added some citations.
+
+
+
+***
+
+### Cognate set id: [x](http://www.cobl.info/cognate/x/)
+meaning:
+
+branches:
+
+Last Tackled:
+
+Finished?:
+
+Comments:
