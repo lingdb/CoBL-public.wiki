@@ -1,5 +1,6 @@
 For determining the `Root Ref. Language` and `Root Ref. Form` for a given cognate set, the CoBL policy is a top-down approach: This means that if you can identify the PIE root, then do so, and put the branch-specific derivation in the notes.
-The intention behind this firstly is to make the cognate sets easily identifiable to people with as many different backgrounds as possible (language specialists, branch specialists, cognacy specialists). Secondly, this "smallest common denominator"-approach will facilitate the automatic retrieval of cognate sets that hold across meanings in a later phase of the project. For further discussion and an example cf. https://github.com/lingdb/CoBL/issues/149.  NOTE: If you read the issue, then read it completely and don't stop after the first entry!
+The intention behind this firstly is to make the cognate sets easily identifiable to people with as many different backgrounds as possible (language specialists, branch specialists, cognacy specialists). Secondly, this "smallest common denominator"-approach will facilitate the automatic retrieval of cognate sets that hold across meanings in a later phase of the project. For further discussion and an example cf. https://github.com/lingdb/CoBL/issues/149.  
+NOTE: If you read the issue, then read it completely and don't stop after the first entry!
 
 # Root Ref. Forms
 
