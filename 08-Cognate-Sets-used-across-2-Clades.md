@@ -271,7 +271,7 @@ Last Tackled: 2016-08-12 by CF
 
 Finished?: n
 
-Comments: Is now "merged" with 5058 (cf. https://github.com/lingdb/CoBL/issues/296), but citations still need to be copied over. Entering a citation is not possible at the moment, so we have to do that later. Don't forget Beekes, EtymDictGreek, p. 350f. s.v. σκιά.
+Comments: Is now "merged" with 5058 (cf. https://github.com/lingdb/CoBL/issues/296), but citations still need to be copied over. Entering a citation is not possible at the moment, so we have to do that later. Access is possible via the direct URL above in the cognate set title. Don't forget Beekes, EtymDictGreek, p. 350f. s.v. σκιά.
 
 
 ### Cognate set id: [642](http://www.cobl.info/cognate/642/)
