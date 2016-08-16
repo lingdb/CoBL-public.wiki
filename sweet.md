@@ -1,7 +1,8 @@
-#sweet:
 ##description:
-Most generic adjective describing the taste of honey or sugar.
-Avoid emotional terms, such as those describing people.
+Most generic adjective describing the taste of honey or sugar.  
+
+Avoid figurative and emotional terms, such as those describing people.  
+
 ##example:
-The ripe (insert name of local fruit) is sweet.
-##justification:
+This apple is ripe now, it tastes sweet.
+
