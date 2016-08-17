@@ -322,6 +322,17 @@ Finished?: y
 Comments: Split off the Germanic lexemes and merged them with another cognate set into 6198. This is a loanword set related to 6197, with which I merged the Italic lexemes of 921.
 
 
+### Cognate set id: [865](http://www.cobl.info/cognate/865/)
+meaning: "dig"
+
+branches: "Celtic", "Italic"
+
+Last Tackled: 2016-08-17 by CF
+
+Finished?: (y)
+
+Comments: Check cognacy of the Breton lexeme again. This is however an excluded one.
+
 
 
 
