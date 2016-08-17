@@ -267,11 +267,11 @@ meaning: "shadow"
 
 branches: "Indo-Iranic", "Balto-Slavic"
 
-Last Tackled: 2016-08-12 by CF
+Last Tackled: 2016-08-12, 15, 17 by CF
 
-Finished?: n
+Finished?: y
 
-Comments: Is now "merged" with 5058 (cf. https://github.com/lingdb/CoBL/issues/296), but citations still need to be copied over. Entering a citation is not possible at the moment, so we have to do that later. Access is possible via the direct URL above in the cognate set title. Don't forget Beekes, EtymDictGreek, p. 350f. s.v. σκιά.
+Comments: Is now "merged" with 5058 (cf. https://github.com/lingdb/CoBL/issues/296). I finally deleted the empty cognate set 5210.
 
 
 ### Cognate set id: [642](http://www.cobl.info/cognate/642/)
@@ -284,6 +284,44 @@ Last Tackled: 2016-08-12 by CF
 Finished?: y
 
 Comments: Had already been done meanwhile. I only checked and added some citations.
+
+
+### Cognate set id: [1406](http://www.cobl.info/cognate/1406/)
+meaning: "thin"
+
+branches: "Germanic", "Italic"
+
+Last Tackled: 2016-08-17 by CF
+
+Finished?: y
+
+Comments: -
+
+
+### Cognate set id: [906](http://www.cobl.info/cognate/906/)
+meaning: "louse"
+
+branches: "Indo-Iranic", "Italic"
+
+Last Tackled:
+
+Finished?:
+
+Comments: Asked Roland about Vedic lexeme. Come back to that.
+
+
+### Cognate set id: [921](http://www.cobl.info/cognate/921/)
+meaning: "river"
+
+branches: "Germanic", "Italic"
+
+Last Tackled: 2016-08-17 by CF
+
+Finished?: y
+
+Comments: Split off the Germanic lexemes and merged them with another cognate set into 6198. This is a loanword set related to 6197, with which I merged the Italic lexemes of 921.
+
+
 
 
 
