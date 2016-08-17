@@ -334,6 +334,18 @@ Finished?: (y)
 Comments: Check cognacy of the Breton lexeme again. This is however an excluded one.
 
 
+### Cognate set id: [911](http://www.cobl.info/cognate/911/)
+meaning: "mouth"
+
+branches: "Celtic", "Italic"
+
+Last Tackled: 2016-08-17 by CF
+
+Finished?: (y)
+
+Comments: The Gaulish lexeme now is in 6204. It's exact status is unclear to me. Often it is regarded as the source for Latin bucca, but maybe it's the other way round?
+
+
 
 
 ***
