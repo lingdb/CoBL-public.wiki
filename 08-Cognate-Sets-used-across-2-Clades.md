@@ -346,6 +346,17 @@ Finished?: (y)
 Comments: The Gaulish lexeme now is in 6204. It's exact status is unclear to me. Often it is regarded as the source for Latin bucca, but maybe it's the other way round?
 
 
+### Cognate set id: [2796](http://www.cobl.info/cognate/2796/)
+meaning: "mother"
+
+branches: "Albanian", "Indo-Iranic"
+
+Last Tackled: 2016-08-17 by CF
+
+Finished?: (y)
+
+Comments: Marked as ideophonic class. Maybe some more lexemes might be added to it. Re-check needed for "mother" and other meanings prone to show ideophony.
+
 
 
 ***
