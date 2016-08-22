@@ -358,6 +358,19 @@ Finished?: (y)
 Comments: Marked as ideophonic class. Maybe some more lexemes might be added to it. Re-check needed for "mother" and other meanings prone to show ideophony.
 
 
+### Cognate set id: [2813](http://www.cobl.info/cognate/2813/)
+meaning: "narrow"
+
+branches: "Germanic", "Celtic"
+
+Last Tackled: 2016-08-22 by CF
+
+Finished?: (y)
+
+Comments: Did not check the cognacy of the Old Breton lexeme because it is marked as excluded.
+
+
+
 
 ***
 
