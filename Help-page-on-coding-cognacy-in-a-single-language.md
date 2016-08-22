@@ -2,4 +2,4 @@ The easiest way to code cognacy in a single language is to open two separate win
 
 ![Coding_cognacy_in_1_Lg](https://cloud.githubusercontent.com/assets/8975419/17858369/be12ebcc-6885-11e6-8887-95c53b9c5b4c.png)
 
-In the image, the Latin entry for the meaning ‘sky’ has already been coded for cognacy, with the alias “E”. As the Neapolitan lexeme for this meaning is clearly cognate with the Latin one, it should have the same cognate alias. To code cognacy for the Neapolitan lexeme, it is necessary only to write the cognate alias (here “E”) into the box (highlighted in the image above).
+In the image, the Latin entry for the meaning ‘sky’ has already been coded for cognacy, with the alias “E”. As the Neapolitan lexeme for this meaning is clearly cognate with the Latin one, it should have the same cognate alias. To code cognacy for the Neapolitan lexeme, it is necessary only to write the cognate alias (here “E”) into the box (highlighted in the image above) and then save your work as normal.
