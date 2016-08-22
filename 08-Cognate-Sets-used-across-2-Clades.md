@@ -382,6 +382,22 @@ Finished?: y
 Comments: Had already been done when I looked at it, probably by Martin Macak.
 
 
+### Cognate set id: [906](http://www.cobl.info/cognate/906/)
+meaning: "louse"
+
+branches: "Indo-Iranic", "Italic" 
+
+Last Tackled: (2016-08-22 by CF)
+
+Finished?: y
+
+Comments: Vedic lexeme has been deleted; Romance cognacy was afterwards apparently been taken care of my MJCS and/or CA.
+
+
+
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
