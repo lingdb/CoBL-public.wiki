@@ -1,5 +1,3 @@
-#push:
-##description:
 Most generic transitive verb for causing movement away of an inanimate object with the hands, typically on a horizontal plane.
 Avoid terms specifically indicating force, e.g. "shove".
 Avoid terms specifically for causing something to fall, e.g. "push over".
