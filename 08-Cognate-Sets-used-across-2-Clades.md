@@ -430,16 +430,16 @@ Finished?: n
 Comments: seems to contain Germanic lexemes only. Thus postponed.
 
 
-### Cognate set id: [](http://www.cobl.info/cognate/x/)
-meaning:
+### Cognate set id: [2774](http://www.cobl.info/cognate/2774/)
+meaning: "sea"
 
-branches:
+branches: "Germanic", "Celtic"
 
-Last Tackled:
+Last Tackled: 2016-08-22 by CF
 
-Finished?:
+Finished?: y
 
-Comments:
+Comments: Checked the semantics of the Scottish Gaelic lexeme with Cormac.
 
 
 ***
