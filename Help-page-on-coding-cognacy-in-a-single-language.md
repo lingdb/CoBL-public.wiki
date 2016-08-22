@@ -1,0 +1,5 @@
+The easiest way to code cognacy in a single language is to open two separate windows, one for the “1 language, all meanings page” of the language for which you wish to code cognacy, and a second for an ancestral, or closely related language for which cognates judgements have already been entered. The two windows can then be placed side by side, as in the image below, where Neapolitan is shown on the left, and Latin on the right.
+
+https://cloud.githubusercontent.com/assets/8975419/17858369/be12ebcc-6885-11e6-8887-95c53b9c5b4c.png
+
+In the image, the Latin entry for the meaning ‘sky’ has already been coded for cognacy, with the alias “E”. As the Neapolitan lexeme for this meaning is clearly cognate with the Latin one, it should have the same cognate alias. To code cognacy for the Neapolitan lexeme, it is necessary only to write the cognate alias (here “E”) into the box (highlighted in the image above).
