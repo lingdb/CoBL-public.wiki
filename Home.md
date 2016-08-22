@@ -15,6 +15,7 @@ These pages, through the links below or in the column to the right, set out CoBL
 * [Basic Tasks in Data Entry](02--Help-Page-on-Basic-Tasks-in-Data-Entry)
 * [Adding new lexemes](02--Help-Page-on-Adding-Lexemes)
 * [Navigating Through the CoBL Website](02--Help-Page-on-Navigating-Through-the-CoBL-Website)
+* [Coding cognacy in a single language](02--Help-page-on-coding-cognacy-in-a-single-language)
 
 ### Jena 200 List: Quick Links to Meaning Definitions
 Links are also shown alongside each meaning in the CoBL database webpages themselves.
