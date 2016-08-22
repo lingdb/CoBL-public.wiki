@@ -454,6 +454,30 @@ Finished?: y
 Comments: The notes-field already contained the relevant information. > Transferred that to root ref. form/lang + some citations.
 
 
+### Cognate set id: [1404](http://www.cobl.info/cognate/1404/)
+meaning: "stick"
+
+branches: "Celtic", "Italic"
+
+Last Tackled: 2016-08-22 by CF
+
+Finished?: y
+
+Comments:
+
+
+### Cognate set id: [1874](http://www.cobl.info/cognate/1874/)
+meaning: "sand"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled: 2016-08-22 by CF
+
+Finished?: y
+
+Comments: -
+
+
 
 ***
 
