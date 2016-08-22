@@ -1,10 +1,14 @@
-Most generic transitive verb for causing movement away of an inanimate object with the hands, typically on a horizontal plane.
-Avoid terms specifically indicating force, e.g. "shove".
-Avoid terms specifically for causing something to fall, e.g. "push over".
-Avoid terms specifically for applying pressure, but not causing movement, e.g. "press".
-Avoid more general terms for change of position, e.g. "move", "carry".
-Avoid terms specifically involving rotation, e.g. "roll".
+Most generic verb for moving an object with the hands in a direction away from oneself -- basic opposite of '[pull](https://github.com/lingdb/CoBL/wiki/pull)'.   
+
+* Avoid terms _specifically_ for 'distancing', i.e. pushing further away from oneself;  the verb selected should be generic enough also to apply to cases where the person pushing the object is himself moving, i.e. pushing it along.
+* Avoid terms _specifically_ for pushing an object in constant contact with the ground, e.g. 'shove'.  
+* Avoid intensifying terms emphasising sudden pushing, strenuous force and/or particularly heavy objects, e.g. 'jolt', 'ram', 'shove'.  
+* Avoid terms specifically involving rotation (e.g. 'roll'), causing to fall (e.g. 'push over') or other overly specific senses.
+* Avoid terms for just applying pressure, without necessarily causing movement, e.g. "press".
+* Avoid terms for more general change of position, e.g. 'move, carry'.
+
 ##example:
-He is pushing the boat across the sand.
-##justification:
-Candidate for exclusion, taking into account classifier systems where the verb is differentiated depending on the character of the object being pulled.
+He was pushing and pulling the furniture around the room.  
+
+##Difficulties?
+In languages with classifier systems, there may be no generic verb, but different ones depending on the nature of the object being pushed.
