@@ -442,6 +442,19 @@ Finished?: y
 Comments: Checked the semantics of the Scottish Gaelic lexeme with Cormac.
 
 
+### Cognate set id: [2108](http://www.cobl.info/cognate/2108/)
+meaning: "sing"
+
+branches: "Celtic", "Indo-Iranic"
+
+Last Tackled: 2016-08-22 by CF
+
+Finished?: y
+
+Comments: The notes-field already contained the relevant information. > Transferred that to root ref. form/lang + some citations.
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
