@@ -478,6 +478,17 @@ Finished?: y
 Comments: -
 
 
+### Cognate set id: [3021](http://www.cobl.info/cognate/3021/)
+meaning: "thin"
+
+branches: "Indo-Iranic", "Armenian"
+
+Last Tackled: (2016-08-22 by CF)
+
+Finished?: n
+
+Comments: Seems now to contain only one Persian lexeme which is actually excluded. Thus postponed.
+
 
 ***
 
