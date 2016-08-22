@@ -394,8 +394,52 @@ Finished?: y
 Comments: Vedic lexeme has been deleted; Romance cognacy was afterwards apparently been taken care of my MJCS and/or CA.
 
 
+### Cognate set id: [1301](http://www.cobl.info/cognate/1301/)
+meaning: "turn"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled:
+
+Finished?: n
+
+Comments: Contains only excluded lexemes. Thus not tackled at the moment.
 
 
+### Cognate set id: [1666](http://www.cobl.info/cognate/1666/)
+meaning: "here"
+
+branches: "Indo-Iranic", "Italic"
+
+Last Tackled:
+
+Finished?: n
+
+Comments: pronominal meaning, thus postponed.
+
+
+### Cognate set id: [1368](http://www.cobl.info/cognate/1368/)
+meaning: "fear"
+
+branches: "Germanic", "Italic"
+
+Last Tackled:
+
+Finished?: n
+
+Comments: seems to contain Germanic lexemes only. Thus postponed.
+
+
+### Cognate set id: [](http://www.cobl.info/cognate/x/)
+meaning:
+
+branches:
+
+Last Tackled:
+
+Finished?:
+
+Comments:
 
 
 ***
