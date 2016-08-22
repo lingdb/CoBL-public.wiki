@@ -490,6 +490,19 @@ Finished?: n
 Comments: Seems now to contain only one Persian lexeme which is actually excluded. Thus postponed.
 
 
+### Cognate set id: [2257](http://www.cobl.info/cognate/2257/)
+meaning: "far"
+
+branches: "Germanic", "Italic"
+
+Last Tackled: 2016-08-22 by CF
+
+Finished?: y
+
+Comments: -
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
