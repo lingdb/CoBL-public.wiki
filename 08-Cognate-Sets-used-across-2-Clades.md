@@ -370,6 +370,16 @@ Finished?: (y)
 Comments: Did not check the cognacy of the Old Breton lexeme because it is marked as excluded.
 
 
+### Cognate set id: [3335](http://www.cobl.info/cognate/3335/)
+meaning: "round"
+
+branches: "Germanic", "Armenian"
+
+Last Tackled: (2016-08-22 by CF)
+
+Finished?: y
+
+Comments: Had already been done when I looked at it, probably by Martin Macak.
 
 
 ***
