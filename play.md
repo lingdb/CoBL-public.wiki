@@ -1,8 +1,10 @@
-#play:
-##description:
-Verb, typically transitive, for engaging in activity for the purpose of amusement, not necessarily competitive.
-Avoid the meaning of playing a musical instrument.
+* Most generic verb, typically transitive, for engaging in a specific game, for the purpose of amusement.
+* Select the **transitive** verb form, i.e. where followed by the word 'game' or the name of a game.  
+* Avoid intransitive/middle/reflexive forms just for amusing oneself without a specific structured game, such as 'have fun', French 's'amuser', etc..
+* Avoid terms that _specifically_ imply competition, rather than non-serious amusement.
+* Avoid the meaning of playing a musical instrument.
+
 ##example:
 They are playing a game outside.
-##justification:
-Irish and Slavic languages clearly distinguish terms for children playing (having fun) and playing games.
+
+
