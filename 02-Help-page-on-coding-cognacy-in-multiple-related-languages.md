@@ -1,0 +1,5 @@
+The easiest way to code cognacy for multiple related languages is to go to the “1 meaning, All languages” page and use the filter at the top to select the branch to which the languages you are coding belong. If you wish, you can also select the “Reference” languages, which are a representative sample of older languages across Indo-European.  
+On this page, 1) select the lexemes which you wish to assign to a cognate set, make a note of the cognate alias of the set to which you wish to assign them, and 2) click the plus button beside any of the selected lexemes. This is shown in the image below.  
+![cognacy_1lg_all_mngs](https://cloud.githubusercontent.com/assets/8975419/17859640/b489ef6a-688a-11e6-8b64-6a57255dd79f.png)
+This will bring you to a menu such as the one shown in the image below. 3) Select the correct cognate alias from this menu and the lexemes you selected will be assigned to that cognate set. You will then be brought back to the “1 Meaning, All languages” page.
+![cog_set_assignment](https://cloud.githubusercontent.com/assets/8975419/17859650/bf25a34c-688a-11e6-8290-80c004762423.png)
