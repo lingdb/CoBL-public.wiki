@@ -514,6 +514,18 @@ Finished?: ?
 Comments: Excluded lexeme class.
 
 
+### Cognate set id: [1391](http://www.cobl.info/cognate/1391/)
+meaning: "dirty"
+
+branches: "Celtic", "Italic"
+
+Last Tackled: 2016-08-23 by CF
+
+Finished?: y
+
+Comments: I trusted Macak's coding for the Armenian lexemes 28471 and 1602 and merged them with cognate class 1391 into cognate class 6602.
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
