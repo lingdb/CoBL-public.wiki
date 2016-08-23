@@ -19,6 +19,8 @@ The lexeme to choose will be the most general term that also naturally includes 
 
 As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  But this does not mean that the lexeme to choose in English is _combust_ itself, because that is not a general word, but a technical one.  The lexeme _burn_, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  It is the main, basic lexeme to select for English.
 
+Many of our meaning definitions include lists of particular specific senses to "avoid" in selecting your lexeme.   Be careful not to misinterpret this.  If there is an obvious most basic, general lexeme that fits the narrow CoBL definition, then select it.  It is not a problem if that lexeme _also, additionally_ happens to cover some of the other senses that are not targeted for CoBL, that does not undermine the basic lexeme's appropriateness.  The 'avoid' instructions mean that you should avoid other terms that are too narrow, and specifically and explicitly refer to any of the non-targeted senses.
+
 ## Unmarked Lexemes
 The lexeme chosen should be a usual default, unmarked term;  more marked terms are *not* to be selected.  Even in cases of very near synonyms, like English _small_ and _little_, or _big_ and _large_, the first of each pair is more unmarked, the second more marked.  
 
