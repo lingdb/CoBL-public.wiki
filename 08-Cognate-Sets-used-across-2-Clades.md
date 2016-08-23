@@ -502,6 +502,17 @@ Finished?: y
 Comments: -
 
 
+### Cognate set id: [4291](http://www.cobl.info/cognate/4291/)
+meaning: "bone"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled:
+
+Finished?: ?
+
+Comments: Excluded lexeme class.
+
 
 ***
 
