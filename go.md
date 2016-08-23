@@ -1,6 +1,6 @@
 The most basic, intransitive verb for changing location from one place to another place.  Often this will be the verb used in very generic expressions like "going from A to B".  Note that [walk](https://github.com/lingdb/CoBL/wiki/walk) is a separate CoBL meaning -- see below on the contrast.  
 
-The overriding priority is to select the most basic word that meets the definitions here.  This will be one of the commonest verbs in your language (and one of the first that a foreign learner would need to know).  In many languages it is easy to identify:  e.g. _go_, _aller_, _ir_.  (This frequency also means that your language's verb may be **suppletive**.  If so, then please see below for the special policy needed for which form(s) to enter.)  
+The overriding priority is to select the most basic word that meets the definitions here.  This will be one of the commonest verbs in your language (and one of the first that a foreign learner would need to know).  In many languages it is easy to identify:  e.g. _go_, _aller_, _ir_.  (This frequency also means that your language's verb may be **suppletive**.  If so, then please see (below)[https://github.com/lingdb/CoBL/wiki/go#suppletive-forms] for the special policy needed for which form(s) to enter.)  
  
 On the other hand, many languages do not have a single generic verb corresponding to all of the broad scope of the English verb _go_, so particular care is needed to follow the specifications given here.  
 
