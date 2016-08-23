@@ -523,7 +523,7 @@ Last Tackled: 2016-08-23 by CF
 
 Finished?: y
 
-Comments: I trusted Macak's coding for the Armenian lexemes 28471 and 1602 and merged them with cognate class 1391 into cognate class 6602.
+Comments: I trusted Macak's coding for the Armenian lexemes 28471 and 1602 and merged them with cognate class 1391 into cognate class 6602. Put the French lexeme sale into a different cognate class 6559 because its believed to be a loan from Germanic.
 
 
 ***
