@@ -562,6 +562,19 @@ Finished?: y
 Comments: No Balto-Slavic lexemes to be seen. The thus Germanic-only cognate set had already been marked as a parallel loan from French, I just added some details and a citation.
 
 
+### Cognate set id: [1907](http://www.cobl.info/cognate/1907/)
+meaning: "left"
+
+branches: "Celtic", "Balto-Slavic"
+
+Last Tackled: 2016-08-24 by CF
+
+Finished?: (y)
+
+Comments: After Buck, nobody seems to have related these lexemes in Celtic and Balto-Slavic again. Rather further connections with Greek and Latin lexemes are dismissed or only hesitantly discussed by Matasovic and Derksen, respectively. ALEW unfortunately does not treat the Baltic lexemes involved. - Another go on these lexemes in a later phase of the project might be worthwile.
+
+
+
 
 
 ***
