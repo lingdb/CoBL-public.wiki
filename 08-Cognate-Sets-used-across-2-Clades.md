@@ -659,6 +659,18 @@ Finished?: y
 Comments: Had already been done, probably by CA.
 
 
+### Cognate set id: [3136](http://www.cobl.info/cognate/3136/)
+meaning: "forest"
+
+branches: "Celtic", "Indo-Iranic"
+
+Last Tackled:
+
+Finished?: ?
+
+Comments: Either deleted or excluded before I got to it.
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
