@@ -671,6 +671,18 @@ Finished?: ?
 Comments: Either deleted or excluded before I got to it.
 
 
+### Cognate set id: [1326](http://www.cobl.info/cognate/1326/)
+meaning: "small"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled: 2016-08-24 by CF
+
+Finished?: y
+
+Comments: cf. now http://www.cobl.info/cognate/6707/.
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
