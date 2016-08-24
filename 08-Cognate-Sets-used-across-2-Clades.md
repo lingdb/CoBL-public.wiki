@@ -647,6 +647,17 @@ Finished?: y
 Comments: -
 
 
+### Cognate set id: [5299](http://www.cobl.info/cognate/5299/)
+meaning: "yellow"
+
+branches: "Celtic", "Italic"
+
+Last Tackled:
+
+Finished?: y
+
+Comments: Had already been done, probably by CA.
+
 
 ***
 
