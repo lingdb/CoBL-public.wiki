@@ -680,7 +680,9 @@ Last Tackled: 2016-08-24 by CF
 
 Finished?: y
 
-Comments: cf. now http://www.cobl.info/cognate/6707/.
+Comments: cf. now http://www.cobl.info/cognate/6707/. Old Prussian lexeme moved into http://www.cobl.info/cognate/6712/.
+
+
 
 
 ***
