@@ -550,6 +550,20 @@ Finished?: y
 Comments: The Armenian lexemes already had been split off, and I've been hesitant about making further connections with Balto-Slavic lexemes. Thus choosing Proto-Germanic as the last stage of possible reconstruction for the moment.
 
 
+### Cognate set id: [5697](http://www.cobl.info/cognate/5697/)
+meaning: "round"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled: 2016-08-24
+
+Finished?: y
+
+Comments: No Balto-Slavic lexemes to be seen. The thus Germanic-only cognate set had already been marked as a parallel loan from French, I just added some details and a citation.
+
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
