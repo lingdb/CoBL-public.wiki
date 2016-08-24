@@ -683,6 +683,17 @@ Finished?: y
 Comments: cf. now http://www.cobl.info/cognate/6707/. Old Prussian lexeme moved into http://www.cobl.info/cognate/6712/.
 
 
+### Cognate set id: [2841](http://www.cobl.info/cognate/2841/)
+meaning: "push"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled:
+
+Finished?: (y)
+
+Comments: Had already been done. B-Sl lexemes either hidden for some reason or split off before.
+
 
 
 ***
