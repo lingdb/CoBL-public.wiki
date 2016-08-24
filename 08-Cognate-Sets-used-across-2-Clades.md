@@ -586,6 +586,30 @@ Finished?: y
 Comments: Armenian lexemes must have been deleted or split off into another cognate class before I tackled this one.
 
 
+### Cognate set id: [5711](http://www.cobl.info/cognate/5711/)
+meaning: "sea"
+
+branches: "Tocharian", "Indo-Iranic"
+
+Last Tackled:
+
+Finished?: y
+
+Comments: Loanword cognate class!
+
+
+### Cognate set id: [2677](http://www.cobl.info/cognate/2677/)
+meaning: "guts"
+
+branches: "Germanic", "Italic"
+
+Last Tackled: 2016-08-24 by CF
+
+Finished?: n
+
+Comments: Etymology unclear. In any case, Romance cognate set with loans into Germanic of which we only have Luxemburgish lexemes in the database.
+
+
 
 ***
 
