@@ -635,6 +635,18 @@ Finished?: y
 Comments: Had already been cogged in the meantime, probably by UG.
 
 
+### Cognate set id: [2405](http://www.cobl.info/cognate/2405/)
+meaning: "say"
+
+branches: "Germanic", "Indo-Iranic"
+
+Last Tackled: 2016-08-24 by CF
+
+Finished?: y
+
+Comments: -
+
+
 
 ***
 
