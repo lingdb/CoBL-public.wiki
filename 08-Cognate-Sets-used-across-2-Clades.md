@@ -695,6 +695,29 @@ Finished?: (y)
 Comments: Had already been done. B-Sl lexemes either hidden for some reason or split off before.
 
 
+### Cognate set id: [5034](http://www.cobl.info/cognate/5034/)
+meaning: "neck"
+
+branches: "Indo-Iranic", "Balto-Slavic"
+
+Last Tackled:
+
+Finished?: n
+
+Comments: Left to MJK.
+
+
+### Cognate set id: [4015](http://www.cobl.info/cognate/4015/)
+meaning: "chest"
+
+branches: "Celtic", "Italic"
+
+Last Tackled:
+
+Finished?: y
+
+Comments: Had already been done by MJCS.
+
 
 ***
 
