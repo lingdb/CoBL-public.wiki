@@ -538,6 +538,17 @@ Finished?: (y)
 Comments: We split the Indo-Iranian from the Albanian, but merged the latter with the Greek. We can't exactly determine the relationship between Albanian and Greek (loan also possible), so we use the dubious set-button to indicate that. We're unsure about the exact range of this button and its effect on data export. MJCS will bring that up on Friday in a meeting with the computational people (Remco et al.).
 
 
+### Cognate set id: [2810](http://www.cobl.info/cognate/2810/)
+meaning: "narrow"
+
+branches: "Germanic", "Armenian"
+
+Last Tackled: 2016-08-24 by CF
+
+Finished?: y
+
+Comments: The Armenian lexemes already had been split off, and I've been hesitant about making further connections with Balto-Slavic lexemes. Thus choosing Proto-Germanic as the last stage of possible reconstruction for the moment.
+
 
 ***
 
