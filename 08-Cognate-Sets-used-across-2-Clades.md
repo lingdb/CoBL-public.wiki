@@ -574,6 +574,16 @@ Finished?: (y)
 Comments: After Buck, nobody seems to have related these lexemes in Celtic and Balto-Slavic again. Rather further connections with Greek and Latin lexemes are dismissed or only hesitantly discussed by Matasovic and Derksen, respectively. ALEW unfortunately does not treat the Baltic lexemes involved. - Another go on these lexemes in a later phase of the project might be worthwile.
 
 
+### Cognate set id: [2364](http://www.cobl.info/cognate/2364/)
+meaning: "tree"
+
+branches: "Armenian", "Balto-Slavic"
+
+Last Tackled: 2016-08-24 by CF
+
+Finished?: y
+
+Comments: Armenian lexemes must have been deleted or split off into another cognate class before I tackled this one.
 
 
 
