@@ -611,6 +611,18 @@ Comments: Etymology unclear. In any case, Romance cognate set with loans into Ge
 
 
 
+### Cognate set id: [1911](http://www.cobl.info/cognate/1911/)
+meaning: "true"
+
+branches: "Germanic", "Balto-Slavic"
+
+Last Tackled: 2016-08-24 by CF
+
+Finished?: y
+
+Comments: The Gothic and the Lithuanian lexemes respectively apparently don't represent the meaning we are looking for. Thus I split them from each other and marked the Lithuanian one as dubious lexeme; the Gothic one had already been marked as "Not Swh".
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
