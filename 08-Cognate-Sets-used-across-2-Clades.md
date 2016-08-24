@@ -623,6 +623,19 @@ Finished?: y
 Comments: The Gothic and the Lithuanian lexemes respectively apparently don't represent the meaning we are looking for. Thus I split them from each other and marked the Lithuanian one as dubious lexeme; the Gothic one had already been marked as "Not Swh".
 
 
+### Cognate set id: [3042](http://www.cobl.info/cognate/3042/)
+meaning: "throw"
+
+branches: "Albanian", "Balto-Slavic"
+
+Last Tackled: 
+
+Finished?: y
+
+Comments: Had already been cogged in the meantime, probably by UG.
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
