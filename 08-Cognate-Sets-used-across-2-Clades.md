@@ -526,6 +526,19 @@ Finished?: y
 Comments: I trusted Macak's coding for the Armenian lexemes 28471 and 1602 and merged them with cognate class 1391 into cognate class 6602. Put the French lexeme sale into a different cognate class 6559 because its believed to be a loan from Germanic.
 
 
+### Cognate set id: [1451](http://www.cobl.info/cognate/1451/)
+meaning: "bad"
+
+branches: "Albanian", "Indo-Iranic" 
+
+Last Tackled: 2016-08-23 by MJCS, CF, UG
+
+Finished?: (y)
+
+Comments: We split the Indo-Iranian from the Albanian, but merged the latter with the Greek. We can't exactly determine the relationship between Albanian and Greek (loan also possible), so we use the dubious set-button to indicate that. We're unsure about the exact range of this button and its effect on data export. MJCS will bring that up on Friday in a meeting with the computational people (Remco et al.).
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
