@@ -719,6 +719,19 @@ Finished?: y
 Comments: Had already been done by MJCS.
 
 
+### Cognate set id: [1136](http://www.cobl.info/cognate/1136/)
+meaning: "fruit"
+
+branches: "Germanic", "Balto-Slavic" 
+
+Last Tackled: 2016-08-25 by CF
+
+Finished?: y
+
+Comments: Slavic lexeme is a borrowing from Germanic, thus split off into another cognate set.
+
+
+
 ***
 
 ### Cognate set id: [x](http://www.cobl.info/cognate/x/)
