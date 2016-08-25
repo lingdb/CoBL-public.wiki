@@ -731,6 +731,17 @@ Finished?: y
 Comments: Slavic lexeme is a borrowing from Germanic, thus split off into another cognate set.
 
 
+### Cognate set id: [2277](http://www.cobl.info/cognate/x/)
+meaning: "fog"
+
+branches:
+
+Last Tackled: 2016-08-25 by CF
+
+Finished?: y
+
+Comments: lexemes from Slavic only. Borrowed from non-IE languages, which probably originally borrowed an Avestan lexeme.
+
 
 ***
 
