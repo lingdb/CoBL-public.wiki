@@ -39,7 +39,7 @@ See also the current list of [contributing authors](http://www.cobl.info/authors
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Hewitt.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Irslinger.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Jocz.jpg)
-![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Kim.jpg)
+![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Kim1.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Kuemmel.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Liosis.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL/master/static/contributors/Pronk.jpg)
