@@ -7,5 +7,11 @@ The sources used in the CoBL database are stored in a table on http://cobl.info/
 
 which are backed up using this particular source. By clicking on the number you can see a list of the corresponding e.g. lexemes.
 
-## The “deprecated” radiobox
+# The “deprecated” radiobox
 If you consider one or more sources out-dated or obsolete, mark them with the radiobox in the “deprecated” column and save your changes.
+
+## Add a source
+A new bibliographical source can be added by uploading a .bibtex file on [ENTER URL HERE] or mailing the relevant data to Konstantin (konstantin.stephan@uni-jena.de).
+
+## Edit a source
+Editing sources directly is not possible, please get in touch with Konstantin (konstantin.stephan@uni-jena.de) to get changes done.
