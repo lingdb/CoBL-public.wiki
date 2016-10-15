@@ -11,7 +11,10 @@ which are backed up using this particular source. By clicking on the number you 
 If you consider one or more sources out-dated or obsolete, mark them with the radiobox in the “deprecated” column and save your changes.
 
 ## Add a source
-A new bibliographical source can be added by uploading a .bibtex file on [ENTER URL HERE] or mailing the relevant data to Konstantin (konstantin.stephan@uni-jena.de).
+A new bibliographical source can be added by uploading a BibTeX (.bib) file on [ENTER URL HERE] or mailing the relevant data to Konstantin (konstantin.stephan@uni-jena.de).
 
 ## Edit a source
 Editing sources directly is not possible, please get in touch with Konstantin (konstantin.stephan@uni-jena.de) to get changes done.
+
+## Export sources
+You can export one ore more sources in BibTeX (.bib) as well as Zotero (.rdf) format by selecting them in the column “Export” and clicking the export button.
