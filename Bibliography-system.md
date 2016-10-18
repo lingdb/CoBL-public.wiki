@@ -1,11 +1,11 @@
 ## Structure of CoBL's sources list
-The sources used in the CoBL database are stored in a table on http://cobl.info/sources/. By clicking on a cell in the table head you can sort the entries. Besides the bibliographical data every entry there has three counters for
+The sources used in the CoBL database are stored in a table on http://cobl.info/sources/. By clicking on a cell in the table head you can sort the entries. Besides the bibliographical data every entry there has three counters:
 
-1. the lexemes
-1. the cognate judgements
-1. ???
+1. “Cognacy”: How often this source is used to assign a lexeme to a cognate class.
+1. “Cogset“: How many cognate classes are backed up by this source.
+1. “Lexeme”: The lexical data of how many lexemes is backed up by this source.
 
-which are backed up using this particular source. By clicking on the number you can see a list of the corresponding e.g. lexemes.
+By clicking on the count you can see a list of the corresponding lexemes and cognate classes respectively.
 
 ### The “deprecated” radiobox
 If you consider one or more sources out-dated or obsolete, mark them with the radiobox in the “deprecated” column and save your changes.
