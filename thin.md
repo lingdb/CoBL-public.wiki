@@ -1,14 +1,20 @@
-#thin:
-##description:
-Not of humans (body size).  Of objects.
-Most generic word describing a relatively small width between opposite surfaces or sides of an object, usually of a planar shape.  (Contrasts with narrow, which is about the width of an opening.)
+Most generic word describing a relatively small width between opposite surfaces or sides of an object.  (Prototypically, the smallest dimension of a 'planar' object like a plank of wood.) 
+* Opposite of [thick](https://github.com/lingdb/CoBL/wiki/thick), not the opposite of 'fat'. 
+* Of objects, not of people (i.e. not thin body size).  
+* Width of a physical object, between its opposite sides, not the width of a gap or opening (see [narrow](https://github.com/lingdb/CoBL/wiki/narrow) instead).  
+
 Avoid terms referring specifically to:
-- dilute liquids or solutions.
-- thinly distributed material (e.g. thin hair).
-- string or rope-like objects.
+- Dilute liquids or solutions (e.g. 'thin soup').
+- Thinly distributed material (e.g. 'thin hair').
+- String or rope-like objects.  
+
+**Most generic** term:  avoid terms that are specific and more limited to particular types or forms of object, e.g. textiles, clothes, string, etc..  
+
+Avoid terms that stress characteristics other than simple distance, including value judgements:
+- Desirably thin:  delicate, fine, slim.
+- Excessively thin:  emaciated, undernourished, weak. 
+- Worn out (through overuse).  
 
 ##example:
-This paper is very thin.
+This piece of wood is thin, and that one is thick.
 
-##justification:
-Justification?
