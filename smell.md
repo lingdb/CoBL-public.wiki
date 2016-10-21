@@ -1,5 +1,4 @@
-##example:
-I (can) smell smoke.
+Example:  _I (can) smell smoke._
 
 * **Perceiving** an odour, by a human, through the nose.
 * **Not** emitting an odour, e.g. by a flower.
