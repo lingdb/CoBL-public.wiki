@@ -1,11 +1,8 @@
-#think:
-##description:
-Most generic verb for active mental process, specifically cogitate, i.e. the act of reasoning.
-Avoid verbs specifically for having an opinion.
-Avoid verbs which specifically imply pondering or consideration.
-Avoid verbs which specifically involve decision making.
-Avoid, obviously, think that, i.e. "believe that" etc.
+Most generic verb for the active mental process of thinking, reasoning -- i.e. 'cogitate', but the most generic verb that covers this.  
+* Not specifically 'have an opinion', 'believe'.  I.e. not the context with following 'that':  'think that', 'believe that'.
+* Avoid intensifying verbs specifically for deep or long thinking:  e.g. 'ponder', 'consider'.
+* Avoid verbs focusing on decision-making:  e.g. 'decide'.
+* Avoid verbs specifically for superficial thinking, mind-wandering:  e.g. 'wonder'.
+
 ##example:
-What are you doing? I'm just thinking.
-##justification:
-Various
+What are you doing?  I'm just thinking.
