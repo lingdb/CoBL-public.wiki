@@ -1,7 +1,8 @@
-#stand:
-##description:
-Most generic verb for a human being in an upright position supported by the feet.
-Stative meaning, not dynamic, e.g. "stand up".
+* Most generic verb for standing in its basic sense of a person being in an upright position on their feet.
+* Of a **person**, i.e. not of a building 'standing' or being in a place.
+* Not a location meaning, i.e. not 'stand' in the sense of 'be in a place', e.g. not 'estar' in Spanish -- the correct Spanish lexeme choice is _estar parado_.
+* **Stative** meaning, 'be standing', rather than change of state "stand up", "get up", Spanish _pararse_..
+
 ##example:
 He is standing over there.
-##justification:
+
