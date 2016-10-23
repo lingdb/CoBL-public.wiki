@@ -65,18 +65,16 @@ The need to select unmarked terms applies particularly to the **register** of sp
 Do not select a lexeme that is limited in register in any way.  As some examples ... 
 - No children’s words.
 - No markedly formal or 'administrative' words.
+- No terms used predominantly in writing, not speech. 
 - No literary, poetic or antiquated words.
 - No markedly vulgar, polite or euphemistic words.
 - No technical or scientific words - e.g. for body parts, use the normal term in everyday speech, not specific medical vocabulary.  
 
 E.g. for our comparison meaning DIE, in English select the lexeme _die_.  Do not select any of _perish_, _starve_, _expire_, _pass away_, _snuff it_, _kick the bucket_, etc..
 
-### Unmarked Register:  Not Technical , Not Figurative or Emotive
-For body parts, do not use technical, medical terms, but prefer the register of normal speech.
-Do not use formal
 
 ### Unmarked:  Literal, Not Figurative or Emotive
-Default and unmarked also generally entails literal, rather than figurative or emotive, i.e. _kill_ not _murder_ or _slay_;  _fly_ in the literal sense, not equivalents for _flee_.
+Default and unmarked also generally entails literal and neutral, without implicit value-judgements or emotive weight.  So do not use primarily figurative or emotive terms, i.e. English _kill_ not _murder_ or _slay_;  _fly_ in the literal sense, not equivalents for _flee_.
 
 ### Unmarked:  Neither ‘Intensive’ Nor ‘Attenuating’
 In English, _burn_ is the default, unmarked term.  Avoid equivalents like _blaze_ that emphasise the intensity of the burning, or indeed equivalents like _smoulder_ that specifically attenuate it.  So the default Spanish lexeme for our comparison meaning BURN is _quemar(se)_, not _arder_, which bears overtones of intensity.
