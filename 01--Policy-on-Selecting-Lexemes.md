@@ -9,9 +9,9 @@ CoBL is a strict comparative database.  It must ensure consistency across all la
 ### What is CoBL?  Why Only One Lexeme Per Meaning?
 Obviously, any basic vocabulary list can only ever aspire to represent a sample, just a very small fraction of any language’s lexicon.  The aspiration is certainly not to try to extract, from any one meaning, as broad a coverage as possible of that semantic field in that language.  On the contrary, the imperative is cross-linguistic consistency.  
 
-Consistency is the number of lexemes entered per language means:  only one.  This is the only workable target.  If a specialist for one language adopts a looser approach to allowing synonyms than specialists for other languages, then that already over-generates (often artificial) differences between those languages, and subjective inconsistencies in the data.  This biases and distorts the data both for quantitative and many qualitative analyses.  
+Consistency in the number of lexemes entered per language means:  only one per meaning.  This is the only workable target.  If a specialist for one language adopts a looser approach to allowing synonyms than specialists for other languages, then that already over-generates (often artificial) differences between those languages, and subjective inconsistencies in the data.  This biases and distorts the data both for quantitative and many qualitative analyses.  
 
-(There are only _very_ few exceptional cases, in very specific circumstances -- see below.)  
+(There are only _very_ few exceptional cases, in very specific circumstances, where it might be justifiable to enter more than one lexeme per meaning -- see below.)  
 
 
 ### CoBL Comparison Meanings -- Defined in Detail, Please Check!
