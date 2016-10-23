@@ -1,6 +1,6 @@
 ## Which Lexeme to Choose for a CoBL Comparison Meaning?
 ### Only One Lexeme Per Meaning — Not Several
-CoBL is a strict comparative database.  It must ensure consistency across all languages covered.  For your task of entering a language for CoBL, this means consistent above all in the same number of lexemes entered for each language:  **only one lexeme per meaning**.  
+CoBL is a strict comparative database.  It must ensure consistency across all languages covered.  This means consistent above all in the same number of lexemes entered for each language:  **only one lexeme per meaning**.  
 
 * **No ‘synonym collecting’!**  CoBL is not a dictionary or thesaurus.  It does not remotely aspire to represent the full lexical wealth of your language in 200 or so broad semantic fields;  that is not our task.  So please do not enter (near) ‘synonyms’ —- that is exactly the opposite of what we need from you.  
 * **No ‘cognate fishing’!**  CoBL is also not a bank of all known cognate forms across Indo-European.  It has no aspiration to cover the full attestation of any particular cognate across Indo-European.  Unlike in many Indo-European reference works, in CoBL the common standard of comparison for selecting corresponding lexemes in different languages is not cognacy, but meaning — indeed our very specific CoBL comparison meanings.  Yes, cognates are relevant to CoBL , but only where they survive in exactly the same very specific CoBL meanings.
