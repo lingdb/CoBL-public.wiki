@@ -13,15 +13,30 @@ Consistency is the number of lexemes entered per language means:  only one.  Thi
 
 (There are only _very_ few exceptional cases, in very specific circumstances -- see below.)  
 
-So CoBL comparison meanings need to be as unambiguous and as universally identifiable as possible.  This is why our comparison meanings are strictly defined in specific and narrow terms, to ensure that they are less vague and open to interpretation.  The definitions of many CoBL comparison meanings explicitly set out which senses are _not_ the target sense, to help exclude other candidate lexemes that might initially come to mind.  As one example meaning definition, see:  (fat)[https://github.com/lingdb/CoBL/wiki/fat].  
 
-So, you should perceive of your task as follows:  
+### CoBL Comparison Meanings -- Defined in Detail, Please Check!
+So CoBL comparison meanings need to be as unambiguous and as universally identifiable as possible.  This is why our comparison meanings are strictly defined in specific and narrow terms, to ensure that they are less vague and open to interpretation.  The definitions of many CoBL comparison meanings explicitly set out which senses are _not_ the target sense, to help exclude other candidate lexemes that might initially come to mind.  
+
+If you are in any doubt about which term to choose, just click on the link to the definition page and it should very quickly make your selection much easier and faster.  As one example meaning definition, see:  [fat](https://github.com/lingdb/CoBL/wiki/fat).  
+
+###What is Your Task for CoBL?
+You should perceive of your task as follows:  
+
 * NOT:  “Enter all and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”  
+
 * NOT:  “Enter all and any words within the whole polysemic scope of English _fight_, _burn_, etc..”  
+
 * NOT:  “Enter all and any lexemes that are good Indo-European cognates with the lexemes in other languages.”  
-* DO:  Focus on the narrow target sense specified in the CoBL definition of each comparison meaning, and the example SndComp provide there.  Enter the single most general, basic and default (register) lexeme in your language that also naturally includes in its scope that CoBL target sense.  
-e.g. [BURN]:  target sense = ‘combust’, intransitive.  See full definition at:  (burn)[https://github.com/lingdb/CoBL/wiki/burn]
-> In English:  most general, basic, default (register) lexeme that includes ‘combust’ in its scope = _burn_.
+
+* DO:  Focus on the narrow target sense specified in the CoBL definition of each comparison meaning.
+
+Enter the single most general, basic and default (register) lexeme in your language that also naturally includes in its scope that CoBL target sense.
+
+Check the example sentence context provided there: e.g. under [burn](https://github.com/lingdb/CoBL/wiki/burn), the context "the wood is burning in the fire".  
+
+e.g. [BURN]:  target sense = ‘combust’, intransitive.  See full definition at:  [burn](https://github.com/lingdb/CoBL/wiki/burn).  
+
+--> In English:  most general, basic, default (register) lexeme that includes ‘combust’ in its scope = _burn_.
 
 ### Exceptions?  Very Few!
 At the very most, there may be a very few comparison meanings for which it is very difficult indeed to select just one lexeme, since there are two very close synonyms which both fit all the criteria detailed here, and whose usage is roughly 50-50.  In English, perhaps the closest cases in this list would be _small_/_little_ and _big_/_large_. Even there, however, there are in fact good grounds (see the criteria below) for selecting only the first of each of those pairs as a single lexeme for English.  
@@ -31,7 +46,7 @@ For most languages, across the 200+ comparison meanings that this project is con
 Other cases that at first sight might seem potentially difficult in Spanish, for example, include for _pájaro_/_ave_ and _pez_/_pescado_ for the comparison meanings BIRD and FISH.  But again, applying the criteria here and the specific target senses in our definitions in fact resolves these cases fairly clearly in favour of _pájaro_ and _pez_ respectively.  Below follow the general criteria to apply.
 
 
-### The Most General Lexeme in Our Target Sense
+## The Most General Lexeme in Our Target Sense
 The lexeme to choose will be the most general term that also naturally includes in its scope the narrow target sense specified as our comparison meaning.
 
 As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  But this does not mean that the lexeme to choose in English is _combust_ itself, because that is not a general word, but a technical one.  The lexeme _burn_, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  It is the main, basic lexeme to select for English.
