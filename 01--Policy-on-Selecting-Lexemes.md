@@ -1,18 +1,36 @@
-## Which Lexeme to Choose for a (‘Swadesh’) Comparison Meaning
-### One Lexeme, Not Several 
-No ‘butterfly collecting’!  No multiple (near) ‘synonyms’.  This is the antithesis of what is required!  What we should be doing is ...   
+## Which Lexeme to Choose for a CoBL Comparison Meaning?
+### Only One Lexeme Per Meaning — Not Several
+CoBL is a strict comparative database.  It must ensure consistency across all languages covered.  Above all this means consistent in the same number of lexemes entered for each language:  **only one** lexeme per meaning.  Please do not enter (near) ‘synonyms’ — that is exactly the opposite of what we need from you.  
 
-*NOT*:  “All and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”
+This is the only workable target.  If a specialist for one language adopts a looser approach to allowing synonyms than specialists for other languages, then that already over-generates (often artificial) differences between those languages, and subjective inconsistencies in the data.  This biases and distorts the data both for quantitative and many qualitative analyses.
+(There are only _very_ few exceptional cases, in very specific circumstances -- see below.)  
+ 
+The definitions of many CoBL comparison meanings explicitly set out which senses are _not_ the target sense, to help exclude other candidate lexemes that might initially come to mind.  As one example meaning definition, see:  (fat)[https://github.com/lingdb/CoBL/wiki/fat].  
 
-*NOT*:  “All and any words within the whole polysemic scope of English _fight_, _burn_, etc..”
+### What is CoBL?  Why Only One Lexeme Per Meaning?
+Obviously, any basic vocabulary list can only ever aspire to represent a sample, just a very small fraction of any language’s lexicon.  The aspiration is certainly not to try to extract, from any one meaning, as broad a coverage as possible of that semantic field in that language.  On the contrary, the imperative is cross-linguistic consistency.  
 
-Self-evidently, any basic vocabulary list can only ever aspire to represent a sample, of just a very small fraction of any language’s lexicon.  The imperative, then, is not trying to extract from one meaning as broad as possible a semantic field;  on the contrary.  The imperative is cross-linguistic consistency, and that entails that comparison meanings should be as unambiguous as possible, as universally identifiable as possible.  This in turn generally entails that comparison meanings should generally be specific and narrow, to ensure that they are less vague and open to interpretation.
+So CoBL comparison meanings need to be as unambiguous and as universally identifiable as possible.  This is why our comparison meanings are strictly defined in specific and narrow terms, to ensure that they are less vague and open to interpretation.  
+For your task of entering a language for CoBL, the imperative for consistency means above all:  
 
-At the very most, there may be a very few comparison meanings for which it is very difficult indeed to select just one lexeme, since there are two very close synonyms which both fit all the criteria detailed here, and whose usage is roughly 50-50.  In English, perhaps the closest cases in this list would be _small_/_little_ and _big_/_large_. Even there, however, there are in fact good grounds (see the criteria below) for selecting only the first of each of those pairs as a single lexeme for English.
+* **No ‘synonym collecting’!**  CoBL is not a dictionary or thesaurus.  It does not remotely aspire to represent the full lexical wealth of your language in a given, broad semantic field;  that is not our task.
+* **No ‘cognate fishing’!**  CoBL is also not a bank of all known cognate forms across Indo-European.  It has no aspiration to cover the full attestation of any particular cognate across Indo-European.  Unlike in many Indo-European reference works, in CoBL the common standard of comparison for selecting corresponding lexemes in different languages is not cognacy, but meaning — indeed our very specific CoBL comparison meanings.  Yes, cognates are relevant to CoBL , but only where they survive in exactly the same very specific CoBL meanings.
 
-For most languages, across the 225 comparison meanings that this project is considering, there will be only a very few for which it is impossible to select between two very close synonyms.  If this happens in any more than ten comparison meanings in any one language, then the policy here is probably not being followed strictly enough, and those cases should be revised. 
+Rather, you should perceive of your task as follows:
+*NOT*:  “Enter all and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”
+*NOT*:  “Enter all and any words within the whole polysemic scope of English _fight_, _burn_, etc..”
+*NOT*:  “Enter all and any lexemes that are good Indo-European cognates with the lexemes in other languages.”
+*DO*:  Focus on the narrow target sense specified in the CoBL definition of each comparison meaning, and the example SndComp provide there.  Enter the single most general, basic and default (register) lexeme in your language that also naturally includes in its scope that CoBL target sense.
+e.g. [BURN]:  target sense = ‘combust’, intransitive.  See full definition at:   
+> In English:  most general, basic, default (register) lexeme that includes ‘combust’ in its scope = burn.
+
+### Exceptions?  Very Few!
+At the very most, there may be a very few comparison meanings for which it is very difficult indeed to select just one lexeme, since there are two very close synonyms which both fit all the criteria detailed here, and whose usage is roughly 50-50.  In English, perhaps the closest cases in this list would be _small_/_little_ and _big_/_large_. Even there, however, there are in fact good grounds (see the criteria below) for selecting only the first of each of those pairs as a single lexeme for English.  
+
+For most languages, across the 200+ comparison meanings that this project is considering, there will be only a very few for which it is impossible to select between two very close synonyms.  If this happens in any more than ten comparison meanings in any one language, then the policy here is probably not being followed strictly enough, and those cases should be revised.   
 
 Other cases that at first sight might seem potentially difficult in Spanish, for example, include for _pájaro_/_ave_ and _pez_/_pescado_ for the comparison meanings BIRD and FISH.  But again, applying the criteria here and the specific target senses in our definitions in fact resolves these cases fairly clearly in favour of _pájaro_ and _pez_ respectively.  Below follow the general criteria to apply.
+
 
 ### The Most General Lexeme in Our Target Sense
 The lexeme to choose will be the most general term that also naturally includes in its scope the narrow target sense specified as our comparison meaning.
