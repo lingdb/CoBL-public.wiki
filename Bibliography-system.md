@@ -2,7 +2,7 @@
 The sources used in the CoBL database are stored in a table on http://cobl.info/sources/. By clicking on a cell in the table head you can sort the entries. Besides the bibliographical data every entry there has three counters:
 
 1. “Cognacy”: How often this source is used to assign a lexeme to a cognate class.
-1. “Cogset“: How many cognate classes are backed up by this source.
+1. “Cogset”: How many cognate classes are backed up by this source.
 1. “Lexeme”: The lexical data of how many lexemes is backed up by this source.
 
 By clicking on the count you can see a list of the corresponding lexemes and cognate classes respectively.
