@@ -11,10 +11,10 @@ By clicking on the count you can see a list of the corresponding lexemes and cog
 If you consider one or more sources out-dated or obsolete, mark them with the radiobox in the “deprecated” column and save your changes.
 
 ## Add a source
-A new bibliographical source can be added by uploading a BibTeX (.bib) file on [ENTER URL HERE] or mailing the relevant data to Konstantin (konstantin.stephan@uni-jena.de).
+A new bibliographical source can be added by [uploading a BibTeX (.bib) file](http://cobl.info/sources/import/) or with the “Add Source” button.
 
 ## Edit a source
-Editing sources directly is not possible, please get in touch with Konstantin (konstantin.stephan@uni-jena.de) to get changes done.
+To edit a source, just click the “Edit” button on the right.
 
 ## Export sources
 You can export one ore more sources in BibTeX (.bib) as well as Zotero (.rdf) format by selecting them in the column “Export” and clicking the export button.
