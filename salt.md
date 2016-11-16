@@ -1,6 +1,5 @@
-#salt:
-##description:
-Typical noun for the compound NaCl, used for preserving or preparing food.
+Typical, most generic noun for _salt_ as used for adding to food.
+* Avoid technical terms (e.g. in chemistry).
 ##example:
 
-##justification:
+
