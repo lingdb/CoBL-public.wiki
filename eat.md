@@ -1,5 +1,3 @@
-#eat:
-##description:
 Most generic verb for humans consuming food.
 Avoid marked verbs, e.g. "eat up, devour".
 ##example:
