@@ -1,4 +1,3 @@
-##description:
 The normal, default first person plural pronoun _we_.
 * Pronoun form, where available. 
 * Subject (nominative) form of the pronoun, where available.
