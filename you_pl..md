@@ -1,4 +1,3 @@
-##description:
 Second person plural nominative pronoun. 
 
 - Subject pronoun where available, avoiding exclusively emphatic or contrastive forms if possible.
