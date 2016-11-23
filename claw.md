@@ -1,4 +1,4 @@
-Most generic term for the sharp, pointed and curved horny body-part at the end of the toes of an animal.  As a prototypical case, consider the claws of an animal like a cat (although if your language happens to have a very narrow, dedicated for cats exclusively, then a broader term would be preferable).  
+Most generic term for the sharp, pointed, curved and horny body-part at the end of the toes of an animal.  As a prototypical case, consider the claws of an animal like a cat (although if your language happens to have a very narrow, dedicated for cats exclusively, then a broader term would be preferable).  
 
 * If your language uses the same, general word also for a bird's claws, that is fine.  Nonetheless, the target sense is the hard, inflexible and already curved body-part at the end of the toe, that can scratch or snag on a surface (like a cat's claws).  Do not confuse this with (nor enter) words that have more the sense of _talons_ (e.g. of a bird of prey), that can refer to the whole set of toes that can physically grab, grasp, grip and hold an object (a branch, or prey) by muscles.  
 
