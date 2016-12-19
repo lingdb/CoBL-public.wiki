@@ -29,7 +29,7 @@ The .bib file data should have the proper BibTeX format _without a citation key_
 When you use the add function, please make sure to specify the following fields:
 - the `ENTRYTYPE`: Enter `book` for normal books, `article` for journal articles, `inbook` for parts of a book which form a self-contained unit with its own titleparts or `online` for web sources here.
 - the `Citation text`: Enter here the full citation of the source.
-- the `Shorthand`, e.g. „Carling 2009“ or „LIV²“
+- the `Shorthand`, e.g. “Carling 2009” or “LIV²”
 
 ## Export the sources list
 You can obtain the sources list in BibTeX (.bib) format by clicking the ![“Export”](https://cloud.githubusercontent.com/assets/2664162/21317582/07e2c62c-c606-11e6-92ef-0162bd8480a1.png) button.
