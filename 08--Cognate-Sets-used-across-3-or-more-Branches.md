@@ -1,6 +1,6 @@
 ## This Cognate Set List:  What is it for?  
 
-This wiki page is linked to [CoBL issue 236](https://github.com/lingdb/CoBL/issues/236)
+This wiki page is linked to [CoBL issue 236](https://github.com/lingdb/CoBL-public/issues/236)
 
 The list on this page is derived from the Task 1 statistics file, which listed all cognate sets (120 in total) which included lexemes from at least three branches ('3+x'), and which before the revision process had not yet had a root form entered.  This page now shows the stage of completion of revising those 120 cases, and entering a root form.  
 

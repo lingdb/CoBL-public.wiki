@@ -2,7 +2,7 @@
 
 This wiki page is linked to CoBL issue 236.
 
-The list on this page is originally derived from the Task 2 statistics file called "Cognate sets with 2 branches.txt", but now based on the new statistics "2.txt" (cf. [Jakob's entry from 2016-08-09](https://github.com/lingdb/CoBL/issues/236#issuecomment-238502264) which listed all cognate sets which included lexemes from exactly two clades, and which before the revision process had not yet had a root form entered. This page now shows the stage of completion of revising those 64 cases, and entering a root form.
+The list on this page is originally derived from the Task 2 statistics file called "Cognate sets with 2 branches.txt", but now based on the new statistics "2.txt" (cf. [Jakob's entry from 2016-08-09](https://github.com/lingdb/CoBL-public/issues/236#issuecomment-238502264) which listed all cognate sets which included lexemes from exactly two clades, and which before the revision process had not yet had a root form entered. This page now shows the stage of completion of revising those 64 cases, and entering a root form.
 
 
 ## Total: 64/54 cognate sets with lexemes from exactly two CoBL clades
@@ -271,7 +271,7 @@ Last Tackled: 2016-08-12, 15, 17 by CF
 
 Finished?: y
 
-Comments: Is now "merged" with 5058 (cf. https://github.com/lingdb/CoBL/issues/296). I finally deleted the empty cognate set 5210.
+Comments: Is now "merged" with 5058 (cf. https://github.com/lingdb/CoBL-public/issues/296). I finally deleted the empty cognate set 5210.
 
 
 ### Cognate set id: [642](http://www.cobl.info/cognate/642/)

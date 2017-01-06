@@ -3,7 +3,7 @@
 * Not a location meaning, i.e. not 'stand' in the sense of 'be in a place', e.g. not 'estar' in Spanish -- the correct Spanish lexeme choice is _estar parado_.
 * **Stative** meaning, 'be standing', rather than change of state "stand up", "get up", Spanish _pararse_..
 
-* See also the CoBL definition of the meaning (sit)[https://github.com/lingdb/CoBL/wiki/sit].
+* See also the CoBL definition of the meaning (sit)[https://github.com/lingdb/CoBL-public/wiki/sit].
 
 ##example:
 He is standing over there.

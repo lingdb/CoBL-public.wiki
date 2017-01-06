@@ -93,5 +93,5 @@ If you need further advice on setting up dedicated keyboard shortcuts for specia
 
 Each branch of Indo-European may have its own conventions for transcription and transliteration, so please see the following pages for each.  
 
-* [Proto-Indo-European](https://github.com/lingdb/CoBL/wiki/03--Transcription-Policy:-PIE)
-* [Slavic (and Proto-Slavic)](https://github.com/lingdb/CoBL/wiki/03--Transcription-Policy:-Slavic)
+* [Proto-Indo-European](https://github.com/lingdb/CoBL-public/wiki/03--Transcription-Policy:-PIE)
+* [Slavic (and Proto-Slavic)](https://github.com/lingdb/CoBL-public/wiki/03--Transcription-Policy:-Slavic)

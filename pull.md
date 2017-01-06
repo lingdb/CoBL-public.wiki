@@ -1,4 +1,4 @@
-Most generic verb for moving an object with the hands in a direction towards oneself -- basic opposite of '[push](https://github.com/lingdb/CoBL/wiki/push)'.   
+Most generic verb for moving an object with the hands in a direction towards oneself -- basic opposite of '[push](https://github.com/lingdb/CoBL-public/wiki/push)'.   
 
 * Avoid terms _specifically_ for bringing something closer to oneself;  the verb selected should be generic enough also to apply to cases where the person pulling the object is himself moving, i.e. pulling it along.
 * Avoid terms _specifically_ for dragging an object in constant contact with the ground, e.g. 'drag', 'haul'.  

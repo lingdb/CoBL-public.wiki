@@ -17,7 +17,7 @@ Consistency in the number of lexemes entered per language means:  only one per m
 ### CoBL Comparison Meanings -- Defined in Detail, Please Check!
 So CoBL comparison meanings need to be as unambiguous and as universally identifiable as possible.  This is why our comparison meanings are strictly defined in specific and narrow terms, to ensure that they are less vague and open to interpretation.  The definitions of many CoBL comparison meanings explicitly set out which senses are _not_ the target sense, to help exclude other candidate lexemes that might initially come to mind.  
 
-If you are in any doubt about which term to choose, just click on the link to the definition page and it should very quickly make your selection much easier and faster.  As one example meaning definition, see:  [fat](https://github.com/lingdb/CoBL/wiki/fat).  
+If you are in any doubt about which term to choose, just click on the link to the definition page and it should very quickly make your selection much easier and faster.  As one example meaning definition, see:  [fat](https://github.com/lingdb/CoBL-public/wiki/fat).  
 
 ###What is Your Task for CoBL?
 You should perceive of your task as follows:  
@@ -32,9 +32,9 @@ You should perceive of your task as follows:
 
 Enter the single most general, basic and default (register) lexeme in your language that also naturally includes in its scope that CoBL target sense.
 
-Check the example sentence context provided there: e.g. under [burn](https://github.com/lingdb/CoBL/wiki/burn), the context "the wood is burning in the fire".  
+Check the example sentence context provided there: e.g. under [burn](https://github.com/lingdb/CoBL-public/wiki/burn), the context "the wood is burning in the fire".  
 
-e.g. [BURN]:  target sense = ‘combust’, intransitive.  See full definition at:  [burn](https://github.com/lingdb/CoBL/wiki/burn).  
+e.g. [BURN]:  target sense = ‘combust’, intransitive.  See full definition at:  [burn](https://github.com/lingdb/CoBL-public/wiki/burn).  
 
 --> In English:  most general, basic, default (register) lexeme that includes ‘combust’ in its scope = _burn_.
 

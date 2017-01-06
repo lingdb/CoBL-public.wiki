@@ -1,4 +1,4 @@
-Most generic verb for moving an object with the hands in a direction away from oneself -- basic opposite of '[pull](https://github.com/lingdb/CoBL/wiki/pull)'.   
+Most generic verb for moving an object with the hands in a direction away from oneself -- basic opposite of '[pull](https://github.com/lingdb/CoBL-public/wiki/pull)'.   
 
 * Avoid terms _specifically_ for 'distancing', i.e. pushing further away from oneself;  the verb selected should be generic enough also to apply to cases where the person pushing the object is himself moving, i.e. pushing it along.
 * Avoid terms _specifically_ for pushing an object in constant contact with the ground, e.g. 'shove'.  

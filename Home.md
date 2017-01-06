@@ -7,7 +7,7 @@ These pages, through the links below or in the column to the right, set out CoBL
 * [Policy on Verbal Forms](01--Policy-on-Verbal-Forms)  
 * [Policy on Transcription and Transliteration](03--Transcription-and-Transliteration-Policy)
 * [Guidelines for Entering Partially Attested Languages](06--Guidelines-for-Entering-Partially-Attested-Languages)
-* [Policy on Root Ref. Forms and Root Ref. Languages of Cognate Sets](https://github.com/lingdb/CoBL/wiki/06-Cognate-Sets:-Root-Ref.-Language-and-Root-Ref.-Form)
+* [Policy on Root Ref. Forms and Root Ref. Languages of Cognate Sets](https://github.com/lingdb/CoBL-public/wiki/06-Cognate-Sets:-Root-Ref.-Language-and-Root-Ref.-Form)
 * [Cognacy in CoBL](02--Cognacy-in-CoBL)
 * [Policy on Loanwords](06--Policy-on-Loanwords)
 
