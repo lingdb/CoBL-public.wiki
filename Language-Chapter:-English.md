@@ -1,8 +1,1 @@
-#### Notes on Orthography
-To be written soon.
-
-#### Notes on Transliteration (if appropriate)
-To be written soon.
-
-#### Problematic Meanings
-To be written soon.
+Content comming soon. This article is currently worked on in [private](https://github.com/lingdb/CoBL/wiki/Language-Chapter:-English).
