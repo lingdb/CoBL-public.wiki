@@ -1,8 +1,10 @@
-#fly_N
-##description:
-Most generic term that covers all species of insect of the order Diptera.
-If there is no general word, then the word for the most frequently occurring species should be chosen.
-Avoid collective terms.
+* The **noun** for the insect _(a) fly_, not the verb _(to) fly_, which is the separate CoBL meaning [fly_V](https://github.com/lingdb/CoBL-public/wiki/fly_V). 
+
+* The most basic, default term for flies as a general class of insect (if a common overarching term exists in your language).
+* If no overarching term exists, select the term for the common fly: mostly black, mid-sized, with no bite.
+* Avoid terms limited to species with more distinctive characteristics:  biting flies (e.g. sandflies, midges, mosquitos), particularly small (e.g. fruit flies), or particularly big (e.g. horseflies), and so on.
+* Avoid collective terms.
+
 ##example:
 He killed a fly.
-##justification:
+
