@@ -1,4 +1,4 @@
-* The **verb** _(to) fly_, not the noun for the insect _fly_, which is the separate CoBL meaning [fly_N](https://github.com/lingdb/CoBL-public/wiki/fly_V). 
+* The **verb** _(to) fly_, not the noun for the insect (a) _fly_, which is the separate CoBL meaning [fly_N](https://github.com/lingdb/CoBL-public/wiki/fly_V). 
 
 * The general, default word for birds flying through the sky.
 * Avoid other roots used in more specific senses:  e.g. _fly off_, _fly away_, _soar_, _flit_. 
