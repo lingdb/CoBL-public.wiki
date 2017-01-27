@@ -1,6 +1,5 @@
-#liver:
-##description:
-Most generic term for the large organ of the human body that stores and metabolizes nutrients, destroys toxins and produces bile.
-##example:
+* The human body part.  
+* If your language uses a different word for the _animal_ body part, eaten as food, then do not enter this, enter the word for the human liver.
 
-##justification:
+##example:
+When he died they found that his liver was very swollen.
