@@ -1,8 +1,11 @@
-#tooth:
-##description:
-Basic and most frequent term for human tooth, avoiding more specifically technical medical terminology, if different.
-Avoid terms for specific types of tooth, where possible. In languages which distinguish between front and back teeth, the word for front teeth should be elicited.
+* The default, most basic and most frequent term for a human tooth.
+* Avoid technical medical terminology, if different.
+* Avoid terms for specific types of tooth, e.g. _incisor_, _molar_, _fang_, etc.. 
+* Use the generic term for all such types of (human) teeth.  In languages that have no such generic term, but always distinguish front from back teeth, for example, or incisors from molars, and so on, select the most basic lexeme, usually the one for the frontmost teeth.
+
 ##example:
-You can break a tooth while eating hard food. (Kassian)
+You can break a tooth if you bite on hard food. 
+
+
 ##justification:
-Basque has two words for teeth (front and back)! (Kassian)
+Basque has two words for teeth (front and back)! (Kassian _et al._ 2010)
