@@ -1,9 +1,8 @@
-#ear:
-##description:
-Basic term for human ear, but not specifically the anatomical form if different.
-Avoid terms specifically for "hearing".
-Avoid dual/plural forms where possible.
-Avoid terms specifically for "inner ear".
+* The basic, default term for the human ear.
+* In the default sense of the anatomical body part, not the functional sense of the organ for the sense of hearing.
+* Avoid dual/plural forms where possible.
+* Avoid terms specifically for "inner ear".
+* Default register:  avoid slang or jocular words.
+
 ##example:
-One ear of his was bigger than the other ear. 
-##justification:
+One of his ears is bigger than the other ear. 
