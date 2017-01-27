@@ -1,5 +1,3 @@
-#ant:
-##description:
-Most basic term for the insect of the family Formicidae.
-##example:
-##justification:
+* No technical, scientific terms.  Do not try to distinguish 'ant' as opposed to 'termite', just use the most basic word in your language (whichever of 'ant' or 'termite' it might refers to in its narrowest, technical sense).  
+In English, for example, most speakers would consider 'ant' as the hypernym, and 'termite' a hyponym within it, not vice-versa.  So the correct term in English is 'ant'.
+* If your language uses by default a term in the plural, or a non-count noun, enter that default form, and mention this in the notes field.
