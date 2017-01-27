@@ -1,7 +1,13 @@
-#fly_V:
-##description:
-Of birds, denoting neutral movement through the sky (but not ‘to fly off’, ‘to fly away’ etc., frequently denoted by different verbs). Should be kept apart from specific types of flying (‘to soar’, ‘to flit’, etc.). On rare occasions a neutral iterative verb ‘to fly’ (Where is the bird flying?) and a more marked habitual verb ‘to fly’ (Little chicks do not yet know how to fly) can contain different roots that is a symmetric correspondence to the frequent root opposition ‘to go’ ~ ‘to walk’ (see No.33). In such a case both roots can be taken as synonyms. NB: this entry does not refer to the noun ‘fly’ (insect)! (Kassian et al. 2010)
+* The **verb** _(to) fly_, not the noun for the insect _fly_, which is the separate CoBL meaning [fly_N](https://github.com/lingdb/CoBL-public/wiki/fly_V). 
+
+* The general, default word for birds flying through the sky.
+* Avoid other roots used in more specific senses:  e.g. _fly off_, _fly away_, _soar_, _flit_. 
+* Ignore figurative, non-literal senses of English _fly_, when used to mean just _go fast_, _flee_, and so on. 
+* In some languages, e.g. in Slavic, motion verbs like _fly_ may reproduce the (part aspectual, part directional) opposition between two separate roots for _go_ vs. _walk_, which for _fly_ corresponds to an opposition between:
+- a neutral iterative verb _fly_, e.g. _Where is that bird flying?_
+- a habitual verb _fly_ (often morphologically more marked), e.g. _Little chicks do not yet know how to fly_
+In these exceptional cases, if neither root is more basic or default than the other, both can be entered as synonyms.  See also the definitions for the CoBL meanings [go](https://github.com/lingdb/CoBL-public/wiki/go) and [walk](https://github.com/lingdb/CoBL-public/wiki/walk).  
+
 ##example:
-Birds can fly but people cannot. (close to Kassian)
-##justification:
-Slavic directionality issue.
+Birds can fly but people cannot.  
+
