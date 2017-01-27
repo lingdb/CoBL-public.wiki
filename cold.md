@@ -6,7 +6,7 @@
 * Avoid resultative or change of state terms for _made cold_, _cooled_, _chilled_.
 * Take the default, unmarked term, i.e. avoid both intensifying terms for particularly cold;  and qualifying, weakening terms such as (only) _cool_. 
 * Avoid marked, loaded terms for excessively cold, or not cold enough.
-* This should be a generic, relative term, not a specific and absolute one such as _ice cold_
+* This should be a generic, relative term, not a specific and absolute one such as _ice cold_.
 
 ##example:
 The rocks get hot during the day and cold at night.  
