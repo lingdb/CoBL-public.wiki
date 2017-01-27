@@ -1,8 +1,9 @@
-#nose:
-##description:
-Basic term for human nose, but not specifically the anatomical form if different.
-Avoid a specific term for "nostrils" if possible.
-Also, avoid eliciting terms specifically for "smell" etc.
+* Basic term for the human nose.
+* In the default sense of the anatomical body part, not the functional sense of the organ for the sense of smell.
+* Avoid any specific term for "nostrils".
+* Default register:  avoid slang or jocular words.
+
 ##example:
-While fighting, he hit him in the nose. (Kassian)
-##justification:
+While they were fighting, he hit her on the nose. 
+
+
