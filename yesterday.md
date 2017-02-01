@@ -1,6 +1,6 @@
-#yesterday:
-##description:
-Term used for the day before the current day. 
+* Term used for the day before today.  
+* Not 'the day before' any other day as point of reference, e.g. French _la veille_, etc.. 
+
 ##example:
-I haven't seen him today but I saw him yesterday.
-##justification:
+I haven't seen him today but I did see him yesterday.
+
