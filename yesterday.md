@@ -1,4 +1,4 @@
-* Term used for the day before today.  
+* Term used for the day before today, e.g. French _hier_.  
 * Not 'the day before' any other day as point of reference, e.g. French _la veille_, etc.. 
 
 ##example:
