@@ -16,5 +16,7 @@ Avoid verbs that typically carry more specific overtones, such as any of the fol
 - Avoid technical terminology or terminology of throwing specific types of object, e.g. 'launch'.  
 - Avoid non-default register words, such as colloquial English 'chuck', French 'balancer'.
 
-##example:
+
+##Example
+
 Don't push it, throw it so that I can catch it.
