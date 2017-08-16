@@ -1,3 +1,5 @@
+[CoBL page on:  throw](http://www.cobl.info/meaning/throw)
+
 Your language may be one of many (e.g. in Romance) that has several close candidates for 'throw', so to choose between them please pay particular attention to the narrower target sense intended, as described here. 
 
 The verb to select in your language will also normally be the one that most naturally pairs with the verb 'catch', e.g. French 'lancer et atrapper' (not 'jeter et atrapper').
