@@ -1,4 +1,4 @@
-[CoBL page on:  throw](http://www.cobl.info/meaning/throw)
+CoBL page on:  [throw](http://www.cobl.info/meaning/throw)
 
 Your language may be one of many (e.g. in Romance) that has several close candidates for 'throw', so to choose between them please pay particular attention to the narrower target sense intended, as described here. 
 
