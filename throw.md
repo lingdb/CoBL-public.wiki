@@ -17,5 +17,5 @@ Avoid verbs that typically carry more specific overtones, such as any of the fol
 - Avoid non-default register words, such as colloquial English 'chuck', French 'balancer'.
 
 
-## Example
+### Example
 Don't push it, throw it so that I can catch it.
