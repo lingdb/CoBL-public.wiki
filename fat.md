@@ -12,5 +12,5 @@
 Many languages use their generic 'fat' term widely for a range of 'fatty' substances, particularly in culinary uses, including so-called 'vegetable fat' and forms of 'butter' or 'oil'.  This wide range is not the target definition here, however.  On the contrary, the term needed is the basic one for referring to the substance of body fat.  If the lexeme for that also happens to cover some of the additional senses not targeted here, that is OK, but certainly do not select a term that specifically and explicitly refers to any non-targeted sense. 
 
 
-##example:
+### Example:
 Cut the fat off the meat.
