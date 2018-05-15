@@ -19,7 +19,7 @@ So CoBL comparison meanings need to be as unambiguous and as universally identif
 
 If you are in any doubt about which term to choose, just click on the link to the definition page and it should very quickly make your selection much easier and faster.  As one example meaning definition, see:  [fat](https://github.com/lingdb/CoBL-public/wiki/fat).  
 
-###What is Your Task for CoBL?
+### What is Your Task for CoBL?
 You should perceive of your task as follows:  
 
 * NOT:  “Enter all and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”  
