@@ -16,7 +16,7 @@ CoBL is tailored for qualitative as well as quantitative research purposes, and 
 
 #### CoBL-IE:  for the **I**ndo-**E**uropean language family
 
-CoBL is a database structure model that can be extended to any language family.  It is applied first to the Indo-European language family, as CoBL-IE, to succeed the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://www.lingfil.uu.se/staff/michael-dunn/) -- as used in high-profile articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
+CoBL is a database structure model that can be extended to any language family.  It is applied first to the Indo-European language family, as CoBL-IE, to succeed the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084) -- as used in high-profile articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
 
 Data are compiled through the CoBL data-entry website, by a consortium of branch experts across Indo-European, working together with cross-family cognacy specialists to assign cognate sets and sub-sets.  As languages are revised and entered, all branch experts will be identified in the ‘Authors’ section of the CoBL website, both primary authors and cross-validators.
 
@@ -25,15 +25,16 @@ All contributors work to a new and very explicit set of lexeme selection guideli
 
 #### Who We Are
 
-The main co-ordinators of CoBL are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty) and [Cormac Anderson](http://www.shh.mpg.de/employees/44299/55811), at the [Dept of Linguistic and Cultural Evolution](www.shh.mpg.de/dlce) at the [Max Planck Institute for the Science of Human History](http://www.shh.mpg.de/en) in Jena, Germany.
+The main co-ordinators of CoBL are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty) and [Cormac Anderson](https://www.shh.mpg.de/employees/44299/25522), at the [Dept of Linguistic and Cultural Evolution](https://www.shh.mpg.de/DLCE-research-overview) at the [Max Planck Institute for the Science of Human History](https://www.shh.mpg.de/en) in Jena, Germany.
 
-The website and underlying database structure originated in those programmed by [Michael Dunn](http://www.lingfil.uu.se/staff/michael-dunn/), using his LEXdb system, although they are now being re-created, re-designed and very significantly expanded by [Jakob Runge](https://github.com/runjak), with a contribution also from [Andrew Gargett](https://www.cs.bham.ac.uk/~gargetad/). 
+The website and underlying database structure originated in those programmed by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084), using his LEXdb system, although they are now being re-created, re-designed and very significantly expanded by [Jakob Runge](https://github.com/runjak) and [Hans-Jörg Bibiko](https://www.shh.mpg.de/person/42541/25500), with a contribution also from [Andrew Gargett](https://www.cs.bham.ac.uk/~gargetad/). 
 
 See also the current list of [contributing authors](http://www.cobl.info/authors).  
 
 ![](https://raw.githubusercontent.com/lingdb/CoBL-public/master/static/contributors/Anderson.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL-public/master/static/contributors/Anonby.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL-public/master/static/contributors/Belyaev.jpg)
+![](https://raw.githubusercontent.com/lingdb/CoBL-public/master/static/contributors/Bibiko.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL-public/master/static/contributors/Dewey.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL-public/master/static/contributors/Freiberg.jpg)
 ![](https://raw.githubusercontent.com/lingdb/CoBL-public/master/static/contributors/Heggarty.jpg)
