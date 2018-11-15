@@ -1,3 +1,5 @@
+IE-CoR data page on:  [short](http://www.cobl.info/meaning/short)
+
 * The lexeme selected should be the basic term that contrasts with 'long' in your language.  Indeed it should be the basic opposite to the term you enter for the CoBL comparison meaning [long](https://github.com/lingdb/CoBL-public/wiki/long) -- see also the precise definition for that comparison meaning too.
 * The lexeme selected should be the most generic adjective for a relatively small distance between two points, prototypically the two ends of an object (on its longest dimension, usually perceived of horizontally rather than vertically).  
 * The target sense is *not* that of a short duration in time.  (That may also fall under the scope of the chosen lexeme, as it does in English, but do not choose a term like 'brief' that refers most basically to time rather than size.) 
