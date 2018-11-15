@@ -1,3 +1,5 @@
+IE-CoR data page on:  [fat](http://www.cobl.info/meaning/fat)
+
 **Beware** the polysemy of English "fat".  
 - The lexeme needed here is the **noun** for the **substance** fat found on human and animal bodies.  
 - Do **not** enter the adjective that is the opposite of 'thin.'  
