@@ -1,5 +1,5 @@
 ## Example
-He hit the ball with the stick.
+He hit the chair with the stick.
 
 ## Description
 * Most generic and neutral transitive verb for a human agent hitting one object with another object.  
