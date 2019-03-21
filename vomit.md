@@ -1,8 +1,11 @@
-#vomit:
-##description:
-Most generic term for regurgitating the contents of the stomach. In many languages there is likely to be a problem in register with this word. In such cases, pick the most common term, which may be colloquial, but is not vulgar. If no suitable candidate exists, use the more formal term. The English Swadesh term for this meaning is probably not "vomit", but rather "throw up" in most varieties.
-##example:
-He ate something bad and threw up (vomited).
-##justification:
-May be morphologically complex, e.g. Slavic. Often replaced by euphemisms.
-There may be register difficulties with this word in many languages.
+## Example
+He ate something bad and vomited.
+
+## Target Sense
+The most generic term for regurgitating the contents of the stomach. 
+There may be register difficulties with this meaning in many languages.   As per the CoBL policy guidelines, target the most neutral register term.
+* Avoid marked higher register terms, e.g. formal or specifically medical ones.
+* Avoid marked euphemisms, unless an original euphemism has lost that connotation and has since become the neutral, direct term.
+* Avoid terms considered to be of vulgar register.
+* Note that in some varieties of English, the most neutral register term is not in fact _vomit_ but, for example _be sick_ (in British English), or _throw up_.
+* The target lexeme may be morphologically complex in many languages, as for example in Slavic. 
