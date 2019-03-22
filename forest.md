@@ -1,5 +1,5 @@
 ## Example
-There are many animals in the forest.
+There are many animals in the forest near our home.
 
 ## Target Sense
 The most generic term for a dense collection of trees covering a certain area.
