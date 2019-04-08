@@ -14,7 +14,7 @@ CoR is a new database structure for exploring the **Co**gnate **R**elationships 
 CoR is tailored for qualitative as well as quantitative research purposes, and includes data-exploration websites to search the rich linguistic data covered:  cognate sets, orthography, morphology, phonemic and IPA phonetic transcriptions, and links to further sources.  
 
 
-### IE-CoR:  for the **I**ndo-**E**uropean language family
+### IE-CoR:  for the **I**ndo-**E**uropean Language Family
 
 CoBL is a database structure model that can be extended to any language family.  It is applied first to the Indo-European language family, as IE-CoR, to replace and supersede the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084) -- as used in high-profile articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
 
