@@ -1,12 +1,14 @@
-## Example
-There are many animals in that forest.
+_See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/203) or [data entry system](https://cobl.info/meaning/forest)._
 
-## Target Sense
-The most generic term for a dense collection of trees covering a certain area.
-* Avoid terms that specifically imply only a small stand of trees (e.g. _copse_), or a vast expanse.
-* Select a term that can refer to a specific area of woodland/forest, not more abstract or technical terms just for this type of ecology or environment.
+### Illustrative Context Sentence
+There are many animals in that **forest**.
+
+### Target Sense
+The most generic term for a dense collection of trees covering a given area.
 * The target scale should be intermediate, big enough so that from inside the area it is not possible to see through the trees to areas outside it without trees.   
-* Note that for many speakers of English, for example, the most appropriate term would thus be _woods_ rather than _forest_.
+* So, avoid terms that specifically imply only a small stand of trees (e.g. _copse_), or a vast expanse.
+* Select a term that can refer to an actual specific area of woodland/forest, not more abstract or technical terms just for this type of ecology or environment.
+* Note that for many speakers of English, for example, the most appropriate term could in fact be _woods_ rather than _forest_.
 
 
 
