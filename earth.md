@@ -6,13 +6,13 @@ As he dug the hole, he threw out the **earth**.
 ### Target Sense
 
 * The most generic term for the loose material that covers a land surface — not the planet, the _world_.
-* In many languages this _may_ be the same term as for the celestial body, _planet_ earth, in which case this generic term will be suitable.  But avoid terms that are specific to the sense of the planet.  So in French _monde_ is wrong, and _terre_ is correct for the target sense.
+* In many languages this _may_ be the same term as for the celestial body, _planet_ earth, in which case this generic term will be suitable.  But avoid terms that are specific to the sense of the planet.  So for example in French _monde_ is wrong, and _terre_ is correct for the target sense.
 * In many languages this will be the same term as used in the traditional Classical concept of the four ‘elements’, i.e. _earth_ as opposed to _air_, _fire_ and _water_.
-* Avoid terms for specifically for 'land', 'country', 'countryside', etc..
+* Avoid terms specifically for _land_, _country_, _countryside_, etc..
 * Avoid terms specifically for _cultivated_ earth to plant in, e.g. _soil_.
 * Avoid narrower terms for specific types of earth, e.g. sandy, silty or clayey soils.
 
 
-**Note!**  In IE-CoR this meaning has been **more specified and/or changed** relative to many versions of the Swadesh's basic vocabulary lists.
+**Note:**  This IE-CoR target sense is significantly different to the ‘earth’ meaning as intended in versions of the Swadesh basic vocabulary lists.
 
 
