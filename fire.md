@@ -1,5 +1,5 @@
 ### Illustrative Context Sentence
-He was cold, so he moved closer to the **fire**.
+_He was cold, so he moved closer to the **fire**._
 
 ### Target Sense
 * Most generic, basic and default noun for _fire_, preferably applicable both to the concept of fire in general, and to a concrete instance of (a) fire.
