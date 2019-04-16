@@ -1,4 +1,4 @@
-### Illustrative Context Sentence
+### Illustrative Context 
 _He was cold, so he moved closer to the **fire**._
 
 ### Target Sense
