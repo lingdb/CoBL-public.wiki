@@ -9,7 +9,8 @@ _He was cold, so he moved closer to the **fire**._
 * Avoid terms with specific narrower and limiting senses or usage of any kind, e.g..:
     - Terms that are more limited to the abstract concept of _combustion_.  Indeed, avoid technical register terms such as English _combustion_.
     - Terms specific to particular _types_ of fire, such as fire burning down a building,  e.g. French _incendie_ (rather than the correct generic word _feu_).
-    - Terms with specific senses of _uncontrolled_, damaging and dangerous fire, or naturally occurring fire, e.g. _wildfire_, _bush fire_.
+    - Terms with specific senses of intense, uncontrolled, damaging and dangerous fire, e.g. _blaze_.
+    - Terms with a specific sense of a naturally occurring fire, e.g. _wildfire_, _bush fire_.
     - Terms specific to _indoor_ fires, fireplaces or hearths, e.g. French _foyer_ (even if ultimately derived from the same root as correct _feu_).
 
 Note the illustrative case of modern Romance languages.  These derive their modern default _fire_ words not from the original Classical Latin _ignis_, but from the Latin word _focus_, which _originally_ meant only ‘fireplace’.  Regardless of that derivation and original sense, though, the cognates of _focus_ have in modern Romance languages long since broadened semantically to displace the _ignis_ root entirely, and take over its semantic slot as the basic _fire_ word here.  So the correct target lexemes for these languages in IE-CoR are indeed _feu_, _fuoco_, _fuego_, etc..
