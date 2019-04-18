@@ -1,6 +1,6 @@
 ## Cognate sets, root reference forms, and root reference languages
 
-In CoBL, cognate sets are defined by an ID number, as well as by a letter known as a cognate alias. The first cognate set associated to a given comparison meaning has the cognate alias A, the second B, and so on. If there are more than 26 cognate sets associated to a given comparison meaning, the 26th cognate set will have the alias Aa, the 27th Ab, and so on.  
+In CoBL, cognate sets are defined by an ID number, as well as by a letter known as a cognate alias. The first cognate set associated to a given comparison meaning has the cognate alias A, the second B, and so on. If there are more than 26 cognate sets associated to a given comparison meaning, the 27th cognate set will have the alias Aa, the 28th Ab, and so on.  
 
 Cognate sets are also annotated with a “Root reference form” and a “Root reference language”. The “Root reference form” is a form which allows easy identification of the cognate set by the user. The “Root reference language” gives information about language or group of languages to which the “Root reference form” can be associated. 
 
