@@ -1,6 +1,6 @@
 _See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/203) or [data entry system](https://cobl.info/meaning/forest)._
 
-### Illustrative Context Sentence
+### Illustrative Context
 There are many animals in that **forest**.
 
 ### Target Sense
