@@ -1,4 +1,3 @@
-# four:
 ## Target Sense
 Basic (common or masculine gender, non-emphatic) form qualifying an inanimate object.
 Not specifically the form used in counting.
