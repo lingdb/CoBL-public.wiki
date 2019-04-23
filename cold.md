@@ -8,10 +8,10 @@
 * Avoid marked, loaded terms for excessively cold, or not cold enough.
 * This should be a generic, relative term, not a specific and absolute one such as _ice cold_.
 
-##example:
+## Illustrative Context
 The rocks get hot during the day and cold at night.  
 
-##justification:
+## justification:
 See contrasts of ambient vs. tactile in languages of Vanuatu (François 2015), also in Japanese.  
 See also contrasts of tactile vs. ambient vs. personal (Koptjeskaja-Tamm 2011).
 See Bardi's contrast between terms for things which are cold, and which have become cold, i.e. "cooled down" (Bowern and Kling 2015). 

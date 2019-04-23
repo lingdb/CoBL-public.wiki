@@ -1,6 +1,6 @@
-#swim:
-##description:
+# swim:
+## Target Sense
 Most generic intransitive verb for human self-motion in water (without touching the bottom).
-##example:
+## Illustrative Context
 He is swimming in the lake.
-##justification:
+## justification:

@@ -1,16 +1,16 @@
-###Policy on Which Languages to Cover
+### Policy on Which Languages to Cover
 The policy should be fully written up here.  
 
-###Policy on Equivalences with ISO and GlottoCodes
+### Policy on Equivalences with ISO and GlottoCodes
 Some languages, such as CoBL's `Vedic: Early` and `Vedic: Late`, are not distinguished in other sources such as ISO and GlottoCodes.  Do we use the same values for both CoBL languages, or none?
 
-#Candidate Languages List
+# Candidate Languages List
 
 Mark those that are important loan source languages by adding "(L)" after the language name.
 
-##Indic
+## Indic
 
-##Iranic
+## Iranic
 * Dari
 * Yaghnobi
 * Tat
@@ -26,27 +26,27 @@ Mark those that are important loan source languages by adding "(L)" after the la
 * Kurdish * 4
 
 
-##Nuristani
+## Nuristani
 
-##Armenian
+## Armenian
 * Middle Armenian
 
-##Anatolian
+## Anatolian
 * Lydian?
 * Carian?
 * Luvian:  cuneiform vs hieroglyphic?
 
-##Albanian
+## Albanian
 * earliest written Albanian??
 
-##Greek
+## Greek
 * New Testament Greek
 * modern Asia Minor Greek, Pontic
 
-##Italic
+## Italic
 * Vulgar Latin (L)
 
-##Romance
+## Romance
 * Old French
 * Old Spanish 
 * Old Italian (Tuscan)
@@ -65,7 +65,7 @@ Mark those that are important loan source languages by adding "(L)" after the la
 * Canadian French
 * One Latin American Spanish
 
-##Celtic
+## Celtic
 * Classical Irish
 * Breton * 4
 * Old Breton
@@ -75,11 +75,11 @@ Mark those that are important loan source languages by adding "(L)" after the la
 * Welsh north
 * Welsh south
 
-##Baltic
+## Baltic
 * Lithuanian dialects * 3
 * Latgalian
 
-##Slavic
+## Slavic
 * Kashubian
 * Polabian
 * Rusyn (Yugoslav)
@@ -91,7 +91,7 @@ Mark those that are important loan source languages by adding "(L)" after the la
 * Middle Bulgarian
 
 
-##Germanic
+## Germanic
 * Runic
 * something like Old East Norse or Old Danish (L) in order to achieve a higher resolution within "Old Norse"? [In the language list "Old Norse" basically designates Old Icelandic, which might in some cases differ from that variety of Norse where loanwords into English stem from.]
 * Old Frisian
@@ -110,7 +110,7 @@ Mark those that are important loan source languages by adding "(L)" after the la
 * Platt (modern)
 * + other 'German dialects'
 
-##Tocharian
+## Tocharian
 
 
 

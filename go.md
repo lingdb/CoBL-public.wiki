@@ -16,11 +16,11 @@ On the other hand, many languages do not have a single generic verb correspondin
 
 * Do not consider grammatical uses of _go_-like words, such as progressive or future auxiliaries, inchoative verbs, etc..  
 
-###example:
+### Illustrative Context
 I saw him on the road. I don't know where he was going.
 
 
-###Suppletive Forms!
+### Suppletive Forms!
 It is particularly common that this verb is suppletive in Indo-European, and a very specific policy has to be adopted in this case.  Please provide first the standard citation form in your language (often the infinitive).  However, if in your language the third person singular present form uses a different root, then please enter that too, separated by the  ≠ character, as in the following examples for Romance languages 
 French:   `aller ≠ va`
 Italian:  `andare ≠ va`

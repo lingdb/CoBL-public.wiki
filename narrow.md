@@ -7,5 +7,5 @@ This is why in English the choice is _narrow_, not [thin](https://github.com/lin
 * [Avoid intensifying terms](01--Policy-on-Selecting-Lexemes#unmarked--neither-intensive-nor-attenuating), or those that are not neutral but primarily entail a quality judgement as (excessively) 'tight', (too) close a fit, e.g. of clothing.
 
 
-##example:
+## Illustrative Context
 The canyon is wide here, but further down it's narrow.

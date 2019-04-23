@@ -1,6 +1,6 @@
-#this:
-##description:
+# this:
+## Target Sense
 Most generic determiner indicating a proximate inanimate object.
-##example:
+## Illustrative Context
 I used this knife.
-##justification:
+## justification:

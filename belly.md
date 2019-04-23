@@ -1,4 +1,4 @@
-## Example
+## Illustrative Context
 He punched him in the belly.
 
 ## Target Sense

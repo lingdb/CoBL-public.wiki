@@ -6,4 +6,4 @@ Second person plural nominative pronoun.
 - If your language uses distinct masculine and feminine forms that do **not** share the same root, then if one of those is also generic, or unmarked, and used also to cover cases where both males and females are included in the people being addressed, then select that cover form.  Otherwise (exceptionally), enter both masculine and feminine forms as 'synonym' lexemes, if they do not share a cognate root.
 - If your language uses distinct masculine and feminine forms that **do** share the same root, you may enter both variants, separated by a comma, or using our notation for variants, e.g. Spanish 'vosotros, -as'.
 
-##example:
+## Illustrative Context

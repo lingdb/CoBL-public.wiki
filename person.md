@@ -1,4 +1,4 @@
-##description:
+## Target Sense
 Most generic and superordinate term for a **single** human being.  
 
 - This should be **neutral and non-specific as to male or female**, so for example in German the correct choice is 'Mensch'.  
@@ -13,6 +13,6 @@ Most generic and superordinate term for a **single** human being.
 - Avoid [figurative](01--Policy-on-Selecting-Lexemes#unmarked--literal-not-figurative-or-emotive) words emphasising character or individuality, e.g. 'individual', 'persona', 'face' etc., where different.  
 - Avoid collective terms for "people".  
 
-##example:
+## Illustrative Context
 Only one person at a time can pass through the gate.
-##justification:
+## justification:

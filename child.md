@@ -8,7 +8,7 @@
 * Avoid terms specifically for children of certain ages, e.g. baby, infant, youth.
 * Avoid animal terms, where different.
 
-##example:
+## Illustrative Context
 That is their first child.
 
 

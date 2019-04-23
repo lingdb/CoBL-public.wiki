@@ -1,6 +1,6 @@
-#grass:
-##description:
+# grass:
+## Target Sense
 Most generic term for Monocotyledonous plant.
-##example:
+## Illustrative Context
 There is grass growing beside the river.
-##justification:
+## justification:

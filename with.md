@@ -2,7 +2,7 @@
 * If your language uses the same lexeme for both comitative and instrumental, obviously enter that lexeme.  If your language has separate lexemes, enter the comitative one only.  
 * If your language normally expresses this by a case affix, rather than a free-standing grammatical word, then enter the case affix, although if there is a grammatical word for 'together with', enter this.
 
-##example:
+## Illustrative Context
 I saw him walking with a friend.
 
 

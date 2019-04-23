@@ -1,6 +1,6 @@
-#tree:
-##description:
+# tree:
+## Target Sense
 Most generic substantive for a large woody perennial plant.
-##example:
+## Illustrative Context
 There is a tree beside the house.
-##justification:
+## justification:

@@ -3,7 +3,7 @@
 * Avoid any specific term for "nostrils".
 * Default register:  avoid slang or jocular words.
 
-##example:
+## Illustrative Context
 While they were fighting, he hit her on the nose. 
 
 

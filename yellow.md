@@ -2,5 +2,5 @@
 * Avoid terms specifically describing gold.
 * Avoid terms specificially for hair colour.
 
-##example:
+## Illustrative Context
 Egg yolk is yellow.

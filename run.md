@@ -1,4 +1,4 @@
-## Example
+## Illustrative Context
 Can you run fast?
 
 ## Definition of Target Sense

@@ -1,9 +1,9 @@
-#three:
-##description:
+# three:
+## Target Sense
 Basic (common or masculine gender, non-emphatic) typically specifying inanimate objects.
 Not specifically the form used in counting.
 Not specifically the form used with humans or other animates.
-##example:
+## Illustrative Context
 Three plus one is four.
-##justification:
+## justification:
 See 1.

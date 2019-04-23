@@ -3,5 +3,5 @@ Most generic verb for the state of being alive.
 * Avoid terms denoting existence (including of objects) rather than life, e.g. "exist".
 * Avoid terms for starting or continuing to live, e.g. 'be born', 'survive'.
 
-##example:
+## Illustrative Context
 How many years can people live for?

@@ -1,7 +1,7 @@
-#swell:
-##description:
+# swell:
+## Target Sense
 Verb used for the, especially abnormal, expansion of part of the human body.
 Avoid specialised medical terminology.
-##example:
+## Illustrative Context
 His arm swelled after he was injured.
-##justification:
+## justification:

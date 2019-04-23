@@ -1,4 +1,4 @@
-## Example
+## Illustrative Context
 The rocks get hot during the day and cold at night.  
 
 ## Definition of Target Sense

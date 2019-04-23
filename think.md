@@ -4,5 +4,5 @@ Most generic verb for the active mental process of thinking, reasoning -- i.e. '
 * Avoid verbs focusing on decision-making:  e.g. 'decide'.
 * Avoid verbs specifically for superficial thinking, mind-wandering:  e.g. 'wonder'.
 
-##example:
+## Illustrative Context
 What are you doing?  I'm just thinking.

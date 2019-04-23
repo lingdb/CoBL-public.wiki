@@ -1,4 +1,4 @@
-## Example
+## Illustrative Context
 He cut open the animal and pulled out its guts.
 
 ## Target Sense

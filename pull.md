@@ -7,7 +7,7 @@ Most generic verb for moving an object with the hands in a direction towards one
 * Avoid terms specifically involving rotation (e.g. 'roll'), causing to fall (e.g. 'pull over') or other overly specific senses.
 * Avoid terms for more general change of position, e.g. 'move, carry'.
 
-## Example
+## Illustrative Context
 He was pushing and pulling the furniture around the room.  
 
 ## Difficulties?

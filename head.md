@@ -6,5 +6,5 @@
 * Avoid specifically medical terminology, e.g. _cranium_.
 * Avoid (currently) low register or jocular terms, e.g. _bonce_, _noggin_.
 
-##example:
+## Illustrative Context
 He has lots of hair on his head.

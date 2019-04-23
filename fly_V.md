@@ -8,6 +8,6 @@
 - a habitual verb _fly_ (often morphologically more marked), e.g. _Little chicks do not yet know how to fly_
 In these exceptional cases, if neither root is more basic or default than the other, both can be entered as synonyms.  See also the definitions for the CoBL meanings [go](https://github.com/lingdb/CoBL-public/wiki/go) and [walk](https://github.com/lingdb/CoBL-public/wiki/walk).  
 
-##example:
+## Illustrative Context
 Birds can fly but people cannot.  
 

@@ -15,6 +15,6 @@ Most generic word describing a relatively small width between opposite surfaces 
 - Excessively thin:  emaciated, undernourished, weak. 
 - Worn out (through overuse).  
 
-##example:
+## Illustrative Context
 This piece of wood is thin, and that one is thick.
 

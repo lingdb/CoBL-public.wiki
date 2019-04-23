@@ -5,6 +5,6 @@
 * Avoid terms limited to species with more distinctive characteristics:  biting flies (e.g. sandflies, midges, mosquitos), particularly small (e.g. fruit flies), or particularly big (e.g. horseflies), and so on.
 * Avoid collective terms.
 
-##example:
+## Illustrative Context
 He killed a fly.
 

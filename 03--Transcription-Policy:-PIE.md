@@ -1,4 +1,4 @@
-###Transcription Policy: Proto-Indo-European
+### Transcription Policy: Proto-Indo-European
 
 See also the general page on [Transcription and Transliteration Policy](https://github.com/lingdb/CoBL/wiki/03--Transcription-and-Transliteration-Policy).  
 

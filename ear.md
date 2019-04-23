@@ -4,5 +4,5 @@
 * Avoid terms specifically for "inner ear".
 * Default register:  avoid slang or jocular words.
 
-##example:
+## Illustrative Context
 One of his ears is bigger than the other ear. 

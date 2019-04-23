@@ -3,6 +3,6 @@ Most generic transitive verb for counting.
 * Avoid terms for calculating, reckoning, working out by some form of mathematical calculating beyond simply counting up.  E.g. in German the target lexeme is 'zählen', not 'rechnen'.  
 * Avoid technical and mathematical terms like 'enumerate'.
 
-## Example
+## Illustrative Context
 I counted the stones; there were five stones.
 

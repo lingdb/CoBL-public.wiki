@@ -4,6 +4,6 @@
 * Avoid compound expressions, "far away", unless really the most basic term.
 * Antonym of "near".
 
-## Example
+## Illustrative Context
 You can't walk there in one day; it's too far.
 

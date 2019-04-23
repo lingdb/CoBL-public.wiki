@@ -9,5 +9,5 @@ The most generic term for the sharp, pointed, curved and horny body-part at the 
 * In some languages, the basic word actually tends to be used more (or even exclusively) in the plural, e.g. Spanish _garras_, even to an extent English _claws_ itself.  If distinctly more natural in your language, simply enter the plural form.  (The key interest in CoBL is in the cognacy status of the root in the target meaning, not in morphology of singular vs. plural.)  
 
  
-## Example
+## Illustrative Context
 The cat scratched me with its claws.

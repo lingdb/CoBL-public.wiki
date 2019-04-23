@@ -3,5 +3,5 @@
 * Avoid terms specific to particular types of cloud:  _raincloud, _dark cloud_, _thunder cloud_.
 * Avoid technical, meteorological terms.
 
-##example:
+## Illustrative Context
 There were white clouds in the blue sky. 

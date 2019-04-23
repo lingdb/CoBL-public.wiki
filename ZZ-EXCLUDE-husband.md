@@ -1,5 +1,5 @@
-#husband:
-##description:
+# husband:
+## Target Sense
 Most generic term for the male partner in a marriage.
-##example:
-##justification:
+## Illustrative Context
+## justification:

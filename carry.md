@@ -1,7 +1,7 @@
-#carry:
-##description:
+# carry:
+## Target Sense
 Most generic transitive verb for human to transport a load.
-##example:
+## Illustrative Context
 She carried her bag (under her arm).
-##justification:
+## justification:
 Most stable submeaning of carry according to WOLD is under the arm.

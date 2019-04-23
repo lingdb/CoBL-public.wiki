@@ -1,4 +1,4 @@
-## Example
+## Illustrative Context
 He was pushing and pulling the furniture around the room. 
 
 

@@ -5,6 +5,6 @@
 
 * See also the CoBL definition of the meaning (sit)[https://github.com/lingdb/CoBL-public/wiki/sit].
 
-##example:
+## Illustrative Context
 He is standing over there.
 

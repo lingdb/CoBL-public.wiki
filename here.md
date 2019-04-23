@@ -1,6 +1,6 @@
-#here:
-##description:
+# here:
+## Target Sense
 Most generic adverbial indicating proximal location.
-##example:
+## Illustrative Context
 The knife is here.
-##justification:
+## justification:

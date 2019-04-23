@@ -16,9 +16,9 @@ mappedFiles = do
 
 investigate :: String -> IO (Bool, Bool, Bool)
 investigate file = do
-  let desc = "##description:"
-      exam = "##example:"
-      just = "##justification:"
+  let desc = "## Target Sense"
+      exam = "## Illustrative Context"
+      just = "## justification:"
       after h = tail . dropWhile (/= h)
   f <- readFile $ file++".md"
   let fs = lines f

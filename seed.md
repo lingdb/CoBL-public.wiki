@@ -6,6 +6,6 @@ Typically, languages have a range of different terms, varying by type of seed an
 - Avoid terms specific to the stony cores of fruit such as a peach or avocado.
 - Avoid technical botanical or agricultural terms.
 
-### Example:
+### Illustrative Context
 I only had ten seeds to plant and the birds ate them all.
 

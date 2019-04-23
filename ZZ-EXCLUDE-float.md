@@ -1,7 +1,7 @@
-#float:
-##description:
+# float:
+## Target Sense
 Intransitive verb for object in state of suspension on liquid.
-##example:
+## Illustrative Context
 The leaf is floating on the river.
-##justification:
+## justification:
 Possible candidate for exclusion. Not necessarily a basic semantic concept and many languages may not have a specific term, let alone a specific verb for this.

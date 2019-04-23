@@ -1,6 +1,6 @@
-#where?:
-##description:
+# where?:
+## Target Sense
 Interrogative pronoun. Locative meaning. Static, i.e. not "whither" or "whence".
-##example:
+## Illustrative Context
 Where is the knife?
-##justification:
+## justification:

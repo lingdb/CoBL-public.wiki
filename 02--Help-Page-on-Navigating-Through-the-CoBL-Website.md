@@ -1,4 +1,4 @@
-###Three Main Views
+### Three Main Views
 
 There are three main views for entering data, corresponding to the three coloured icons in the top left of the site, each containing the numeral 1:
 * [1-Meaning, All Languages]
@@ -11,7 +11,7 @@ You can also switch between views by clicking  on:
 * a cognate set link icon, to go to [1-Meaning, All Cognate Sets] view
 
 
-###Switching Entry by Typing in the Page Header Meaning or Language
+### Switching Entry by Typing in the Page Header Meaning or Language
 While remaining within the same view, you can also switch page (not view) by simply clicking on the meaning or language name header for that page, which highlights it, and then typing into it. So for example …
 * In [1-Meaning, All Languages] or [[1-Meaning, All Cognate Sets] view, when on the page for the comparison meaning 'house', click on the name header 'house' and start typing.  As you type, you will see a filtered list of other meanings to choose from. Typing 'sm', for example, lists the four matching entries 'small', 'smell', 'smoke' and 'smooth'. Either click one with the mouse, or just type to complete the meaning you want, and hit enter.  Then wait for the page to reload.
 * In [1-Language, All Meanings] view, when on the page for the language 'Latin', click on the name header 'Latin' and start typing, e.g. 'Greek', to see the list of varieties of Greek. Click one to go to the page for it.

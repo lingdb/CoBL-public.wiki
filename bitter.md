@@ -1,8 +1,8 @@
-#bitter:
-##description:
+# bitter:
+## Target Sense
 Most generic term, typically adjectival, to describe things with an acrid taste.
 Avoid terms specifically meaning "sour".
 Avoid emotional terms.
-##example:
+## Illustrative Context
 The leaves tasted bitter.
-##justification:
+## justification:

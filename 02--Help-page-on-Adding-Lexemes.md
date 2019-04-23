@@ -1,4 +1,4 @@
-###Adding Lexemes
+### Adding Lexemes
 When drawing up a list for a new language, and often when revising lists, it is necessary to add a lexeme for a given comparison meaning. When a lexeme for the comparison meaning already exists in the list, and the lexeme you wish to add has the same root, you can simply click the box for "Orthographic", enter the orthographic form of the new lexeme, and press save. This will happen often with capitalised entries, which are generally not to be trusted, but may sometimes be correct, but should anyway be changed to lower case. If, however, the lexeme you wish to add does **not** have the same root as an existing entry, you should mark the existing, incorrect entry as "Not Swh" (see the wiki page on the ["Not Swh" checkbox](02--Help-Page-on-Basic-Tasks-in-Data-Entry-I)), and then add a new lexeme.  
 
 To add a new lexeme, click the "+" button at the top of the page:

@@ -1,7 +1,7 @@
-## Example
+## Illustrative Context
 He hit the chair with the stick.
 
-## Description
+## Target Sense
 * Most generic and neutral transitive verb for a human agent hitting one object with another object.  
 
 * Beware the polysemy of English 'hit'.  The target sense is *not* that of success in hitting a target, i.e. the target sense is *not* the opposite of 'miss'.  So in German, for example, the form is 'schlagen' and not 'treffen'.

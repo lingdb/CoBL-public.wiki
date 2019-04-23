@@ -8,5 +8,5 @@
 * Avoid specific and often old-fashioned forms for buried human bodies, as in 'here lies' (e.g. Spanish _yacer_).
 
 
-##example:
+## Illustrative Context
 She was lying on the ground.

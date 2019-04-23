@@ -1,5 +1,5 @@
-#ice:
-##description:
+# ice:
+## Target Sense
 Most generic substantive for water in the solid state.
-##example:
-##justification:
+## Illustrative Context
+## justification:

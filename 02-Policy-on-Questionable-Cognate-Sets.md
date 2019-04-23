@@ -1,4 +1,4 @@
-###Split and Link — Don’t Lump!
+### Split and Link — Don’t Lump!
 
 In Indo-European there is often **uncertainty** and/or **disagreement** as to whether particular forms in different branches do or do not go back to a common Proto-Indo European root.  
 

@@ -9,5 +9,5 @@ This is why in English the choice is _wide_, not _broad_.
 * [Avoid intensifying terms](01--Policy-on-Selecting-Lexemes#unmarked--neither-intensive-nor-attenuating),  such as 'vast'.
  
 
-##example:
+## Illustrative Context
 The canyon is wide here, but further down it's narrow.

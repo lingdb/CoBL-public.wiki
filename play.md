@@ -4,7 +4,7 @@
 * Avoid terms that _specifically_ imply competition, rather than non-serious amusement.
 * Avoid the meaning of playing a musical instrument.
 
-##example:
+## Illustrative Context
 They are playing a game outside.
 
 

@@ -1,9 +1,9 @@
-#what?:
-##description:
+# what?:
+## Target Sense
 Interrogative (not relative) pronoun, referring to an inanimate object; syntactically should be able to occupy the position of direct object. (Kassian et al. 2010)
 Possible differences between regular and copular verbs.
 Languages with nominative-accusative marking may make a distinction between subject and direct object for this meaning (Armenian z- prefix)
-##example:
+## Illustrative Context
 What are you eating?
-##justification:
+## justification:
 Kassian et al. (2010)

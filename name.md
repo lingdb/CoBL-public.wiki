@@ -1,6 +1,6 @@
-#name:
-##description:
+# name:
+## Target Sense
 Most generic substantive designating a particular person. Avoid terms specific to given or inherited names.
-##example:
+## Illustrative Context
 What is your name?
-##justification:
+## justification:

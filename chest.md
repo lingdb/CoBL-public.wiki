@@ -1,5 +1,5 @@
-#chest:
-##description:
+# chest:
+## Target Sense
 The part of the human body between the shoulders and the diaphragm/upper belly (as seen from the front side, but also referring to within the rib-cage, not just in front of it -- see below).  
 
 Effectively this corresponds to the thorax in medical terminology, but following CoBL policy, certainly do not choose such technical medical terms. Follow the basic, default register instead, i.e. English 'chest', and definitely not 'thorax'.
@@ -17,7 +17,7 @@ As other examples, the French lexeme to select here is 'poitrine' (not 'sein'), 
 Also avoid figurative uses, senses such as English 'bosom', and euphemistic ones.
 
 
-##example:
+## Illustrative Context
 His wore a medal on his chest.
 
-##justification:
+## justification:

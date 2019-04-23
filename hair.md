@@ -4,6 +4,6 @@
 * Avoid terms for specific kinds of hair:  long hair, grey hair, blonde hair, curly hair, types of hairstyle, etc..
 * No technical, medical terms, if different.
 
-##example:
+## Illustrative Context
 She pulled his hair. 
 

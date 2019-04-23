@@ -1,6 +1,6 @@
-#mother:
-##description:
+# mother:
+## Target Sense
 Most basic term for the biological mother. Avoid familiar, affectionate or baby-talk lexemes.
-##example:
+## Illustrative Context
 Everyone has a father and a mother.
-##justification:
+## justification:

@@ -14,5 +14,5 @@
 * [Avoid technical and scientific terms](https://github.com/lingdb/CoBL-public/wiki/01--Policy-on-Selecting-Lexemes#unmarked-default-register-of-everyday-speech):  e.g. _combust_.  
 
 
-##example:
+## Illustrative Context
 The wood is burning in the fire.

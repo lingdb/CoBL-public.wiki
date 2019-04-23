@@ -1,6 +1,6 @@
-#snake:
-##description:
+# snake:
+## Target Sense
 Most generic term for a reptile of the suborder Serpentes.
-##example:
+## Illustrative Context
 He jumped when he saw the snake.
-##justification:
+## justification:

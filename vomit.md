@@ -1,4 +1,4 @@
-## Example
+## Illustrative Context
 He ate something bad and vomited.
 
 ## Target Sense

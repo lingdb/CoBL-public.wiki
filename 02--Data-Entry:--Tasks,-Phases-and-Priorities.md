@@ -1,11 +1,11 @@
-##Data Entry:  Tasks, Phases and Priorities
+## Data Entry:  Tasks, Phases and Priorities
 
 The description of phases and priorities that follows applies to the major data entry pahse for the CoBL project in the summer of 2016.  This guidance page will be expanded upon very shortly.
 
 The data that need to be entered for a language come in multiple forms.  The urgency and priority varies by these different types of data.
 
 
-###Phase 1: Setting Up Your Language:  Existing or New? 
+### Phase 1: Setting Up Your Language:  Existing or New? 
 
 There are three different scenarios for entering data on a language.  The data entry task can vary enormously in how much time it demands, depending on which case of the three it is.
 * An **entirely new language**, not close to any other language already in the database, and for which no lexeme entries yet exist.  Normally a new language will be created for you by the CoBL administrators, with blank records pre-created for each of the comparison meanings.
@@ -17,7 +17,7 @@ The first data to fill in are the **language reference data**.  Entered in throu
 For **historical ('non-modern') languages**, there are additional important data to enter, especially on time-depth specification.  This too needs to be done in co-ordination with the CoBL administrators.
 
 
-###Phase 2:  Lexeme Data Entry:  Primary Language Data
+### Phase 2:  Lexeme Data Entry:  Primary Language Data
 
 Each language should have a **single lexeme entry record** for each of the meanings in our Jena 200 reference list. 
 
@@ -34,7 +34,7 @@ The only exceptions to the rule that there should be one (and only one) lexeme p
 * _Very exceptionally_, it may be impossible to choose between two equally good candidate lexemes for a single meaning, but this is much rarer than most people presume, given our strict [guidelines on choosing a lexeme](01--Policy-on-Selecting-Lexemes).  In English, for example, this happens only once in our list, for _broad_ and _wide_.
 
 
-###Phase 3:  Lexeme Data Entry:  Referencing and Citation Data
+### Phase 3:  Lexeme Data Entry:  Referencing and Citation Data
 It is not indispensable to enter referencing and citation data at this stage, since you as our expert author on your language are yourself an author reference (we are preparing a system of citation URLs for this).  
 Nonetheless, it is of course highly desirable to provide other users with data on cross-references and web-links that are as rich as possible.
 
@@ -45,7 +45,7 @@ Until that date, one system that currently already is operational, and very fast
 If you wish to create such links for all of individual lexeme entries in your language -- and we strongly encourage this wherever possible -- please contact the CoBL administrators to set up this feature for your language.  More help data on this will appear here shortly.
 
 
-###Phase 4:  Cognacy Data Entry
+### Phase 4:  Cognacy Data Entry
 
 Cognacy data are absolutely fundamental to the whole utility of this database, so are also essential.  However, this is not necessarily the task of the language data entry specialist.  The CoBL administrators will consult with you on this.
 

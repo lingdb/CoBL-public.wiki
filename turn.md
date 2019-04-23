@@ -1,4 +1,4 @@
-##description:
+## Target Sense
 Most generic transitive verb used for moving an object with the result that its orientation changes (relative to some reference point).  
 
 - Select the most general term:  avoid alternatives or derivatives (e.g. English phrasal verbs) with more specific meanings such as 'turn over', 'turn around', 'turn towards', 'orient', although these may often have similar stems - select only the default, most general term. 
@@ -14,5 +14,5 @@ Most generic transitive verb used for moving an object with the result that its 
 - Avoid specifically torsional movement, e.g. "twist".
 
 
-##example:
+## Illustrative Context
 It was heavy so it was hard to turn it.

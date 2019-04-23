@@ -4,5 +4,5 @@
 
 * See also the CoBL definition of the meaning (stand)[https://github.com/lingdb/CoBL-public/wiki/stand].
 
-##example:
+## Illustrative Context
 He is sitting over there.

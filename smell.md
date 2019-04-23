@@ -7,5 +7,5 @@ Example:  _I (can) smell smoke._
 
 Many languages do not have a specific verb distinct from perceiving odours only through the nose, as distinct to perceiving by taste, touch, and so on -- they use a more general 'sense' verb instead.  In such languages, just select that more generic lexeme if it also covers the target sense here, as per the [general CoBL policy](https://github.com/lingdb/CoBL-public/wiki/01--Policy-on-Selecting-Lexemes#the-most-general-lexeme-in-our-target-sense).
 
-##example:
+## Illustrative Context
 I (can) smell smoke.

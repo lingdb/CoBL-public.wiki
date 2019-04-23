@@ -1,6 +1,6 @@
-#shadow:
-##description:
+# shadow:
+## Target Sense
 Term for the area of darkness caused by the human body blocking out the light of the sun.
-##example:
+## Illustrative Context
 He could see his shadow on the ground.
-##justification:
+## justification:

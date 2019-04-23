@@ -1,8 +1,8 @@
-#when?:
-##description:
+# when?:
+## Target Sense
 Temporal, punctual not durative, interrogative.
 Most generic form, avoiding eliciting terms specifically for e.g. "at what hour?"
-##example:
+## Illustrative Context
 When will we meet again?
-##justification:
+## justification:
 Specific terms for "at what hour " in some languages, e.g. Italian.

@@ -1,7 +1,7 @@
-#black:
-##description:
+# black:
+## Target Sense
 The natural colour of charcoal.
 Avoid terms meaning "dark" or "dirty".
-##example:
+## Illustrative Context
 Charcoal is black.
-##justification:
+## justification:

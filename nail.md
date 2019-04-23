@@ -9,5 +9,5 @@
 
 * Swadesh lists sometimes vacillated between 'nail' of a human and '[claw](https://github.com/lingdb/CoBL-public/wiki/claw)' of an animal, but CoBL distinguishes these as separate entries.  In your language, the same lexeme may be the same for both of these CoBL meanings (a co-lexification).  This is not necessarily a problem, and you should certainly not specifically seek out two different terms to distinguish the two.  If both CoBL meanings 'nail' and '[claw](https://github.com/lingdb/CoBL-public/wiki/claw)' fall within the usage of a single basic lexeme in your language, it is fine to enter that lexeme for both CoBL meanings, as per our [standard policy](https://github.com/lingdb/CoBL-public/wiki/01--Policy-on-Selecting-Lexemes#what-is-your-task-for-cobl) to enter the single most general, basic and default  lexeme in your language that also naturally includes in its scope the CoBL target sense.  See also the entry on the CoBL meaning [claw](https://github.com/lingdb/CoBL-public/wiki/claw).
 
-## Example
+## Illustrative Context
 He had very long nails on his fingers.

@@ -1,4 +1,4 @@
-##Orthography, Transliteration and Transcriptions
+## Orthography, Transliteration and Transcriptions
 
 In CoBL, each lexeme in each language should be represented on up to four levels :
 - In the normal, original **orthography** for that language, e.g. Cyrillic or Devanāgarī.
@@ -10,7 +10,7 @@ As an example of the four levels for a single language, see:
 http://www.cobl.info/language/AncientGreek/wordlist/Jena200/ 
 
 
-###Which Script and Symbols?  Local Conventions vs. Universal Standards
+### Which Script and Symbols?  Local Conventions vs. Universal Standards
 
 In orthography, transliteration and transcription, CoBL faces some contrasting imperatives.  We need to respect already long-established conventions specific to a given language and how it is represented.  But we also need to make the database public, so that it can be interpreted and analysed by all, in consistent ways.  
 The best balance between local conventions and universal standards is different, then, on each of our four representation levels:
@@ -20,19 +20,19 @@ The best balance between local conventions and universal standards is different,
 * On the **phoneTic** transcriptions should use only, and strictly, the symbols of the IPA, in Unicode, not any idiosyncratic language-or region-specific conventions. 
 
 
-###Which Citation Form?
+### Which Citation Form?
 * Please use the citation form most consistent with that used in most other languages.  So in Latin, for example, verbs are given not in the first person singular, even though that is traditional in Latin dictionaries, but in the infinitive, for consistency with most other languages.
 * Please do not add extra free (unbound) morphemes that are extraneous to the root, just because they are often used in citation forms.  For example, in English verbs are _not_ to be cited with preceding 'to', i.e. 'see', not 'to see'.  CoBL is fundamentally about root cognacy, and about lexicon, not the grammar of whether the infinitive form in most contexts requires a supporting other free morpheme like 'to'. Note that no normal dictionary of English cites all verbs under 'to …'. CoBL should not do so either.
 
 
-###Lower Case -- and Beware Upper Case Entries
+### Lower Case -- and Beware Upper Case Entries
 
 All orthographic entries should be given in lower case. If there are already some entries for your language given in upper case, then they must be corrected to lower case. The only cases where words should be allowed with an initial upper case letter are those where the standard orthography for that language requires it, i.e. on nouns in German.  So German _Haus_ but English _house_.
 
 Entries in upper case should also ring alarm bells: these are very old, legacy and often very unreliable entries. Pease pay special attention to these entries, to consider whether they are really the appropriate lexemes. You should have no hesitation in [excluding](02--Help-Page-on-Basic-Tasks-in-Data-Entry#deleting-a-lexeme-entry) or correcting them as necessary.  Do not consider that as existing entries they need to be kept!
 
 
-###Orthography
+### Orthography
 
 CoBL aims to represent and be in line with the leading scholarship on each of the languages covered.  Often, specialists in particular languages have their own conventions for spelling, transliterating and transcribing individual languages. These differ from script to script, and language to language.  Ancient languages, of course, often had their own dedicated but also idiosyncratic scripts.  
 
@@ -41,13 +41,13 @@ The main, orthographic entry for a lexeme is thus always to be given in whicheve
 Where there are competing alternatives, the general preference is for the more modern one, and the one more compatible with orthographies for other languages, especially if closely related.
 
 
-###Transliteration  \(into Roman script)
+### Transliteration  \(into Roman script)
 
 CoBL is a very broad comparative database, spanning languages that use a multitude of scripts, including ancient inscriptions.  Very few viewers of the website are likely to be highly familiar with all of them.  So for any language whose orthography is given in a non-Roman script, we also need a **transliteration into Roman script**. 
  
 There can be competing approaches for a single language, e.g. for transliterating Russian into Roman script.  In such cases, the expert for that language should choose the most widely used and respected.  This will often be the most recent alternative, and an ISO system.  If in doubt, contact the CoBL administrators.
 
-###PhoneMic Transcription 
+### PhoneMic Transcription 
 
 The CoBL database will also be used for qualitative and quantitative searches and analyses in both phonetics and phonology, e.g. to find all tokens in all languages of a particularly sound, or sound sequence.  That is why we also ultimately need both phonemic and (major allophone) phonetic transcriptions of all lexeme entries.  It is also why transcriptions on both levels need to be as consistent and standardised as possible. 
 
@@ -58,7 +58,7 @@ So for example, in Standard British English, the phoneme often represented /r/ i
 
 On CoBL’s precise and strict usage of IPA, see the next section below. 
 
-###PhoneTic Transcription
+### PhoneTic Transcription
 
 Obviously, **phoneTic transcriptions** need to be in symbols of the [International Phonetic Alphabet](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet), and **IPA only, nothing else**.  
 

@@ -1,6 +1,6 @@
-#hunt:
-##description:
+# hunt:
+## Target Sense
 Most generic transitive verb for a human chasing an animal with the intention of catching (and usually killing) it.
-##example:
+## Illustrative Context
 He is hunting animals in the forest.
-##justification:
+## justification:

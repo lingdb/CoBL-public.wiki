@@ -8,4 +8,4 @@ The normal, default first person plural pronoun _we_.
 * If your language contrasts inclusive/exclusive _we_, then use a generic cover term if available, but if not, enter the inclusive form.
 * Avoid dual forms if different.* Default register:  avoid honorific forms.  
 
-##example:
+## Illustrative Context

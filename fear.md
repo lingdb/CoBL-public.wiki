@@ -12,7 +12,7 @@ Note that the English lexeme 'fear' is for most speakers now a somewhat formal, 
 - Irish has _be_ with non-canonical subject marking + noun.
 
 
-##example:
+## Illustrative Context
 While the dog was here, I was scared.
 
 

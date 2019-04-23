@@ -1,6 +1,6 @@
-#freeze:
-##description:
+# freeze:
+## Target Sense
 Intransitive verb for the lowering of water to zero degrees celsius.
-##example:
+## Illustrative Context
 When water freezes, it becomes ice. 
-##justification:
+## justification:
