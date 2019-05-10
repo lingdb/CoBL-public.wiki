@@ -1,7 +1,7 @@
-## Illustrative Context
+### Illustrative Context
 _She was thirsty, so she drank some **water**._
 
-## Target Sense
+### Target Sense
 * The most generic, basic and default noun for _water_.
 * In many languages this will be the same term as used in the traditional Classical concept of the four ‘elements’, i.e. _water_ as opposed to _earth_, _air_ and _fire_.
 * Avoid terms that refer specifically to either fresh or salt water (e.g. _brine_).
