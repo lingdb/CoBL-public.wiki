@@ -1,3 +1,7 @@
+### Illustrative Context 
+__
+
+### Target Sense
 * General CoBL policy is to favour basic, default terms, rather than technical, scientific ones (from biology in this case).  So although technically, in biological classification, _ants_ and _termites_ are quite distinct families, what matters to CoBL is that popular usage often does not distinguish them in practice (and focuses instead on their similar form and behaviour as colony insects).  
 * So for this CoBL meaning too, please as usual provide the most default term in your language:
 - If the default term covers both ants and termites, then select that term.  This is effectively the case in English, for example, where most speakers take _ant_ as a hypernym, and _termite_ as a hyponym within it (irrespective of the techincal, biolgical classification).  So the correct CoBL term in English is indeed _ant_.  Many European languages are similar in this respect.
