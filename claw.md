@@ -6,7 +6,7 @@ The most generic term for the sharp, pointed, curved and horny body-part at the 
 
 * However, if your language does have a (common register) distinction between the largely flat, protective covering _nail_ on human fingers, versus the curved, pointed _claw_ on the toes of an animal like a cat, then select the latter, in contrast to your entry for '[nail](https://github.com/lingdb/CoBL-public/wiki/nail)'.  
 
-* In some languages, the basic word actually tends to be used more (or even exclusively) in the plural, e.g. Spanish _garras_, even to an extent English _claws_ itself.  If distinctly more natural in your language, simply enter the plural form.  (The key interest in CoBL is in the cognacy status of the root in the target meaning, not in morphology of singular vs. plural.)  
+* In some languages, the basic word actually tends to be used more (or even exclusively) in the plural, e.g. Spanish _garras_, even to an extent English _claws_ itself.  If distinctly more natural in your language, simply enter the plural form.  (The key interest in IE-CoR is in the cognacy status of the root in the target meaning, not in morphology of singular vs. plural.)  
 
  
 ## Illustrative Context

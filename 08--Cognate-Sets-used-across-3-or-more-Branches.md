@@ -1,6 +1,6 @@
 ## This Cognate Set List:  What is it for?  
 
-This wiki page is linked to [CoBL issue 236](https://github.com/lingdb/CoBL-public/issues/236)
+This wiki page is linked to [IE-CoR issue 236](https://github.com/lingdb/CoBL-public/issues/236)
 
 The list on this page is derived from the Task 1 statistics file, which listed all cognate sets (120 in total) which included lexemes from at least three branches ('3+x'), and which before the revision process had not yet had a root form entered.  This page now shows the stage of completion of revising those 120 cases, and entering a root form.  
 
@@ -9,7 +9,7 @@ There is a separate list based on the Task 2 statistics file, for all cognate se
 For both lists, there is in fact a rather unhelpful complication that the original statistics were calculated for 'branch' as any clade level, when it would have been better to calculate them only for clade level 0.  That way, what are here called 'inner-Germanic', 'inner-Celtic', and so on, would not have got through into these statistics anyway.  We will shortly redo the counts to reflect this.  
 
 
-## Total: 120 cognate sets with lexemes from three or more CoBL clades
+## Total: 120 cognate sets with lexemes from three or more IE-CoR clades
   
 ### Cognate set ID: [169](http://www.cobl.info/cognate/169/)   
 meaning: "with"   

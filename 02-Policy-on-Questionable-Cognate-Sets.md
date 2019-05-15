@@ -9,7 +9,7 @@ e.g. BAD www.cobl.info/cognate/3299
 
 There are also cases where one scholar has made a **tentative** proposal that two given (sets of) forms might go back to a common Proto-Indo European root, but it has simply not been widely discussed or adopted at all.  
 
-In both these cases, CoBL policy is not to just combine or keep split based only on a personal perception of what is the majority, leading or most respected view.  **By default, CoBL policy is:  “keep split, do not lump together”.**  
+In both these cases, IE-CoR policy is not to just combine or keep split based only on a personal perception of what is the majority, leading or most respected view.  **By default, IE-CoR policy is:  “keep split, do not lump together”.**  
 
 In the above examples, then, the forms should not all be brought together into a single cognate set.  On the contrary, they need to be kept apart as separate cognate sets (one for Anatolian, another for Tocharian), although cross-linked to each other by a `Proposed Cognacy Link`(see below).  
 

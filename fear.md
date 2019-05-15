@@ -1,4 +1,4 @@
-Note that the English lexeme 'fear' is for most speakers now a somewhat formal, old usage.  So on those grounds, by the CoBL policy on register, the lexeme selected in English is (the more default register) 'be afraid' or 'be scared', depending on variety.
+Note that the English lexeme 'fear' is for most speakers now a somewhat formal, old usage.  So on those grounds, by the IE-CoR policy on register, the lexeme selected in English is (the more default register) 'be afraid' or 'be scared', depending on variety.
 
 ## Illustrative Context
 While the dog was here, I was scared.

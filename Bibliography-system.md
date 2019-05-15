@@ -1,5 +1,5 @@
-# CoBL's sources list
-The sources used in the CoBL database are displayed in a table on http://cobl.info/sources/. By clicking on the heading in the table head you can sort the entries, by entering a string in the text field below you can filter the list.
+# IE-CoR's sources list
+The sources used in the IE-CoR database are displayed in a table on http://cobl.info/sources/. By clicking on the heading in the table head you can sort the entries, by entering a string in the text field below you can filter the list.
 Besides the bibliographical data every entry has the following features:
 - the ![“More”](https://cloud.githubusercontent.com/assets/2664162/21316397/cbacb00a-c600-11e6-9531-ee9dfc824418.png) button displays the full citation of the source
 - three clickable counters for:

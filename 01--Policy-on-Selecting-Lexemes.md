@@ -1,12 +1,12 @@
-## Which Lexeme to Choose for a CoBL Comparison Meaning?
+## Which Lexeme to Choose for a IE-CoR Comparison Meaning?
 ### Only One Lexeme Per Meaning — Not Several
-CoBL is a strict comparative database.  It must ensure consistency across all languages covered.  This means consistent above all in the same number of lexemes entered for each language:  **only one lexeme per meaning**.  
+IE-CoR is a strict comparative database.  It must ensure consistency across all languages covered.  This means consistent above all in the same number of lexemes entered for each language:  **only one lexeme per meaning**.  
 
-* **No ‘synonym collecting’!**  CoBL is not a dictionary or thesaurus.  It does not remotely aspire to represent the full lexical wealth of your language in 200 or so broad semantic fields;  that is not our task.  So please do not enter (near) ‘synonyms’ —- that is exactly the opposite of what we need from you.  
-* **No ‘cognate fishing’!**  CoBL is also not a bank of all known cognate forms across Indo-European.  It has no aspiration to cover the full attestation of any particular cognate across Indo-European.  Unlike in many Indo-European reference works, in CoBL the common standard of comparison for selecting corresponding lexemes in different languages is not cognacy, but meaning — indeed our very specific CoBL comparison meanings.  Yes, cognates are relevant to CoBL , but only where they survive in exactly the same very specific CoBL meanings.
+* **No ‘synonym collecting’!**  IE-CoR is not a dictionary or thesaurus.  It does not remotely aspire to represent the full lexical wealth of your language in 200 or so broad semantic fields;  that is not our task.  So please do not enter (near) ‘synonyms’ —- that is exactly the opposite of what we need from you.  
+* **No ‘cognate fishing’!**  IE-CoR is also not a bank of all known cognate forms across Indo-European.  It has no aspiration to cover the full attestation of any particular cognate across Indo-European.  Unlike in many Indo-European reference works, in IE-CoR the common standard of comparison for selecting corresponding lexemes in different languages is not cognacy, but meaning — indeed our very specific IE-CoR comparison meanings.  Yes, cognates are relevant to IE-CoR , but only where they survive in exactly the same very specific IE-CoR meanings.
 
 
-### What is CoBL?  Why Only One Lexeme Per Meaning?
+### What is IE-CoR?  Why Only One Lexeme Per Meaning?
 Obviously, any basic vocabulary list can only ever aspire to represent a sample, just a very small fraction of any language’s lexicon.  The aspiration is certainly not to try to extract, from any one meaning, as broad a coverage as possible of that semantic field in that language.  On the contrary, the imperative is cross-linguistic consistency.  
 
 Consistency in the number of lexemes entered per language means:  only one per meaning.  This is the only workable target.  If a specialist for one language adopts a looser approach to allowing synonyms than specialists for other languages, then that already over-generates (often artificial) differences between those languages, and subjective inconsistencies in the data.  This biases and distorts the data both for quantitative and many qualitative analyses.  
@@ -14,12 +14,12 @@ Consistency in the number of lexemes entered per language means:  only one per m
 (There are only _very_ few exceptional cases, in very specific circumstances, where it might be justifiable to enter more than one lexeme per meaning -- see below.)  
 
 
-### CoBL Comparison Meanings -- Defined in Detail, Please Check!
-So CoBL comparison meanings need to be as unambiguous and as universally identifiable as possible.  This is why our comparison meanings are strictly defined in specific and narrow terms, to ensure that they are less vague and open to interpretation.  The definitions of many CoBL comparison meanings explicitly set out which senses are _not_ the target sense, to help exclude other candidate lexemes that might initially come to mind.  
+### IE-CoR Comparison Meanings -- Defined in Detail, Please Check!
+So IE-CoR comparison meanings need to be as unambiguous and as universally identifiable as possible.  This is why our comparison meanings are strictly defined in specific and narrow terms, to ensure that they are less vague and open to interpretation.  The definitions of many IE-CoR comparison meanings explicitly set out which senses are _not_ the target sense, to help exclude other candidate lexemes that might initially come to mind.  
 
 If you are in any doubt about which term to choose, just click on the link to the definition page and it should very quickly make your selection much easier and faster.  As one example meaning definition, see:  [fat](https://github.com/lingdb/CoBL-public/wiki/fat).  
 
-### What is Your Task for CoBL?
+### What is Your Task for IE-CoR?
 You should perceive of your task as follows:  
 
 * NOT:  “Enter all and any words you can think of in your language that fall into some vague, broad semantic category like ‘fight’, ‘burn’, etc..”  
@@ -28,9 +28,9 @@ You should perceive of your task as follows:
 
 * NOT:  “Enter all and any lexemes that are good Indo-European cognates with the lexemes in other languages.”  
 
-* DO:  Focus on the narrow target sense specified in the CoBL definition of each comparison meaning.
+* DO:  Focus on the narrow target sense specified in the IE-CoR definition of each comparison meaning.
 
-Enter the single most general, basic and default (register) lexeme in your language that also naturally includes in its scope that CoBL target sense.
+Enter the single most general, basic and default (register) lexeme in your language that also naturally includes in its scope that IE-CoR target sense.
 
 Check the example sentence context provided there: e.g. under [burn](https://github.com/lingdb/CoBL-public/wiki/burn), the context "the wood is burning in the fire".  
 
@@ -51,7 +51,7 @@ The lexeme to choose will be the most general term that also naturally includes 
 
 As an example, the Swadesh comparison meaning BURN is to be taken in the narrow target sense of ‘combust’, i.e. the process of change from being not burnt to being burnt.  But this does not mean that the lexeme to choose in English is _combust_ itself, because that is not a general word, but a technical one.  The lexeme _burn_, meanwhile, is much more general, and among its specific senses includes that of ‘combust’.  It is the main, basic lexeme to select for English.
 
-Many of our meaning definitions include lists of particular specific senses to "avoid" in selecting your lexeme.   Be careful not to misinterpret this.  If there is an obvious most basic, general lexeme that fits the narrow CoBL definition, then select it.  It is not a problem if that lexeme _also, additionally_ happens to cover some of the other senses that are not targeted for CoBL, that does not undermine the basic lexeme's appropriateness.  The 'avoid' instructions mean that you should avoid other terms that are too narrow, and specifically and explicitly refer to any of the non-targeted senses.
+Many of our meaning definitions include lists of particular specific senses to "avoid" in selecting your lexeme.   Be careful not to misinterpret this.  If there is an obvious most basic, general lexeme that fits the narrow IE-CoR definition, then select it.  It is not a problem if that lexeme _also, additionally_ happens to cover some of the other senses that are not targeted for IE-CoR, that does not undermine the basic lexeme's appropriateness.  The 'avoid' instructions mean that you should avoid other terms that are too narrow, and specifically and explicitly refer to any of the non-targeted senses.
 
 ## Unmarked Lexemes
 The lexeme chosen should be a usual default, unmarked term;  more marked terms are *not* to be selected.  Even in cases of very near synonyms, like English _small_ and _little_, or _big_ and _large_, the first of each pair is more unmarked, the second more marked.  

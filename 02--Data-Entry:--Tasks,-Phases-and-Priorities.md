@@ -1,6 +1,6 @@
 ## Data Entry:  Tasks, Phases and Priorities
 
-The description of phases and priorities that follows applies to the major data entry pahse for the CoBL project in the summer of 2016.  This guidance page will be expanded upon very shortly.
+The description of phases and priorities that follows applies to the major data entry pahse for the IE-CoR project in the summer of 2016.  This guidance page will be expanded upon very shortly.
 
 The data that need to be entered for a language come in multiple forms.  The urgency and priority varies by these different types of data.
 
@@ -8,13 +8,13 @@ The data that need to be entered for a language come in multiple forms.  The urg
 ### Phase 1: Setting Up Your Language:  Existing or New? 
 
 There are three different scenarios for entering data on a language.  The data entry task can vary enormously in how much time it demands, depending on which case of the three it is.
-* An **entirely new language**, not close to any other language already in the database, and for which no lexeme entries yet exist.  Normally a new language will be created for you by the CoBL administrators, with blank records pre-created for each of the comparison meanings.
-* A **new language**, but one so close to an existing language in the database that it is much more efficient not to create just blank records, but to **clone** the closest existing language, and then simply alter any entries which are different for the new language. Again, cloning is done by the CoBL administrators.
+* An **entirely new language**, not close to any other language already in the database, and for which no lexeme entries yet exist.  Normally a new language will be created for you by the IE-CoR administrators, with blank records pre-created for each of the comparison meanings.
+* A **new language**, but one so close to an existing language in the database that it is much more efficient not to create just blank records, but to **clone** the closest existing language, and then simply alter any entries which are different for the new language. Again, cloning is done by the IE-CoR administrators.
 * An **existing language**, with most or all data already filled in, but which are often highly inaccurate and problematic, and may need **very thorough revision**, especially to remove excessive synonym lexemes, more than one per comparison meaning.
 
-The first data to fill in are the **language reference data**.  Entered in through the [Languages Reference Table](http://www.cobl.info/languagelist/Current/), particularly the link to the separate metadata entry page for that language.  This is only to be done in direct co-ordination with the CoBL administrators, Cormac Anderson and Paul Heggarty.
+The first data to fill in are the **language reference data**.  Entered in through the [Languages Reference Table](http://www.cobl.info/languagelist/Current/), particularly the link to the separate metadata entry page for that language.  This is only to be done in direct co-ordination with the IE-CoR administrators, Cormac Anderson and Paul Heggarty.
 
-For **historical ('non-modern') languages**, there are additional important data to enter, especially on time-depth specification.  This too needs to be done in co-ordination with the CoBL administrators.
+For **historical ('non-modern') languages**, there are additional important data to enter, especially on time-depth specification.  This too needs to be done in co-ordination with the IE-CoR administrators.
 
 
 ### Phase 2:  Lexeme Data Entry:  Primary Language Data
@@ -42,12 +42,12 @@ Our full citation system is still being completely revised and updated, to make 
 
 Until that date, one system that currently already is operational, and very fast, is the system to link to established and reliable online reference works for individual languages. Click on the link icons immediately in front of most lexeme entries for [Latin](http://www.cobl.info/language/Latin) or [Ancient Greek](http://www.cobl.info/language/AncientGreek), for example.
 
-If you wish to create such links for all of individual lexeme entries in your language -- and we strongly encourage this wherever possible -- please contact the CoBL administrators to set up this feature for your language.  More help data on this will appear here shortly.
+If you wish to create such links for all of individual lexeme entries in your language -- and we strongly encourage this wherever possible -- please contact the IE-CoR administrators to set up this feature for your language.  More help data on this will appear here shortly.
 
 
 ### Phase 4:  Cognacy Data Entry
 
-Cognacy data are absolutely fundamental to the whole utility of this database, so are also essential.  However, this is not necessarily the task of the language data entry specialist.  The CoBL administrators will consult with you on this.
+Cognacy data are absolutely fundamental to the whole utility of this database, so are also essential.  However, this is not necessarily the task of the language data entry specialist.  The IE-CoR administrators will consult with you on this.
 
 Currently, this task is most efficiently done by working on the cognacy judgements for multiple closely related languages together, rather than a single language at a time, and in the [1-Meaning, All Cognate Sets] table.  
 

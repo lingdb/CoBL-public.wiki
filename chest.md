@@ -2,7 +2,7 @@
 ## Target Sense
 The part of the human body between the shoulders and the diaphragm/upper belly (as seen from the front side, but also referring to within the rib-cage, not just in front of it -- see below).  
 
-Effectively this corresponds to the thorax in medical terminology, but following CoBL policy, certainly do not choose such technical medical terms. Follow the basic, default register instead, i.e. English 'chest', and definitely not 'thorax'.
+Effectively this corresponds to the thorax in medical terminology, but following IE-CoR policy, certainly do not choose such technical medical terms. Follow the basic, default register instead, i.e. English 'chest', and definitely not 'thorax'.
 
 Use the general term for this part of the body, e.g. English 'chest', not terms for the female breasts specifically. It should be general _also_ in being able to refer to the part of the body _within_ the rib cage, not just in front of it.  
 

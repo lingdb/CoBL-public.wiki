@@ -1,2 +1,2 @@
-For queries about CoBL, contact:
+For queries about IE-CoR, contact:
 anderson [ AT ] shh.mpg.de

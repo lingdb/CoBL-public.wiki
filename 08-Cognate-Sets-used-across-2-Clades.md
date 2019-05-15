@@ -1,11 +1,11 @@
 ## This Cognate Set List: What is it for?
 
-This wiki page is linked to CoBL issue 236.
+This wiki page is linked to IE-CoR issue 236.
 
 The list on this page is originally derived from the Task 2 statistics file called "Cognate sets with 2 branches.txt", but now based on the new statistics "2.txt" (cf. [Jakob's entry from 2016-08-09](https://github.com/lingdb/CoBL-public/issues/236#issuecomment-238502264) which listed all cognate sets which included lexemes from exactly two clades, and which before the revision process had not yet had a root form entered. This page now shows the stage of completion of revising those 64 cases, and entering a root form.
 
 
-## Total: 64/54 cognate sets with lexemes from exactly two CoBL clades
+## Total: 64/54 cognate sets with lexemes from exactly two IE-CoR clades
 
 ### Cognate set id: [2721](http://www.cobl.info/cognate/2721/)
 meaning: "how"

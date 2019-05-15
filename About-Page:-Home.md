@@ -16,7 +16,7 @@ CoR is tailored for qualitative as well as quantitative research purposes, and i
 
 ### IE-CoR:  for the **I**ndo-**E**uropean Language Family
 
-CoBL is a database structure model that can be extended to any language family.  It is applied first to the Indo-European language family, as IE-CoR, to replace and supersede the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084) -- as used in high-profile articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
+IE-CoR is a database structure model that can be extended to any language family.  It is applied first to the Indo-European language family, as IE-CoR, to replace and supersede the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084) -- as used in high-profile articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
 
 Data are compiled through the CoR data-entry website, by a consortium of branch experts across Indo-European, working together with cross-family cognacy specialists to assign cognate sets and sub-sets.  As languages are revised and entered, all branch experts will be identified in the ‘Authors’ section of the IE-CoR website, both primary authors and cross-validators.
 

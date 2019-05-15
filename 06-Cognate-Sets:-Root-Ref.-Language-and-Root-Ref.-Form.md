@@ -1,6 +1,6 @@
 Cognate sets need to be easily identifiable to all users:  language specialists, branch specialists, cognacy specialists. This is what the `Root Ref. Language` and `Root Ref. Form` fields are for.   
 
-CoBL follows a top-down approach:  that is, for any cognate set, if you _can_ identify the root all the way back to PIE, then please do so, and put the branch-specific derivations in the notes. (This approach will also help retrieve cognate sets that hold across meanings, in a later phase of the CoBL project.)
+IE-CoR follows a top-down approach:  that is, for any cognate set, if you _can_ identify the root all the way back to PIE, then please do so, and put the branch-specific derivations in the notes. (This approach will also help retrieve cognate sets that hold across meanings, in a later phase of the IE-CoR project.)
 
 For more details on this top-down policy, see https://github.com/lingdb/CoBL/issues/149, but do check the whole discussion there, not just the start!
 

@@ -3,7 +3,7 @@
 All changes to the database need to be explicitly saved using the red 'Save' button at the top right of the page -- you may need to scroll right back up to the top of the page to see it. 
 So long as you don’t change page view, then you can of course make a whole set of changes to a single page view.  Clicking 'Save' at the end will save all changes made to that page.
 
-![CoBL Help Pages - Not Swadesh Term](https://cloud.githubusercontent.com/assets/8819910/17025823/f10de482-4f5d-11e6-93d1-fa86063989a0.png)
+![IE-CoR Help Pages - Not Swadesh Term](https://cloud.githubusercontent.com/assets/8819910/17025823/f10de482-4f5d-11e6-93d1-fa86063989a0.png)
 
 
 ### Deleting a Lexeme Entry?
@@ -12,7 +12,7 @@ In fact, you should not normally have to actually _delete_ a lexeme entry row.  
 
 Let's take a ficticious English example where the list had been badly prepared by someone far too enthusiastic, and entered not just the lexeme _kill_ (correct), but also excessive 'synonyms' _murder_, _slay_, _execute_ (all wrong, as not the basic Swadesh term, according to our guidelines).
 
-The last three are to be removed, but to do so all you need do is **click the check box in the column titled 'Not Swh'**, which stands for 'Not Swadesh term', i.e. this lexeme is not the exact meaning match for the comparison meaning that CoBL is targeting.  (For the full definition of any target meaning, click on the link icon next to the meaning.)  
+The last three are to be removed, but to do so all you need do is **click the check box in the column titled 'Not Swh'**, which stands for 'Not Swadesh term', i.e. this lexeme is not the exact meaning match for the comparison meaning that IE-CoR is targeting.  (For the full definition of any target meaning, click on the link icon next to the meaning.)  
 
 Clicking will not automatically delete the row, because each change to the database needs to be explicitly saved using the red 'Save' button at the top right of the page (you may need to scroll right back up to the top of the page to see it).  
 
