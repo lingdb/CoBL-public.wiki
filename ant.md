@@ -1,5 +1,5 @@
 ### Illustrative Context 
-__
+_There's an **ant** climbing up your leg._
 
 ### Target Sense
 * General CoBL policy is to favour basic, default terms, rather than technical, scientific ones (from biology in this case).  So although technically, in biological classification, _ants_ and _termites_ are quite distinct families, what matters to CoBL is that popular usage often does not distinguish them in practice (and focuses instead on their similar form and behaviour as colony insects).  
