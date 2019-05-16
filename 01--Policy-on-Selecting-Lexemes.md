@@ -1,4 +1,4 @@
-## Which Lexeme to Choose for a IE-CoR Comparison Meaning?
+## Which Lexeme to Choose for an IE-CoR Comparison Meaning?
 ### Only One Lexeme Per Meaning — Not Several
 IE-CoR is a strict comparative database.  It must ensure consistency across all languages covered.  This means consistent above all in the same number of lexemes entered for each language:  **only one lexeme per meaning**.  
 
