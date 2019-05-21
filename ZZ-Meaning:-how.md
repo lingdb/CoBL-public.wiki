@@ -1,4 +1,3 @@
-# how?:
 ## Target Sense
 Interrogative of manner.
 Meaning "in what way/manner" rather than "in what state".
