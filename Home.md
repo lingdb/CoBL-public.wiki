@@ -23,8 +23,8 @@ Links are also shown alongside each meaning in the IE-CoR database webpages them
 
 . | . | . | . | . 
 ------- | ------- | ------- | ------- | -------  
-[ant](../wiki/Meaning:-ant) | [ash](../wiki/Meaning:-ash) | [back](../wiki/Meaning:-back) | [bad](bad) | [bark](bark)
-[belly](belly) | [big](big) | [bird](bird) | [bite](bite) | [bitter](bitter) 
+[ant](../wiki/Meaning:-ant) | [ash](../wiki/Meaning:-ash) | [back](../wiki/Meaning:-back) | [bad](../wiki/Meaning:-bad) | [bark](../wiki/Meaning:-bark)
+[belly](../wiki/Meaning:-belly) | [big](../wiki/Meaning:-big) | [bird](bird) | [bite](bite) | [bitter](bitter) 
 [black](black) | [blood](blood) | [blow](blow) | [bone](bone)  | [breathe](breathe)
 [burn](burn) | [carry](carry) | [chest](chest) | [child](child) | [claw](claw) 
 [cloud](cloud) | [cold](cold) | [come](come) | [count](count) | [cry](cry) 
