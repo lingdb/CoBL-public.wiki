@@ -1,5 +1,5 @@
 ## Illustrative Context
-He hit the chair with the stick.
+_He **hit** the chair with the stick._
 
 ## Target Sense
 * Most generic and neutral transitive verb for a human agent hitting one object with another object.  
