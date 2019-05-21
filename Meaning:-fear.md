@@ -1,7 +1,5 @@
-Note that the English lexeme 'fear' is for most speakers now a somewhat formal, old usage.  So on those grounds, by the IE-CoR policy on register, the lexeme selected in English is (the more default register) 'be afraid' or 'be scared', depending on variety.
-
 ## Illustrative Context
-While the dog was here, I was scared.
+_While the dog was here, I was **scared**._
 
 ## Target Sense
 * The basic form sought is for intransitive constructions, i.e. being afraid rather than being afraid _of_ something. 
@@ -14,6 +12,8 @@ While the dog was here, I was scared.
     - Many West European languages have moved to light verb constructions such as _have_ + noun, e.g. German _Angst haben_, or French _avoir peur_.
     - English has _be_ + adjective _afraid_ or _scared_.
     - Irish has _be_ with non-canonical subject marking + noun.
+
+**Note:** the English lexeme 'fear' is for most speakers now a somewhat formal, old usage. So on those grounds, by the IE-CoR policy on register, the lexeme selected in English is (the more default register) 'be afraid' or 'be scared', depending on variety.
 
 
 
