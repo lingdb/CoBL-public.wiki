@@ -1,4 +1,3 @@
-# when?:
 ## Target Sense
 Temporal, punctual not durative, interrogative.
 Most generic form, avoiding eliciting terms specifically for e.g. "at what hour?"
