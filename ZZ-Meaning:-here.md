@@ -1,4 +1,3 @@
-# here:
 ## Target Sense
 Most generic adverbial indicating proximal location.
 ## Illustrative Context
