@@ -1,3 +1,7 @@
+## Illustrative Context
+_Birds can **fly** but people cannot._
+
+##Target Sense
 * The **verb** _(to) fly_, not the noun for the insect (a) _fly_, which is the separate IE-CoR meaning [fly_N](https://github.com/lingdb/CoBL-public/wiki/fly_V). 
 
 * The general, default word for birds flying through the sky.
@@ -7,7 +11,5 @@
 - a neutral iterative verb _fly_, e.g. _Where is that bird flying?_
 - a habitual verb _fly_ (often morphologically more marked), e.g. _Little chicks do not yet know how to fly_
 In these exceptional cases, if neither root is more basic or default than the other, both can be entered as synonyms.  See also the definitions for the IE-CoR meanings [go](https://github.com/lingdb/CoBL-public/wiki/go) and [walk](https://github.com/lingdb/CoBL-public/wiki/walk).  
-
-## Illustrative Context
-Birds can fly but people cannot.  
+  
 
