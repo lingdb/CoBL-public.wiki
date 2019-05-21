@@ -1,7 +1,7 @@
-_See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/37) or [data entry system](https://cobl.info/meaning/earth)._
-
 ### Illustrative Context 
-As he dug the hole, he threw out the **earth**.
+_As he dug the hole, he threw out the **earth**._
+
+_See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/37) or [data entry system](https://cobl.info/meaning/earth)._
 
 ### Target Sense
 
