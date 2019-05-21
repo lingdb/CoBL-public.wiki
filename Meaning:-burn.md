@@ -1,4 +1,4 @@
-## Illustrative Context
+****## Illustrative Context
 _The wood is **burning** in the fire._
 
 * The most generic, neutral **intransitive** verb for the process of combustion of material, the process that changes an object like wood from its natural state into ashes.  
