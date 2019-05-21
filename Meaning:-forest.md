@@ -8,7 +8,7 @@ The most generic term for a dense collection of trees covering a given area.
 * Select a term that can refer to an actual specific area of woodland/forest, not more abstract or technical terms just for this type of ecology or environment.
 * Note that for many speakers of English, for example, the most appropriate term could in fact be _woods_ rather than _forest_.
 
-*Note:* _See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/203) or [data entry system](https://cobl.info/meaning/forest)._
+**Note:** _See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/203) or [data entry system](https://cobl.info/meaning/forest)._
 
 
 
