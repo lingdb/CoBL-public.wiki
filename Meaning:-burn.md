@@ -1,3 +1,6 @@
+## Illustrative Context
+_The wood is **burning** in the fire._
+
 * The most generic, neutral **intransitive** verb for the process of combustion of material, the process that changes an object like wood from its natural state into ashes.  
 * In many languages this will correspond to a middle voice or reflexive:  e.g. Spanish _quemarse_.  
 
@@ -14,5 +17,4 @@
 * [Avoid technical and scientific terms](https://github.com/lingdb/CoBL-public/wiki/01--Policy-on-Selecting-Lexemes#unmarked-default-register-of-everyday-speech):  e.g. _combust_.  
 
 
-## Illustrative Context
-The wood is burning in the fire.
+
