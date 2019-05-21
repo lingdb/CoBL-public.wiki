@@ -1,5 +1,5 @@
 ## Illustrative Context
-He punched him in the belly.
+_He punched him in the **belly**._
 
 ## Target Sense
 The front part of the human body below the rib-cage/chest and above the pelvis.
