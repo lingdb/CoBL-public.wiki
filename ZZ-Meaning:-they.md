@@ -1,4 +1,3 @@
-# they:  Mme:  plural:
 ## Target Sense
 Ideally, third person plural nominative pronoun. Avoid various honorific forms. 
 Subject pronoun where available, avoiding exclusively emphatic or contrastive forms if possible.
