@@ -1,8 +1,6 @@
 ### Illustrative Context 
 _As he dug the hole, he threw out the **earth**._
 
-_See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/37) or [data entry system](https://cobl.info/meaning/earth)._
-
 ### Target Sense
 
 * The most generic term for the loose material that covers a land surface — **not** the planet, the _world_.
@@ -14,5 +12,6 @@ _See the IE-CoR language entries for this meaning on the [website](https://iecor
 
 
 **Note:**  This IE-CoR target sense is significantly different to the ‘earth’ meaning as intended in versions of the Swadesh basic vocabulary lists.
+_See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/37) or [data entry system](https://cobl.info/meaning/earth)._
 
 
