@@ -1,4 +1,6 @@
-# chest:
+## Illustrative Context
+_His wore a medal on his **chest**._
+
 ## Target Sense
 The part of the human body between the shoulders and the diaphragm/upper belly (as seen from the front side, but also referring to within the rib-cage, not just in front of it -- see below).  
 
@@ -15,9 +17,5 @@ Do not be confused by the potential ambiguities in English, which has both a com
 As other examples, the French lexeme to select here is 'poitrine' (not 'sein'), Spanish is 'pecho' (not 'seno').
 
 Also avoid figurative uses, senses such as English 'bosom', and euphemistic ones.
-
-
-## Illustrative Context
-His wore a medal on his chest.
 
 ## justification:
