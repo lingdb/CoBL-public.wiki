@@ -1,3 +1,7 @@
+## Illustrative Context
+_He has lots of hair on his **head**._
+
+## Target Sense
 * Most basic, generic, default-register term for the human head.  
 * Avoid narrower terms for just specific parts of the head, e.g. _crown (of the head)_, _nape_ etc..
 * Avoid terms that refer specifically to the brain or intelligence, i.e. _brain_, _mind_, etc..
@@ -6,5 +10,4 @@
 * Avoid specifically medical terminology, e.g. _cranium_.
 * Avoid (currently) low register or jocular terms, e.g. _bonce_, _noggin_.
 
-## Illustrative Context
-He has lots of hair on his head.
+
