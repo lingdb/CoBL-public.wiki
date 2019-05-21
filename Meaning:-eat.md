@@ -1,7 +1,10 @@
+## Illustrative Context
+_**Eat** some food and drink some water._
+
+## Target Sense
 * The most generic verb for humans consuming food.
 * Avoid marked verbs, e.g. "eat up, devour".
-* Default register:  avoid nursery words, polite words, etc..
+* Default register: avoid nursery words, polite words, etc..
 * If your language uses different default words for different types of food (e.g. meat, cereals, fruits/nuts, hard food, soft food, liquid food, etc.), then enter the most generic word.  If there is no such generic term, enter the verb used for eating the most basic, traditional foodstuff for most speakers of that language:  e.g. rice, bread, maize, etc. (which will probably also be the most statistically frequent). 
 
-## Illustrative Context
-Eat some food and drink some water.
+
