@@ -1,4 +1,3 @@
-# not:
 ## Target Sense
 Basic negative assertion, in the present indicative, not specifically prohibitive, relative etc.
 Sentential negation.  (Not e.g. German 'kein').
