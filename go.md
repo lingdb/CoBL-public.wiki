@@ -1,5 +1,5 @@
 ### Illustrative Context
-I saw him on the road. I don't know where he was going.
+_I saw him on the road. I don't know where he was **going**._
 
 ### Target Sense
 The most basic, intransitive verb for changing location from one place to another place.  Often this will be the verb used in very generic expressions like "going from A to B".  Note that [walk](https://github.com/lingdb/CoBL-public/wiki/walk) is a separate IE-CoR meaning -- see below on the contrast.  
@@ -20,11 +20,10 @@ On the other hand, many languages do not have a single generic verb correspondin
 
 * Do not consider grammatical uses of _go_-like words, such as progressive or future auxiliaries, inchoative verbs, etc..  
 
-
 ### Suppletive Forms!
 It is particularly common that this verb is suppletive in Indo-European, and a very specific policy has to be adopted in this case.  Please provide first the standard citation form in your language (often the infinitive).  However, if in your language the third person singular present form uses a different root, then please enter that too, separated by the  ≠ character, as in the following examples for Romance languages 
 French:   `aller ≠ va`
 Italian:  `andare ≠ va`
 Spanish:  `ir ≠ va`
 
-For more details, see the guidance/help page on [how to deal with suppletion](https://github.com/lingdb/CoBL-public/wiki/01--Policy-on-Verbal-Forms#dealing-with-verbal-suppletion).
+**Note:** For more details, see the guidance/help page on [how to deal with suppletion](https://github.com/lingdb/CoBL-public/wiki/01--Policy-on-Verbal-Forms#dealing-with-verbal-suppletion).
