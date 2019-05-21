@@ -12,6 +12,7 @@ _As he dug the hole, he threw out the **earth**._
 
 
 **Note:**  This IE-CoR target sense is significantly different to the ‘earth’ meaning as intended in versions of the Swadesh basic vocabulary lists.
+
 _See the IE-CoR language entries for this meaning on the [website](https://iecor.clld.org/parameters/37) or [data entry system](https://cobl.info/meaning/earth)._
 
 
