@@ -1,4 +1,4 @@
-# cut:
+
 ## Target Sense
 Most generic transitive verb referring to incision rather than separation or segmentation.
 Avoid terms for "cutting off", "cutting through", "cutting in half", "cut into pieces" etc.
