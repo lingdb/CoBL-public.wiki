@@ -1,5 +1,5 @@
 ## Illustrative Context
-He is blind in his right eye.
+_He is blind in his **right** eye._
 
 ## Target Sense
 * The opposite of '[left](https://github.com/lingdb/CoBL-public/wiki/left)'.  **Do not confuse** with other senses of the English lexeme 'right'.
