@@ -1,6 +1,5 @@
 ## Illustrative Context
-     _One could see his **navel**._ 
-Eng. _You could see his **bellybutton**._
+     _One could see his **navel**._ Eng. _You could see his **bellybutton**._
 
 ## Target Sense
 The Swadesh term in English is actually "bellybutton".
