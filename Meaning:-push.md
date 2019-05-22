@@ -1,9 +1,7 @@
 ## Illustrative Context
-He was pushing and pulling the furniture around the room. 
-
+_He was **pushing** and pulling the furniture around the room._ 
 
 ## Target Sense
-
 * Most generic verb for moving an object with the hands in a direction away from oneself -- basic opposite of '[pull](https://github.com/lingdb/CoBL-public/wiki/pull)'.   
 
 * Avoid terms for just applying pressure, without necessarily causing movement, e.g. 'press'.
@@ -14,8 +12,5 @@ He was pushing and pulling the furniture around the room.
 * Avoid terms specifically involving rotation (e.g. 'roll'), causing to fall (e.g. 'push over') or other overly specific senses.
 * Avoid terms for more general change of position, e.g. 'move, carry'.
 
- 
-
 ## Difficulties
-
 Some languages (particularly those with classifier systems) may have no generic verb, but different ones depending on the nature of the object being pushed.
