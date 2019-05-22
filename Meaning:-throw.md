@@ -1,3 +1,7 @@
+## Illustrative Context
+_Don't push it, **throw** it so that I can catch it._
+
+## Target Sense
 IE-CoR data page on:  [throw](http://www.cobl.info/meaning/throw)
 
 Your language may be one of many (e.g. in Romance) that has several close candidates for 'throw', so to choose between them please pay particular attention to the narrower target sense intended, as described here. 
@@ -17,5 +21,3 @@ Avoid verbs that typically carry more specific overtones, such as any of the fol
 - Avoid non-default register words, such as colloquial English 'chuck', French 'balancer'.
 
 
-### Illustrative Context
-Don't push it, throw it so that I can catch it.
