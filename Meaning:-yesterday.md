@@ -1,6 +1,8 @@
+## Illustrative Context
+_I haven't seen him today but I did see him **yesterday**._
+
+## Target Sense
 * Term used for the day before today, e.g. French _hier_.  
 * **Not** 'the day before' any other day as point of reference, e.g. French _la veille_, etc.. 
 
-## Illustrative Context
-I haven't seen him today but I did see him yesterday.
 
