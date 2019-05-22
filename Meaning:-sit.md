@@ -1,5 +1,5 @@
 ## Illustrative Context
-He is sitting over there.
+_He is **sitting** over there._
 
 ## Target Sense
 * Most generic verb for the basic sense of a person seated with the upper body upright and the legs resting.
