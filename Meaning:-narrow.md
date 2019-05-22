@@ -1,6 +1,7 @@
 ## Illustrative Context
 _The canyon is wide here, but further down it's **narrow**._
 
+## Target Sense
 The target meaning is the opposite of '[wide](https://github.com/lingdb/CoBL-public/wiki/wide)' (i.e. of gaps, spaces), **not** the opposite of 'broad' (i.e. of objects).  That is, the lexeme selected should be the normal adjective to refer to a small (horizontal) **gap** or **space** between two sides, rather than the small (horizontal) breadth of an object or person. 
 
 If your language has a cover term for both, then as a basic, general term that is indeed appropriate;  but if there are different terms, choose the more default one for narrow gaps, not thin things.  
