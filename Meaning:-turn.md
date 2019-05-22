@@ -1,3 +1,6 @@
+## Illustrative Context
+_It was heavy so it was hard to **turn** it._
+
 ## Target Sense
 Most generic transitive verb used for moving an object with the result that its orientation changes (relative to some reference point).  
 
@@ -14,5 +17,4 @@ Most generic transitive verb used for moving an object with the result that its 
 - Avoid specifically torsional movement, e.g. "twist".
 
 
-## Illustrative Context
-It was heavy so it was hard to turn it.
+
