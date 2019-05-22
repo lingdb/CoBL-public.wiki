@@ -1,5 +1,5 @@
 ## Illustrative Context
-He is standing over there.
+_He is **standing** over there._
 
 ## Target Sense
 * Most generic verb for standing in its basic sense of a person being in an upright position on their feet.
