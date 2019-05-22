@@ -1,8 +1,8 @@
 ## Illustrative Context
-Can you run fast?
+_Can you **run** fast?_
 
-## Definition of Target Sense
-The most generic intransitive verb for going faster on foot than merely walking.   (I.e. both feet will be off the ground at some point while _running_, but not when _walking_.)
+## Target Sense
+The most generic intransitive verb for going faster on foot than merely walking. (I.e. both feet will be off the ground at some point while _running_, but not when _walking_.)
 
 * Avoid intensive terms, specific to running very fast or as fast as possible. 
 * Avoid terms specifically for animals, where different.
