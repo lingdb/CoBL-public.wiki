@@ -1,5 +1,5 @@
 ## Illustrative Context
-He ate something bad and vomited.
+_He ate something bad and **vomited**._
 
 ## Target Sense
 The most generic term for regurgitating the contents of the stomach. 
