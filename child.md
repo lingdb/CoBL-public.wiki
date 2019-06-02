@@ -1,5 +1,5 @@
 ## Illustrative Context
-That is their first child.
+_That is their first **child**._
 
 ## Target Sense
 
