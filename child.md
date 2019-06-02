@@ -1,3 +1,8 @@
+## Illustrative Context
+That is their first child.
+
+## Target Sense
+
 * The term required is about **kinship**, **not age**.  
 * I.e. give the most generic term for an individual offspring of human parents, not 'non-adult'.
 * Give the term for an individual child, not a collective term like 'offspring', 'issue'.
@@ -7,8 +12,5 @@
 * In languages where terms differ by the sex of the parent considered, prefer a generic term wherever possible, e.g. the term used when referring to both parents together, i.e. _their_ child.  If no term can be considered more basic or default, select the term used for the mother's perspective.
 * Avoid terms specifically for children of certain ages, e.g. baby, infant, youth.
 * Avoid animal terms, where different.
-
-## Illustrative Context
-That is their first child.
 
 
