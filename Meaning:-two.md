@@ -14,4 +14,3 @@ _One plus one is **two**._
     * In languages that have a distinct dual form of the _two_ word, used only for things that naturally come in pairs (e.g. eyes, hands), avoid this and give the form of the _two_ word used more generally.
 
 * See also the target sense definitions for all five lowest numerals covered in IE-CoR:  [one](/wiki/Meaning:-one), [two](/wiki/Meaning:-two), [three](/wiki/Meaning:-three), [four](/wiki/Meaning:-four), [five](/wiki/Meaning:-five).
-gs that come in pairs.
