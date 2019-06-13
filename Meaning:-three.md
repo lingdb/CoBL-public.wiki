@@ -7,7 +7,7 @@ _**Three** plus one is four._
 * Avoid any different terms used specifically when referring to humans or other animates. 
 * Avoid terms specific to counting up or down, if different, e.g. in Irish, or in Russian where the lexeme for IE CoR [one](Meaning:-one) is odin, not _raz_ (used when counting up).
 
-* In some languages, the same word root for the numeral two can take different grammatical forms.  
+* In some languages, the same word root for the numeral three can take different grammatical forms.  
     * In languages that have gender, give the common or masculine form.
     * In languages that have a contrasting emphatic form, avoid this and give the non-emphatic form.
 
