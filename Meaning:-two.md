@@ -3,10 +3,10 @@ _One plus one is **two**._
 
 ### Target Sense
 * The default numeral two, as used when referring to inanimate objects. 
-* Do **not** give the noun for a group of two, e.g. _twosome, _pair_ or _couple_.
+* Avoid the noun for a group of two, e.g. _twosome, _pair_ or _couple_.
 * Avoid any different terms used specifically when referring to humans or other animates. 
 * Avoid any different terms used specifically when referring to things that naturally come in pairs:  eyes, hands, etc..  
-* Avoid terms specific to counting up or down, if different.  In Russian, for example, the lexeme for IE CoR [one](Meaning:-one) is odin, not _raz_.
+* Avoid terms specific to counting up or down, if different.  In Russian, for example, the lexeme for IE CoR [one](/wiki/Meaning:-one) is odin, not _raz_.
 
 * In some languages, the same word root for the numeral two can take different grammatical forms.  
     * In languages that have gender, give the common or masculine form.
