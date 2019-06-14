@@ -11,4 +11,4 @@ _**Four** plus one is five._
     * In languages that have gender, give the common or masculine form.
     * In languages that have a contrasting emphatic form, avoid this and give the non-emphatic form.
 
-* See also the target sense definitions for all five lowest numerals covered in IE-CoR:  [one](/wiki/Meaning:-one), [two](/wiki/Meaning:-two), [three](/wiki/Meaning:-three), [four](/wiki/Meaning:-four), [five](/wiki/Meaning:-five).
+* See also the target sense definitions for all five lowest numerals covered in IE-CoR:  [one](../wiki/Meaning:-one), [two](../wiki/Meaning:-two), [three](/wiki/Meaning:-three), [four](/wiki/Meaning:-four), [five](/wiki/Meaning:-five).
