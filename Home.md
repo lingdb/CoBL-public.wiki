@@ -23,7 +23,7 @@ Links are also shown alongside each meaning in the IE-CoR database webpages them
 
 . | . | . | . | . 
 ------- | ------- | ------- | ------- | -------  
-[ant](../Meaning:-ant) | [ash](../Meaning:-ash) | [back](../Meaning:-back) | [bad](../Meaning:-bad) | [bark](../Meaning:-bark)  
+[ant](/wiki/Meaning:-ant) | [ash](../Meaning:-ash) | [back](../Meaning:-back) | [bad](../Meaning:-bad) | [bark](../Meaning:-bark)  
 [belly](../Meaning:-belly) | [big](../Meaning:-big) | [bird](../Meaning:-bird) | [bite](../Meaning:-bite) | [bitter](../Meaning:-bitter)   
 [black](../Meaning:-black) | [blood](../Meaning:-blood) | [blow](../Meaning:-blow) | [bone](../Meaning:-bone)  | [breathe](../Meaning:-breathe)  
 [burn](../Meaning:-burn) | [carry](../Meaning:-carry) | [chest](../Meaning:-chest) | [child](../Meaning:-child) | [claw](../Meaning:-claw)   
