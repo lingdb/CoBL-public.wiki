@@ -1,9 +1,7 @@
-## Illustrative Context
+### Illustrative Context
 _**Day** and night._
 
-## Target Sense
-Most generic term for the light period in contrast to night.
-Antonym of "night".
-Avoid terms referring to the "24-hour period".
+### Target Sense
+* The most generic term for day as the basic antonym of [night](../wiki/Meaning:-night).
+* In many languages, like English, the same basic term can also refer to the whole 24-hour period, the cycle of both day and night.  Avoid, however, terms that refer exclusively to the 24-hour period, and are not also the basic term for _day_ as opposed to night.  
 
-## justification:
