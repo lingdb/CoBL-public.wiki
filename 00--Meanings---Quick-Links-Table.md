@@ -6,7 +6,7 @@ Links are also shown alongside each meaning in the IE-CoR database webpages them
 [ant](../wiki/Meaning:-ant) | [ash](../wiki/Meaning:-ash) | [back](../wiki/Meaning:-back) | [bad](../wiki/Meaning:-bad) | [bark](../wiki/Meaning:-bark)  
 [belly](../wiki/Meaning:-belly) | [big](../wiki/Meaning:-big) | [bird](../wiki/Meaning:-bird) | [bite](../wiki/Meaning:-bite) | [bitter](../wiki/Meaning:-bitter)   
 [black](../wiki/Meaning:-black) | [blood](../wiki/Meaning:-blood) | | [bone](../wiki/Meaning:-bone)  | [breathe](../wiki/Meaning:-breathe)  
-[burn](../wiki/Meaning:-burn) | [carry](../wiki/Meaning:-carry) | [chest](../wiki/Meaning:-chest) | [child](../wiki/Meaning:-child) | [claw](../wiki/Meaning:-claw)   
+[burn](../wiki/Meaning:-burn) | [carry](../wiki/Meaning:-carry) | [chest](../wiki/Meaning:-chest) |  | [claw](../wiki/Meaning:-claw)   
 [cloud](../wiki/Meaning:-cloud) | [cold](../wiki/Meaning:-cold) | [come](../wiki/Meaning:-come) | [count](../wiki/Meaning:-count) | [cry](../wiki/Meaning:-cry)   
 | [day](../wiki/Meaning:-day) | [die](../wiki/Meaning:-die) | [dig](../wiki/Meaning:-dig) | [dirty](../wiki/Meaning:-dirty)  
 [do](../wiki/Meaning:-do) | [dog](../wiki/Meaning:-dog) | [drink](../wiki/Meaning:-drink) | [dry](../wiki/Meaning:-dry) | [dust](../wiki/Meaning:-dust)  
