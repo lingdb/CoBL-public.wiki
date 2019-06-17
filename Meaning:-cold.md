@@ -2,7 +2,7 @@
 _The rocks get hot during the day and **cold** at night._  
 
 ### Target Sense
-* The default antonym of [hot](../wiki/hot). 
+* The default antonym of [hot](../wiki/Meaning:-hot). 
 * The most basic term, typically adjectival, for temperature lower than normal.
 * Aim for the term covering the broadest range of tactile, ambient and personal uses.
 * Avoid narrow terms limited to specific uses, e.g. cold only of food, only of liquids, only of weather, and so on.
