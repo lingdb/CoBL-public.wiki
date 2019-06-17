@@ -12,7 +12,6 @@ _The rocks get hot during the day and **cold** at night._
 * This should be a generic, relative term, not a specific and absolute one such as _ice cold_.
 
 ### References
-For further discussion of the lexical field of ‘cold’, see for example:
-* Contrasts of ambient vs. tactile in languages of Vanuatu (François 2015), and in Japanese.  
-* Contrasts of tactile vs. ambient vs. personal (Koptjeskaja-Tamm 2011).
-* Contrasts between terms for things which _are_ cold, and which _have become_ cold, i.e. ‘cooled down’ (Bowern and Kling 2015). 
+* On the contrasts of ambient vs. tactile in languages of Vanuatu (François 2015), and in Japanese.  
+* On the contrasts of tactile vs. ambient vs. personal (Koptjeskaja-Tamm 2011).
+* On the contrasts between terms for things which _are_ cold, and which _have become_ cold, i.e. ‘cooled down’ (Bowern and Kling 2015). 
