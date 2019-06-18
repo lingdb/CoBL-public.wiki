@@ -7,7 +7,7 @@ _One of his **ears** is bigger than the other **ear**_.
 * The default sense is the physical one, referring to the part of the body, not the functional sense of the organ for the sense of hearing.
 * Avoid terms specifically for the inner ear.  The lexeme selected must be able to refer to the part of the ear visible outside the skull, whether or not its reference can extend to the inner ear.  
 * Avoid terms used primarily to refer not to the anatomical, visible ear, but to figurative senses of listening, attentiveness, or hearing.
-* Avoid dual/plural forms where possible.
+* Give the singular form, avoiding special dual/plural formations.
 * Neutral, default register:  avoid slang or jocular terms, e.g. _lug_.
 
 
