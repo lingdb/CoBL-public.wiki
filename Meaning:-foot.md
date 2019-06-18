@@ -1,8 +1,8 @@
-## Illustrative Context
-_Her **foot** is injured so she cannot walk._
+### Illustrative Context
+_She has injured her **foot** so she can’t walk._
 
-## Target Sense
-Most generic noun for the part of the leg below the ankle.
+### Target Sense
+* The most generic noun for the part of the leg below the ankle.
+* Avoid terms specific to the (size of a) ‘foot’ as a unit of measurement. 
+* Where a language uses the same lexeme for _leg_ as well as _foot_, indicate this in the notes field.
 
-## justification:
-Cf hand (copy policy).
