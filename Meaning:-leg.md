@@ -1,8 +1,7 @@
-## Illustrative Context
+### Illustrative Context
 _He fell and broke his **leg**._
 
-## Target Sense
-Most generic term for the limb of a human being, extending from groin to ankle. Avoid terms for the leg of an animal, where different.
-
-## justification:
-Often the same lexeme as "foot".
+### Target Sense
+* The most generic noun for the human leg.  
+* In many languages the same basic term is also applicable to the legs of animals, or even more widely in a figurative sense, e.g. _a table leg_.  Avoid terms specific to any such senses, however, and which are not the default word for the human leg.
+* Where a language uses the same basic lexeme for _foot_ as well as _leg_ (e.g. Russian _нога_), with no basic term specific to _leg_ in contrast with _foot_, then that lexeme may be selected here, as well as for the separate IE-CoR meaning [foot](../wiki/Meaning:-foot).  Indicate this in the notes field.
