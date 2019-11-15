@@ -1,0 +1,7 @@
+## Illustrative Context
+_There were white clouds in the blue **sky**._
+
+## Target Sense
+Most generic noun for the part of the earth's atmosphere and space outside it that is visible from earth's surface. During the day it is perceived as blue, and at night as black. Avoid religious terminology, e.g. "heaven(s)", where different.
+
+## justification
