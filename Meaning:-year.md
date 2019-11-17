@@ -1,14 +1,14 @@
-## Illustrative Context
+### Illustrative Context
 _The **year** is almost over._
 
-## Target Sense
-Should be distinguished from adverbial forms (‘annually’, ‘all the year round’, etc.); from specific nominal or adverbial designations of particular time periods (‘this year’, ‘past year’, etc.); from special terms for half-years or seasons; from ‘year’ as an age marker (‘he is five years old’, etc.). 
-If the language has no common term for ‘year’ whatsoever, the slot should remain empty. (Kassian et al. 2010)
-Singular rather than plural form, preferably nominative.
-Avoid terms which refer specifically to the duration of the year taken as a whole, such as French année rather than basic an.
-Avoid terms specifically for counting years.
+### Target Sense
+* The most basic noun for a year, and the most neutral, without any specific or narrow senses.
+* Avoid terms that highlight the time-span of the year, e.g. French _année_, rather than basic _an_.
+* The noun for a year, not adverbial forms such as _annually_, _all the year round_, etc..
+* Avoid specific terms for _this year_, _last year_, etc., and terms for half-years or seasons. 
+* Avoid terms specific to counting up years, or specific to years of age.  
+* If a language has different roots for referring to a single year or to multiple years, e.g. Armenian, _tari_ vs. _ām_, then enter the term for a single year.
 
-## justification
-Frequently different terms for "this year", "last year" etc.
-Some languages have different forms for referring to one year rather than multiple years, e.g. Armenian, tari vs ām.
-French has two words, one emphasising duration.
+
+
+
