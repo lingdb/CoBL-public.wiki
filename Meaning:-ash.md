@@ -11,4 +11,5 @@ Beware the ambiguity of English _ash_.  The meaning here is _ash_ as the remains
 * The lexeme must be applicable to ash that is **white/grey** in colour, and not just charred black _soot_. 
 * The generic term for the **substance**.  In many languages this will be a mass/non-count noun, as in English ‘singular’ _ash_ or French _(la) cendre_.  In such cases, provide this mass or ‘singular’ form, especially if plural forms have more specific senses, such as _ash**es**_ or _(les) cendre**s**_ — see the next bullet point.
 * Avoid words with the specific sense of the burnt remains of a particular thing, or indeed a body, and/or the results of a deliberate act of cremation, e.g. Russian _прах_ or the usage of the plural _ash**es**_ in English.
+* Distinguish from, and see also the definitions for the distinct IE-CoR meanings [dust](../wiki/Meaning:-dust) and [sand](../wiki/Meaning:-sand).
  

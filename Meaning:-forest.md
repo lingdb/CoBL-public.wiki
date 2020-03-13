@@ -7,7 +7,7 @@ _There are many animals in that **forest**._
 * So, avoid terms that specifically imply only a small stand of trees (e.g. _copse_), or a vast expanse.
 * Select a term that can refer to an actual specific area of woodland/forest, not more abstract or technical terms just for this type of ecology or environment.
 * Note that for many speakers of English, for example, the most appropriate term could in fact be _woods_ rather than _forest_.
-(Compare with the similar approach to considerations of prototypical size in the separate IE-CoR meanings [lake](../wiki/Meaning:-lake), [bird](../wiki/Meaning:-bird) and [leaf](../wiki/Meaning:-leaf).)
+(Compare with the similar approach to considerations of prototypical size in the separate IE-CoR meanings [lake](../wiki/Meaning:-lake), [river](../wiki/Meaning:-river), [bird](../wiki/Meaning:-bird) and [leaf](../wiki/Meaning:-leaf).)
 
 
 
