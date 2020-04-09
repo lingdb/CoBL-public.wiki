@@ -2,7 +2,9 @@
 
 See also the general page on [Transcription and Transliteration Policy](https://github.com/lingdb/CoBL/wiki/03--Transcription-and-Transliteration-Policy).  
 
-For the transcription of Proto-Indo-European reconstructed forms, IE-CoR generally follows the system used in LIV², with the major exception that superscripts used for notation of labiovelars are made with unicode superscript w (i.e. ʷ) rather than superscript u̯. Use e.g. *gʷem- '(wohin)gehen, kommen', *gʷʰen- 'schlagen'.
+For the transcription of Proto-Indo-European reconstructed forms, IE-CoR generally follows the system used in LIV², with the major exception that superscripts used for labiovelars are based on the symbol w rather than u̯.  That is, they use the (i.e. ‘hard-coded superscript’) character ʷ, as in *gʷem- '(wohin)gehen, kommen' or *gʷʰen- 'schlagen'.  Do not use any superscript version of u̯.  
+
+Note that as with all such ‘superscript’ or ‘subscript’ characters, these have to be entered with the dedicated unicode characters into which superscript is ‘hard-coded’.  No superscript ‘formatting’ should or even can be used in CoBL/IE-CoR:  see below for the exact unicode characters in each case.  You should be able to copy them from here, if necessary, and paste into the CoBL website online.
 
 These are the following general conventions:
 
