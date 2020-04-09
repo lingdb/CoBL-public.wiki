@@ -1,6 +1,6 @@
 ### Transcription Policy: Proto-Indo-European
 
-See also the general page on [Transcription and Transliteration Policy](https://github.com/lingdb/CoBL/wiki/03--Transcription-and-Transliteration-Policy).  
+See also the general page on [Transcription and Transliteration Policy](https://github.com/lingdb/CoBL-public/wiki/03--Transcription-and-Transliteration-Policy).  
 
 For the transcription of Proto-Indo-European reconstructed forms, IE-CoR generally follows the system used in LIV², with the major exception that superscripts used for labiovelars are based on the symbol w rather than u̯.  That is, they use the (i.e. ‘hard-coded superscript’) character ʷ, as in *gʷem- '(wohin)gehen, kommen' or *gʷʰen- 'schlagen'.  Do not use any superscript version of u̯.  
 
