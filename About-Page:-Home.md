@@ -26,10 +26,22 @@ All contributors have worked to a new and very explicit set of [protocols](https
 
 ### Who We Are
 
-The main authors of IE-CoR are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty), [Cormac Anderson](https://www.shh.mpg.de/employees/44299/25522) and [Matthew Scarborough](https://shh-mpg.academia.edu/MatthewScarborough), at the [Dept of Linguistic and Cultural Evolution](https://www.shh.mpg.de/DLCE-research-overview) at the [Max Planck Institute for the Science of Human History](https://www.shh.mpg.de/en) in Jena, Germany.
+The main authors of IE-CoR are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty), [Cormac Anderson](https://www.shh.mpg.de/employees/44299/25522) and [Matthew Scarborough](https://shh-mpg.academia.edu/MatthewScarborough), at the [Dept of Linguistic and Cultural Evolution](https://www.eva.mpg.de/linguistic-and-cultural-evolution), initially at the former [Max Planck Institute for the Science of Human History](https://www.shh.mpg.de/en) in Jena, Germany, and in 2021 relocated to the [Max Planck Institute for the Evolutionary Anthropology](https://www.eva.mpg.de/en) in Leipzig, Germany.
 
-CoR was designed by Heggarty and Anderson, who also designed the data collection methodology, and (especially Anderson) coordinated the linguistic coding team for IE-CoR.  Scarborough oversaw all determinations of cognacy at the deep Indo-European level.
+IE-CoR was designed by Heggarty and Anderson, who also designed the data collection methodology, and (especially Anderson) coordinated the linguistic coding team for IE-CoR.  Scarborough oversaw all determinations of cognacy at the deep Indo-European level.
 
 The website and underlying database structure originated in the LEXdb system programmed by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084), but for IE-CoR have been entirely re-designed, re-programmed and hugely expanded by [Jakob Runge](https://github.com/runjak) and [Hans-Jörg Bibiko](https://www.shh.mpg.de/person/42541/25500). 
 
-See also the current list of [contributing authors](https://iecor.clld.org/contributors).  More details soon ...
+See also the current list of [contributing authors](https://iecor.clld.org/contributors).  
+
+### Sources and How to Cite
+
+Drawing up IE-CoR entailed two main tasks of linguistic analysis.
+
+1. *Lexeme* determination:  establishing, individually for each language, which exact lexeme represents that language's primary term for the precise IE-CoR definition of the target sense of each of our 170 reference meanings, and in the target register.  Given these precise specifications, lexeme determination cannot be reliably extracted from a bilingual dictionary, but requires extensive linguistic expertise in the language concerned.  This is why IE-CoR looked to over 80 specialists to perform lexeme determinations for the languages in which they have expertise.  The IE-CoR data for an individual language constitutes a new primary source in and of itself, authored by the language expert(s) who made those determinations.  On each individual language page includes a link for 'How to Cite' it, with those language experts' names as authors.  (Secondary sources like dictionaries will often have been consulted, where necessary, but the final lexeme determination is on the authority of that expert.)
+
+2. *Cognate* determination:  establishing, separately for each individual IE-CoR reference meaning, which of the (primary!) lexemes in different languages belong to the same cognate set, i.e. derive from the same source word by direct descent (not borrowing).  In most cases, especially all cognate sets that [go back to Proto-Indo-European](https://iecor.clld.org/cognatesets?sSearch_3=Proto-Indo-European) (over 1600 of our total of 5013 cognate sets), these cognate determinations are supported by multiple citations of leading works in Indo-European linguistics, not least [LIV²](https://iecor.clld.org/sources/141) and [NIL](https://iecor.clld.org/sources/274).  This referencing was performed in consultation among various specialists in the IE-CoR team, especially by [Matthew Scarborough](https://shh-mpg.academia.edu/MatthewScarborough) at the Indo-European level, and with other experts at the level of individual major branches, e.g. by [Lechosław Jocz](https://ajp.academia.edu/Lechos%C5%82awJocz) for the Slavic branch.
+
+For full details on the IE-CoR protocols for lexeme and cognate determination, see respectively sections 3.5 and 3.6 of the supplementary information to the article [Heggarty et al. 2023](https://doi.org/10.1126/science.abg0818) in _Science_.
+
+
