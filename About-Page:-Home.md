@@ -32,4 +32,4 @@ CoR was designed by Heggarty and Anderson, who also designed the data collection
 
 The website and underlying database structure originated in the LEXdb system programmed by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084), but for IE-CoR have been entirely re-designed, re-programmed and hugely expanded by [Jakob Runge](https://github.com/runjak) and [Hans-Jörg Bibiko](https://www.shh.mpg.de/person/42541/25500). 
 
-See also the current list of [contributing authors](https://iecor.clld.org/contributors).
+See also the current list of [contributing authors](https://iecor.clld.org/contributors).  More details soon ...
