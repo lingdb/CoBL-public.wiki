@@ -17,7 +17,7 @@ CoR is tailored for qualitative as well as quantitative research purposes, and i
 
 ### IE-CoR:  for the **I**ndo-**E**uropean language family
 
-CoR is a database structure model that can be extended to any language family.  It is applied first here to the Indo-European language family, as IE-CoR.  It succeeds and aspires to supersede the [IELex](http://ielex.mpi.nl/) database by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084) -- as used in high-profile and controversial articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
+CoR is a database structure model that can be extended to any language family.  It is applied first here to the Indo-European language family, as IE-CoR.  It succeeds and aspires to supersede the IELex database used in high-profile and controversial articles by [Bouckaert et al. 2012](http://dx.doi.org/10.1126/science.1219669) in _Science_ and [Chang et al. 2015](http://dx.doi.org/10.1353/lan.2015.0005) in _Language_, for example.  
 
 Data were compiled through the CoR online database creation system, by a consortium of language and branch experts across the Indo-European family, working together with cross-family cognacy specialists to determine cognate status.  
 
