@@ -1,8 +1,8 @@
 
-## Welcome to IE-CoR ...
+### Welcome to IE-CoR ...
 ... a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
 
-IE-CoR is the database used in the phylogenetic analyses of the Indo-European family published in the paper _Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_ ([Heggarty et al. 2023](https://doi.org/10.1126/science.abg0818)) in _Science_.  
+IE-CoR is the database used in the phylogenetic analyses of the Indo-European family in _Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_ ([Heggarty et al. 2023](https://doi.org/10.1126/science.abg0818)) in _Science_.  
 
 The IE-CoR database and the protocols followed in drawing it up are set out very extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
 
@@ -32,7 +32,7 @@ All contributors have worked to a new and very explicit set of protocols (see se
 
 ### Who We Are
 
-The main authors of IE-CoR are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty), [Cormac Anderson](https://shh-mpg.academia.edu/CormacAnderson) and [Matthew Scarborough](https://shh-mpg.academia.edu/MatthewScarborough), at the [Dept of Linguistic and Cultural Evolution](https://www.eva.mpg.de/linguistic-and-cultural-evolution), initially at the former Max Planck Institute for the Science of Human History in Jena, Germany, in 2021 relocated to the [Max Planck Institute for the Evolutionary Anthropology](https://www.eva.mpg.de) in Leipzig, Germany.
+The main authors of IE-CoR are [Paul Heggarty](https://shh-mpg.academia.edu/PaulHeggarty), [Cormac Anderson](https://shh-mpg.academia.edu/CormacAnderson) and [Matthew Scarborough](https://shh-mpg.academia.edu/MatthewScarborough), while based at the [Dept of Linguistic and Cultural Evolution](https://www.eva.mpg.de/linguistic-and-cultural-evolution), initially at the former Max Planck Institute for the Science of Human History in Jena, Germany, in 2021 relocated to the [Max Planck Institute for the Evolutionary Anthropology](https://www.eva.mpg.de) in Leipzig, Germany.
 
 IE-CoR was designed by Heggarty and Anderson, who also designed the data collection methodology, and (especially Anderson) coordinated the linguistic coding team for IE-CoR.  Scarborough oversaw all determinations of cognacy at the deep Indo-European level.
 
