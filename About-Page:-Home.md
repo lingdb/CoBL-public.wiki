@@ -17,7 +17,7 @@ IE-CoR is a new breed of language databases on **Co**gnate **R**elationships acr
 The IE-CoR database and the protocols followed in drawing it up are set out extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
 
 The logic behind this new IE-CoR database, and a comparison with previous databases, are set out in [Cognacy Databases and Phylogenetic Research on Indo-European](https://www.annualreviews.org/doi/10.1146/annurev-linguistics-011619-030507).
-
+&nbsp;
 &nbsp;
 ### What are **Co**gnate **R**elationships?
 
