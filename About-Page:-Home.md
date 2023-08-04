@@ -8,8 +8,8 @@ Please click to [**download free our paper in _Science_**](https://www.science.o
 &nbsp;&nbsp;Heggarty et al. (2023) &nbsp;—&nbsp; doi: 10.1126/science.abg0818 &nbsp;—&nbsp; entry on _Science_ [here](https://doi.org/10.1126/science.abg0818) &nbsp;—&nbsp; support page [here](https://paulheggarty.info/indoeuropean).
 
 The phylogenetic analyses and results reported in that paper are based on the IE-CoR database that you can now explore here.
-
-
+&nbsp;
+&nbsp;
 ### What is IE-CoR?
 
 IE-CoR is a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
