@@ -22,9 +22,8 @@ The logic behind this new IE-CoR database, and a comparison with previous databa
 ### What are **Co**gnate **R**elationships?
 
 One basic way of assessing how closely certain languages are related to each other is through ‘cognacy’, i.e. to what extent they still share words that go back to the same origin.  English _salt_, German _Salz_ and French _sel_, for instance, are all cognates, i.e. related words that all go back to the same original source word (_*sal-_), in those languages’ single common ancestor language (‘Proto-Indo-European’).  On the other hand, _black_, _schwarz_ and _noir_ all go back to different source words, because of shifts in which word is used to represent which meaning.
-
 &nbsp;
-
+&nbsp;
 ### The IE-CoR Database System
 
 IE-CoR uses a new database structure for exploring how languages relate to each other, in whether they still use cognate words in their ‘core’ vocabulary.  The ‘core’ vocabulary referred to is a set of common and basic word meanings, such as ‘one’, ‘water’, ‘black’, ‘drink’, and so on.  IE-CoR uses a new ‘Jena 170’ meaning set, based on a combination of three sets already widely used in linguistics:  the Swadesh 100-meaning set, the Swadesh 200-meaning set, and the Leipzig-Jakarta 100-meaning set (they overlap heavily with each other, but not entirely).  These three were combined, adapted and above all optimised to ensure the most consistent data-set. 
