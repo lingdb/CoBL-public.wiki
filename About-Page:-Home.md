@@ -8,8 +8,10 @@ Please click to [**download free our paper in _Science_**](https://www.science.o
 &nbsp;&nbsp;Heggarty et al. (2023) &nbsp;—&nbsp; doi: 10.1126/science.abg0818 &nbsp;—&nbsp; entry on _Science_ [here](https://doi.org/10.1126/science.abg0818) &nbsp;—&nbsp; support page [here](https://paulheggarty.info/indoeuropean).
 
 The phylogenetic analyses and results reported in that paper are based on the IE-CoR database that you can now explore here.
+
 &nbsp;
-&nbsp;
+
+
 ### What is IE-CoR?
 
 IE-CoR is a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
@@ -17,13 +19,17 @@ IE-CoR is a new breed of language databases on **Co**gnate **R**elationships acr
 The IE-CoR database and the protocols followed in drawing it up are set out extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
 
 The logic behind this new IE-CoR database, and a comparison with previous databases, are set out in [Cognacy Databases and Phylogenetic Research on Indo-European](https://www.annualreviews.org/doi/10.1146/annurev-linguistics-011619-030507).
+
 &nbsp;
-&nbsp;
+
+
 ### What are **Co**gnate **R**elationships?
 
 One basic way of assessing how closely certain languages are related to each other is through ‘cognacy’, i.e. to what extent they still share words that go back to the same origin.  English _salt_, German _Salz_ and French _sel_, for instance, are all cognates, i.e. related words that all go back to the same original source word (_*sal-_), in those languages’ single common ancestor language (‘Proto-Indo-European’).  On the other hand, _black_, _schwarz_ and _noir_ all go back to different source words, because of shifts in which word is used to represent which meaning.
+
 &nbsp;
-&nbsp;
+
+
 ### The IE-CoR Database System
 
 IE-CoR uses a new database structure for exploring how languages relate to each other, in whether they still use cognate words in their ‘core’ vocabulary.  The ‘core’ vocabulary referred to is a set of common and basic word meanings, such as ‘one’, ‘water’, ‘black’, ‘drink’, and so on.  IE-CoR uses a new ‘Jena 170’ meaning set, based on a combination of three sets already widely used in linguistics:  the Swadesh 100-meaning set, the Swadesh 200-meaning set, and the Leipzig-Jakarta 100-meaning set (they overlap heavily with each other, but not entirely).  These three were combined, adapted and above all optimised to ensure the most consistent data-set. 
