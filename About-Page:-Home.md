@@ -3,7 +3,7 @@
 
 Please click to [download free our paper in _Science_](https://www.science.org/stoken/author-tokens/ST-1344/full) — permitted link provided by _Science_.
 
-&nbsp;&nbsp;_Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_.
+&nbsp;&nbsp;_**Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages**_.
 
 &nbsp;&nbsp;Heggarty et al. (2023)  —  doi: 10.1126/science.abg0818   —  support page [here](https://paulheggarty.info/indoeuropean)
 
