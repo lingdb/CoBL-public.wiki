@@ -3,17 +3,15 @@
 
 Please click to [download free our paper in _Science_](https://www.science.org/stoken/author-tokens/ST-1344/full) — permitted link provided by _Science_.
 
-_Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_.
+&nbsp;&nbsp;_Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_.
 
-Heggarty et al. (2023)
+&nbsp;&nbsp;Heggarty et al. (2023)  —  doi: 10.1126/science.abg0818   —  support page [here](https://paulheggarty.info/indoeuropean)
 
-doi: 10.1126/science.abg0818  
-
-The phylogenetic analyses and results in that paper are based on the IE-CoR database you can now explore here.
+The phylogenetic analyses and results reported in that paper are based on the IE-CoR database that you can now explore here.
 
 IE-CoR is a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
 
-The IE-CoR database and the protocols followed in drawing it up are set out very extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
+The IE-CoR database and the protocols followed in drawing it up are set out extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
 
 The logic behind this new IE-CoR database, and a comparison with previous databases, are set out in [Cognacy Databases and Phylogenetic Research on Indo-European](https://www.annualreviews.org/doi/10.1146/annurev-linguistics-011619-030507).
 
