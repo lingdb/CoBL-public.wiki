@@ -7,8 +7,7 @@ _Language trees with sampled ancestors support a hybrid model for the origin of 
 Heggarty et al. (2023)
 doi: 10.1126/science.abg0818  
 
-IE-CoR is the database used in the phylogenetic analyses of the Indo-European family in that paper.
-
+The phylogenetic analyses and results in that paper are based on the IE-CoR database you can now explore here.
 IE-CoR is a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
 
 The IE-CoR database and the protocols followed in drawing it up are set out very extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
