@@ -18,7 +18,7 @@ The IE-CoR database and the protocols followed in drawing it up are set out exte
 
 The logic behind this new IE-CoR database, and a comparison with previous databases, are set out in [Cognacy Databases and Phylogenetic Research on Indo-European](https://www.annualreviews.org/doi/10.1146/annurev-linguistics-011619-030507).
 
-
+&nbsp;
 ### What are **Co**gnate **R**elationships?
 
 One basic way of assessing how closely certain languages are related to each other is through ‘cognacy’, i.e. to what extent they still share words that go back to the same origin.  English _salt_, German _Salz_ and French _sel_, for instance, are all cognates, i.e. related words that all go back to the same original source word (_*sal-_), in those languages’ single common ancestor language (‘Proto-Indo-European’).  On the other hand, _black_, _schwarz_ and _noir_ all go back to different source words, because of shifts in which word is used to represent which meaning.
