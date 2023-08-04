@@ -3,7 +3,9 @@
 
 Please click to [download free our paper in _Science_](https://www.science.org/stoken/author-tokens/ST-1344/full) — link provided by _Science_.
 
-_Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_ ([Heggarty et al. 2023](https://doi.org/10.1126/science.abg0818)) in _Science_.  
+_Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_ 
+Heggarty et al. (2023)
+doi: 10.1126/science.abg0818  
 
 IE-CoR is the database used in the phylogenetic analyses of the Indo-European family in that paper.
 
