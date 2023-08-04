@@ -9,6 +9,9 @@ Please click to [**download free our paper in _Science_**](https://www.science.o
 
 The phylogenetic analyses and results reported in that paper are based on the IE-CoR database that you can now explore here.
 
+
+### What is IE-CoR?
+
 IE-CoR is a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
 
 The IE-CoR database and the protocols followed in drawing it up are set out extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
