@@ -18,18 +18,18 @@ The IE-CoR database and the protocols followed in drawing it up are set out exte
 
 The logic behind this new IE-CoR database, and a comparison with previous databases, are set out in [Cognacy Databases and Phylogenetic Research on Indo-European](https://www.annualreviews.org/doi/10.1146/annurev-linguistics-011619-030507).
 &nbsp;
-&nbsp;
+
 ### What are **Co**gnate **R**elationships?
 
 One basic way of assessing how closely certain languages are related to each other is through ‘cognacy’, i.e. to what extent they still share words that go back to the same origin.  English _salt_, German _Salz_ and French _sel_, for instance, are all cognates, i.e. related words that all go back to the same original source word (_*sal-_), in those languages’ single common ancestor language (‘Proto-Indo-European’).  On the other hand, _black_, _schwarz_ and _noir_ all go back to different source words, because of shifts in which word is used to represent which meaning.
-
+&nbsp;
 
 ### The IE-CoR Database System
 
 IE-CoR uses a new database structure for exploring how languages relate to each other, in whether they still use cognate words in their ‘core’ vocabulary.  The ‘core’ vocabulary referred to is a set of common and basic word meanings, such as ‘one’, ‘water’, ‘black’, ‘drink’, and so on.  IE-CoR uses a new ‘Jena 170’ meaning set, based on a combination of three sets already widely used in linguistics:  the Swadesh 100-meaning set, the Swadesh 200-meaning set, and the Leipzig-Jakarta 100-meaning set (they overlap heavily with each other, but not entirely).  These three were combined, adapted and above all optimised to ensure the most consistent data-set. 
   
 IE-CoR is tailored for qualitative as well as quantitative research purposes, and this data-exploration website allows users to search the rich linguistic data covered:  cognate sets, orthography, morphology, phonemic and IPA phonetic transcriptions.  It provides full citation of all cognate sets at the Indo-European level, and links to further resources.  
-
+&nbsp;
 
 ### IE-CoR:  for the **I**ndo-**E**uropean language family
 
@@ -38,7 +38,7 @@ The database structure model in IE-CoR can be extended to any language family.  
 Data were compiled through our online database creation system (CoBL), by a consortium of language and branch experts across the Indo-European family, working together with cross-family cognacy specialists to determine cognate status.  
 
 All contributors have worked to a new and very explicit set of protocols (see sections 3.5 and 3.6 [here](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf)) for lexeme determination in each language, and for cognacy determination, for the optimised IE-CoR set of 170 precisely (re)defined reference meanings.  The language data have effectively been entered entirely anew, and do not continue from previous databases (which had high rates of data errors and inconsistency).  IE-CoR also includes many new languages not covered by previous cognate databases for Indo-European.
-
+&nbsp;
 
 ### Who We Are
 
@@ -49,6 +49,7 @@ IE-CoR was designed by Heggarty and Anderson, who also designed the data collect
 The website and underlying database structure originated in the LEXdb system programmed by [Michael Dunn](http://katalog.uu.se/empinfo/?id=N14-1084), but for IE-CoR have been entirely re-designed, re-programmed and hugely expanded by [Jakob Runge](https://github.com/runjak) and [Hans-Jörg Bibiko](https://www.eva.mpg.de/linguistic-and-cultural-evolution/staff/hans-joerg-bibiko/). 
 
 The data for individual languages were provided by our many [contributing authors](https://iecor.clld.org/contributors).  
+&nbsp;
 
 ### Sources and How to Cite
 
@@ -60,4 +61,5 @@ Drawing up IE-CoR entailed two main tasks of linguistic analysis.
 
 For full details on the IE-CoR protocols for lexeme and cognate determination, see respectively sections 3.5 and 3.6 of the [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf) to the article [Heggarty et al. 2023](https://doi.org/10.1126/science.abg0818) in _Science_.
 
+&nbsp;
 
