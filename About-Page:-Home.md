@@ -1,8 +1,13 @@
 
 ### Welcome to IE-CoR ...
-... a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
 
-IE-CoR is the database used in the phylogenetic analyses of the Indo-European family in _Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_ ([Heggarty et al. 2023](https://doi.org/10.1126/science.abg0818)) in _Science_.  
+Please click to [download free our paper in _Science_](https://www.science.org/stoken/author-tokens/ST-1344/full) — link provided by _Science_.
+
+_Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages_ ([Heggarty et al. 2023](https://doi.org/10.1126/science.abg0818)) in _Science_.  
+
+IE-CoR is the database used in the phylogenetic analyses of the Indo-European family in that paper.
+
+IE-CoR is a new breed of language databases on **Co**gnate **R**elationships across language families, implemented here in the first instance to the **I**ndo-**E**uropean language family.  
 
 The IE-CoR database and the protocols followed in drawing it up are set out very extensively in the free online [supplementary information](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf), especially section 3.  
 
