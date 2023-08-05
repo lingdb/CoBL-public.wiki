@@ -33,7 +33,7 @@ One basic way of assessing how closely certain languages are related to each oth
 
 ### The IE-CoR Database System
 
-IE-CoR uses a new database structure for exploring how languages relate to each other, in whether they still use cognate words in their ‘core’ vocabulary.  The ‘core’ vocabulary referred to is a set of common and basic word meanings, such as ‘one’, ‘water’, ‘black’, ‘drink’, and so on.  IE-CoR uses a new ‘Jena 170’ meaning set, based on a combination of three sets already widely used in linguistics:  the Swadesh 100-meaning set, the Swadesh 200-meaning set, and the Leipzig-Jakarta 100-meaning set (they overlap heavily with each other, but not entirely).  These three were combined, adapted and above all optimised to ensure the most consistent data-set. 
+IE-CoR uses a new database structure for exploring how languages relate to each other, in whether they still use cognate words in their ‘core’ vocabulary.  The ‘core’ vocabulary referred to is a set of common and basic word meanings, such as ‘one’, ‘water’, ‘black’, ‘drink’, and so on.  IE-CoR uses a new ‘Jena 170’ meaning set, based on a combination of three sets already widely used in linguistics:  the Swadesh 100-meaning set, the Swadesh 200-meaning set, and the Leipzig-Jakarta 100-meaning set.  These three were combined, adapted and above all optimised to ensure the most consistent data-set. 
   
 IE-CoR is tailored for qualitative as well as quantitative research purposes, and this data-exploration website allows users to search the rich linguistic data covered:  cognate sets, orthography, morphology, phonemic and IPA phonetic transcriptions.  It provides full citation of all cognate sets at the Indo-European level, and links to further resources.  
 
