@@ -6,7 +6,7 @@ Once on the _Science_ page, click on the **red pdf icon**, to the right under th
 
 &nbsp;&nbsp;_**Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages**_.
 
-&nbsp;&nbsp;Heggarty et al. (2023) &nbsp;—&nbsp; doi: 10.1126/science.abg0818 &nbsp;—&nbsp; entry on _Science_ [here](https://doi.org/10.1126/science.abg0818) &nbsp;—&nbsp; support page [here](https://paulheggarty.info/indoeuropean).
+&nbsp;&nbsp;Heggarty et al. (2023) &nbsp;—&nbsp; doi: 10.1126/science.abg0818 &nbsp;—&nbsp; supplement on _Science_ [here](https://www.science.org/action/downloadSupplement?doi=10.1126%2Fscience.abg0818&file=science.abg0818_sm.pdf) &nbsp;—&nbsp; support page [here](https://paulheggarty.info/indoeuropean).
 
 The phylogenetic analyses and results reported in that paper are based on the IE-CoR database that you can now explore here.
 
