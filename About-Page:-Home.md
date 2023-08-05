@@ -1,7 +1,8 @@
 
 ### Welcome to IE-CoR ...
 
-Please click to [**download free our paper in _Science_**](https://www.science.org/stoken/author-tokens/ST-1344/full). &nbsp;&nbsp;(Permitted link provided by _Science_.)  Once on the _Science_ page, click on the red pdf icon, to the right under the title.
+Please click to [**download free our paper in _Science_**](https://www.science.org/stoken/author-tokens/ST-1344/full). &nbsp;&nbsp;(Permitted link provided by _Science_.)  
+Once on the _Science_ page, click on the red pdf icon, to the right under the title.
 
 &nbsp;&nbsp;_**Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages**_.
 
